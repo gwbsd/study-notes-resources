@@ -1,0 +1,19 @@
+{
+  "title": "实战！一口气看懂具身智能仿真",
+  "author": "可lip",
+  "source_url": "https://www.douyin.com/video/7690641480163101987",
+  "user_shared_url": "https://v.douyin.com/x82d4IMKtL8/",
+  "duration_seconds": 1847.357,
+  "video_dimensions": [978, 720],
+  "review_date": "2026-11-26",
+  "method": "Public video page and chapter labels; full-frame OCR every 30 seconds from 10s (62 samples), five targeted frames, subtitle OCR every four seconds (441 nonempty/deduplicated records), visual inspection of key slides. OCR is sampled, imperfect evidence, not a verbatim transcript.",
+  "chapters": [
+    {"second": 134, "title": "MuJoCo"},
+    {"second": 921, "title": "LIBERO"},
+    {"second": 1277, "title": "π0.5 实战"},
+    {"second": 1435, "title": "最新 benchmark"},
+    {"second": 1665, "title": "测评"}
+  ],
+  "score_snapshot_date_in_video": "2026-09-28",
+  "scope": "Notes follow the video. Runtime statistics and benchmark scores are attributed to the video and its specific configurations. No claim of a current leaderboard or independent reproduction. Explanatory pseudocode is not a copied repository implementation."
+}

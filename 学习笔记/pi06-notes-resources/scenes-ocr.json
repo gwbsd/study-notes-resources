@@ -1,0 +1,242 @@
+[
+  {
+    "second": 15,
+    "file": "frame-0015s.jpg",
+    "text": "28\n第23期·VLA入门（三）·强化学习×VLA\n可lip\nVLA\nnt0.5（2025-04）→π*0.6（2025-11）·从自己的经验里学\nBox\n场景执行高层次指令的能力"
+  },
+  {
+    "second": 45,
+    "file": "frame-0045s.jpg",
+    "text": "·00n*0.6能做什么\nPHYSICAL INTELLIGENCE·DEPLOYMENT .SEC.I\nπ*0.6能做什么\n三个真实任务，连续几小时不停\nFig.2·做浓缩咖啡·装纸箱·折多样衣物\nCafe\nDoseGrounds\nTamp\nInsert&Lock\nPlace Cup\nToggleButton\nServe Coffee\nBox\nRetrieveBox\nFold Edges\nInsert Edges\nFold Box\nPaste Label\nStack Box\nLaundry\nRetrieveClothes\nFlatten\nFold Sleeves\nFold Sides\nFold Collar\nStack Laundry\n13小时\n2小时+\n工厂\n来自自己的经验\n最难任务吞吐量\n连续做浓缩咖啡不中断\n陌生的家·没见过的衣物·无人\n组装真实用于包装的纸箱\n干预\n上·失败率约\n同时它还可以进工厂\nn*0.6.Sec.I.Fig.2"
+  },
+  {
+    "second": 75,
+    "file": "frame-0075s.jpg",
+    "text": "4/\n28\n01背景·模仿学习\nIMITATION LEARNING.SUPERVISED FINE-TUNING\n模仿学习：现在怎么训\nπ0到πt0.5全是这条路\nn*0.6Fig.5·双臂·三路相机·50Hz\n3x images\n隐含假设\n数据里每个动作都对、都值得\n训练目标·只有一句话\n学；所有样本一律平等\nmin -log π:(at I o, t)\n损失里没有的东西\n“这个动作比那个好”；只保留成\n功示范；没有奖励\n含义\n看到这个画面，输出人当时做的\n数据，人类遥操作示范\n那个动作\n上限\n人带着机器人做一遍，50Hz录\n示范数据的水平\n下画面、关节角、人的动作\n就是从派0到派0.5都是这条路\n*0.6·Sec.I·Sec.III"
+  },
+  {
+    "second": 105,
+    "file": "frame-0105s.jpg",
+    "text": "4/\n28\n01背景·模仿学习\nIMITATION LEARNING.SUPERVISED FINE-TUNING\n模仿学习：现在怎么训\nn0到Tt0.5全是这条路\nn*0.6Fig.5·双臂·三路相机·50Hz\n3x images\n隐含假设\n数据里每个动作都对、都值得\n训练目标·只有一句话\n学；所有样本一律平等\nmin -log πe(at I o, t)\n损失里没有的东西\n“这个动作比那个好”；只保留成\n功示范；没有奖励\n含义\n看到这个画面，输出人当时做的\n数据：人类遥操作示范\n那个动作\n上限\n人带着机器人做一遍，50Hz录\n示范数据的水平\n下画面、关节角、人的动作\n所有的样本一律平等\nT*O.6·Sec.I·Sec.III·素材整理S2."
+  },
+  {
+    "second": 135,
+    "file": "frame-0135s.jpg",
+    "text": "5/28\n01背景·天花板一\nCOMP0UNDING ERROR.ROSS,GORDON & BAGNELL2O11\n天花板一：复合误差\n一步走错，剩下几千步全在陌生地带\n第200步·没见过的状态，只能瞎猜\n每步犯错概率E·跑T步·总错误\n直觉ε×T实际ε×T2\n第t步犯错，之后T一t步全处在陌生状态；累加\nT2/2\n示范数据覆盖的状态（人会进入的状态）\n折T恤·200S×50Hz\n上万步。人从不会把衣服抓成一团，示范里没有\n“衣服皱成团”这一帧；模型手滑后只能重复抓或\n第1步·偏一点，还在分内，能纠回来\n第50步·误差累积，状态开始陌生\n卡住，超时\n橙线：策略自己执行的轨迹\n结论\n答案不在数据里：模型记住全部示范也解\n决不了\n但是这个误差会累积\nDAgger2011·T*0.6Sec.I·素材整理52"
+  },
+  {
+    "second": 165,
+    "file": "frame-0165s.jpg",
+    "text": "6/28\n01背景：天花板二\nFIG.9·FIG.10.T-SHIRTTASK·估读\n天花板二：超不过示范\n两条破法，都要先让策略自己跑\nSFT的上限\n示范数据的水平：模仿人，最快也只能跟人一样快\nFig.9·吞吐量·两轮\nFig.10·成功率·两轮\nLaundry (T-Shirts and Shorts)\nLaundry (T-Shirts and Shorts)\n180%\nRL的上限\n奖励函数定义的最优：奖励说“每多花一秒扣一分”，模型自己去\n80%\n找比人快的做法\nJccess Rate\n60%\n波法\n①：人类干预（DAgger）\n40%\n策略自己跑，人在它犯错的状态下接管，补正确动作\n20%\n破法②：强化学习\nng.6\nn.6\nng.6\nng.6\nng.6\nn.6\nng.6\nno.6\n策略自己跑，只需要知道结果好坏，不需要人给正确答案\nofflineRL\nPretrain\n(1=0)\n(1=1)\n(1=2)\nofflineRL\nPretrain\n(1=0)\n(1=1)\n(1=2)\nT恤任务：成功率第一轮就到90%+，第二轮涨的几乎全是速度\n共同前提\n先让策略自己跑起来·π*0.6两条都用\n所以它的上限也就是跟人一样\nI*0.6·Sec.VI-C·Fig.9"
+  },
+  {
+    "second": 195,
+    "file": "frame-0195s.jpg",
+    "text": "7/28\n02强化学习\nREINFORCEMENT LEARNING .SEC.III PRELIMINARIES\n强化学习：四个概念\n策略·奖励·价值·优势\n每一步：看观测→出动作→世界变化→拿到奖励\n一条episode:0o,ao,01,a1，\n回报·一条episode的总分（本文不打折扣）\nR=∑trt\n动作at\n策略n(a | o)\n环境\n价值：从这个画面出发，预期还能拿多少\nVLA模型\n真实世界·机器人和桌上的物体\nV(ot) =E[∑tzt rt ］\n观测Ot+1\n优势·这一手比平均水平好多少\nA(o,a）=实际拿到的-V(o)\n奖励r（一个数）\n目标\nmaxE[R]：让未来总回报最大\n所以不管你是是不是搞机器人的\nI*0.6.Sec.III·Suttc"
+  },
+  {
+    "second": 225,
+    "file": "frame-0225s.jpg",
+    "text": "7/28\n02强化学习\nREINFORCEMENT LEARNING .SEC.III PRELIMINARIES\n强化学习：四个概念\n策略·奖励·价值·优势\n每一步：看观测→出动作→世界变化→拿到奖励\n一条episode:Oo,ao,O1,a1,.….,OT\n回报·一条episode的总分（本文不打折扣）\nR=∑trt\n动作at\n策略n(a | o)\nU环境\n价值·从这个画面出发，预期还能拿多少\nVLA模型\n真实世界·机器人和桌上的物体\nV(ot) = E[∑tzt r ]\n优势·这一手比平均水平好多少\nA(o，a）=实际拿到的-V(o)\n奖励r（一个数）\n目标\nmax,E[R]：让未来总回报最大\n那这个时候世界会\nT*0.6.Sec.III:Sutton&Barto2018"
+  },
+  {
+    "second": 255,
+    "file": "frame-0255s.jpg",
+    "text": "7/28\n·02强化学习\nREINFORCEMENT LEARNING.SEC.III PRELIMINARIES\n强化学习：四个概念\n策略·奖励·价值·优势\n每一步：看观测→出动作→世界变化→拿到奖励\n一条episode:Oo,ao,O1,a1,.….,OT\n回报·一条episode的总分（本文不打折扣）\nR =∑trt\n动作at\n策略n（a| o)\n环境\n价值·从这个画面出发，预期还能拿多少\nVLA模型\n真实世界·机器人和桌上的物体\nV(ot) = E[ ∑tzt rt ]\n观测Ot+1\n优势·这一手比平均水平好多少\nA(o，a）=实际拿到的-V（o)\n奖励r（一个数）\n目标\nmax,E[R]：让未来总回报最大\nI*0.6.Sec.III.Sutton&Barto2018"
+  },
+  {
+    "second": 285,
+    "file": "frame-0285s.jpg",
+    "text": "7/28\n02强化学习\nREINFORCEMENT LEARNING.SEC.III PRELIMINARIES\n强化学习：四个概念\n策略·奖励·价值·优势\n每一步：看观测→出动作→世界变化→拿到奖励\n一条episode:Oo,ao,O1,a1,.….,OT\n回报·一条episode的总分（本文不打折扣）\nR=∑trt\n动作at\n策略n(a | o)\n环境\n价值·从这个画面出发，预期还能拿多少\nVLA模型\n真实世界·机器人和桌上的物体\nV(ot) = E[∑tzt r ]\n观测Ot+1\n优势·这一手比平均水平好多少\nA（o，a）=实际拿到的-V（o)\n奖励r（一个数）\n目标\nmax,E[R]：让未来总回报最大\n就是在这个画面下\nT*0.6.Sec.III·Sutton&Barto2018"
+  },
+  {
+    "second": 315,
+    "file": "frame-0315s.jpg",
+    "text": "7/28\n02强化学习\nREINFORCEMENT LEARNING .SEC.III PRELIMINARIES\n强化学习：四个概念\n策略·奖励·价值·优势\n每一步：看观测→出动作→世界变化→拿到奖励\n一条episode:Oo,ao,O1,a1,.….,OT\n回报·一条episode的总分（本文不打折扣）\nR=∑trt\n动作at\n策略n(a |o)\n环境\n价值·从这个画面出发，预期还能拿多少\nVLA模型\n真实世界·机器人和桌上的物体\nV(ot) = E[∑tzt r ]\n优势·这一手比平均水平好多少\nA（o，a）=实际拿到的-V(o)\n奖励r（一个数）\n目标\nmax,E[R]：让未来总回报最大\n听其实比较抽象\nT*0.6.Sec.III:Sutton&Barto2018"
+  },
+  {
+    "second": 345,
+    "file": "frame-0345s.jpg",
+    "text": "8/28\n02强化学习：例子\n一单外卖=一条EPISODE：导航ETA=价值函数\n例子：外卖骑手\n奖励定义目标，价值把目标摊到每一步，优势给每一步打分，改进朝目标走\n①奖励rt·每一步的分\n每多花1分钟一1·送到0·洒了/超时一大扣分→机器人每步一1，第12页\n奖励：每多花1分钟一1·送到0·餐洒了/超时投诉一大扣分\n②回报R·一单的总分\n顾客·送达\n把这一单的奖励全加起来=一送达用时（失败再扣一笔）\n③目标·由奖励定义出来\n找一种跑法，让平均每单的总分最高=平均用时最短=每小时送最多单→吞吐\n量，第20页\n跑了5分钟\n④价值V（o）·把总分摊到每个路口\n导航：还要12分钟\n从这个路口出发，按现在的跑法平均还要多久=导航ETA→倒计时器，第13页\n优势=20-5-12=+3分钟\n5优势A·给单独一步打分\n这5分钟的走法比平时快\n这一段比ETA预期多省了几分钟：20一5-12=+3→单位换成秒，第15页\n餐厅·取餐\n导航：还要20分钟\n改进·朝目标走\n回报=一送达用时·价值=ETA·目标=每小时送最多单\n优势为正的走法多做、为负的少做，平均用时就下降；ETA随之变短，下一轮的基\n准线抬高→贴标签，第16页\n模仿学习的骑手\n强化学习的骑手\n人类干预\n跟着老骑手把路线走一遍，只会走过的\n自己跑单、看每单用时；快的走法多\n老骑手在拐错的路口接管一下方向，再\n路；最快也和师傅一样快\n走、慢的少走；能超过师傅\n放手\n这个就是骑手的action动作\n生活化示例·对应T*0.6Sec.III"
+  },
+  {
+    "second": 375,
+    "file": "frame-0375s.jpg",
+    "text": "8/28\n02强化学习：例子\n一单外卖=一条EPISODE：导航ETA=价值函数\n例子：外卖骑手\n奖励定义目标，价值把目标摊到每一步，优势给每一步打分，改进朝目标走\n①奖励rt·每一步的分\n每多花1分钟-1·送到0·洒了/超时一大扣分→机器人每步一1，第12页\n奖励：每多花1分钟一1·送到0·餐洒了/超时投诉一大扣分\n②回报R·一单的总分\n顾客·送达\n把这一单的奖励全加起来=一送达用时（失败再扣一笔）\n③目标·由奖励定义出来\n找一种跑法，让平均每单的总分最高=平均用时最短=每小时送最多单→吞吐\n量，第20页\n跑了5分钟\n④价值V（o）：把总分摊到每个路口\n导航：还要12分钟\n从这个路口出发，按现在的跑法平均还要多久=导航ETA→倒计时器，第13页\n优势=20-5-12=+3分钟\n5优势A·给单独一步打分\n这5分钟的走法比平时快\n这一段比ETA预期多省了几分钟：20-5一12=+3→单位换成秒，第15页\n餐厅·取餐\n导航：还要20分钟\n改进·朝目标走\n回报=一送达用时·价值=ETA·目标=每小时送最多单\n优势为正的走法多做、为负的少做，平均用时就下降；ETA随之变短，下一轮的基\n准线抬高→贴标签，第16页\n模仿学习的骑手\n强化学习的骑手\n人类干预\n跟着老骑手把路线走一遍，只会走过的\n自己跑单、看每单用时；快的走法多\n老骑手在拐错的路口接管一下方向，再\n路；最快也和师傅一样快\n走、慢的少走；能超过师傅\n放手\n也就是这一单的总分\n生活化示例·对应T*O.6Sec.III·Sec.V-"
+  },
+  {
+    "second": 405,
+    "file": "frame-0405s.jpg",
+    "text": "8/28\n02强化学习：例子\n一单外卖=一条EPISODE：导航ETA=价值函数\n例子：外卖骑手\n奖励定义目标，价值把目标摊到每一步，优势给每一步打分，改进朝目标走\n①奖励rt·每一步的分\n每多花1分钟-1·送到0·洒了/超时一大扣分→机器人每步一1，第12页\n奖励：每多花1分钟一1·送到0·餐洒了/超时投诉一大扣分\n②回报R·一单的总分\n顾客·送达\n把这一单的奖励全加起来=一送达用时（失败再扣一笔）\n③目标·由奖励定义出来\n找一种跑法，让平均每单的总分最高=平均用时最短=每小时送最多单→吞吐\n量，第20页\n跑了5分钟\n④价值V（o）：把总分摊到每个路口\n导航：还要12分钟\n从这个路口出发，按现在的跑法平均还要多久=导航ETA→倒计时器，第13页\n优势=20-5-12=+3分钟\n5优势A·给单独一步打分\n这5分钟的走法比平时快\n这一段比ETA预期多省了几分钟：20一5一12=+3→单位换成秒，第15页\n餐厅·取餐\n导航：还要20分钟\n改进·朝目标走\n回报=一送达用时·价值=ETA·目标=每小时送最多单\n优势为正的走法多做、为负的少做，平均用时就下降；ETA随之变短，下一轮的基\n准线抬高→贴标签，第16页\n模仿学习的骑手\n强化学习的骑手\n人类干预\n跟着老骑手把路线走一遍，只会走过的\n自己跑单、看每单用时；快的走法多\n老骑手在拐错的路口接管一下方向，再\n路；最快也和师傅一样快\n走、慢的少走；能超过师傅\n放手\n那价值是什么意思\n生活化示例·对应T*0.6Sec.III·Sec.V-C"
+  },
+  {
+    "second": 435,
+    "file": "frame-0435s.jpg",
+    "text": "8/28\n02强化学习：例子\n一单外卖=一条EPISODE：导航ETA=价值函数\n例子：外卖骑手\n奖励定义目标，价值把目标摊到每一步，优势给每一步打分，改进朝目标走\n①奖励rt·每一步的分\n每多花1分钟-1·送到0·洒了/超时一大扣分→机器人每步一1，第12页\n奖励：每多花1分钟一1·送到0·餐洒了/超时投诉一大扣分\n②回报R·一单的总分\n顾客·送达\n把这一单的奖励全加起来=一送达用时（失败再扣一笔）\n③目标·由奖励定义出来\n找一种跑法，让平均每单的总分最高=平均用时最短=每小时送最多单→吞吐\n量，第20页\n跑了5分钟\n④价值V（o）·把总分摊到每个路口\n导航：还要12分钟\n从这个路口出发，按现在的跑法平均还要多久=导航ETA→倒计时器，第13页\n优势=20-5-12=+3分钟\n5优势A·给单独一步打分\n这5分钟的走法比平时快\n这一段比ETA预期多省了几分钟：20一5一12=+3→单位换成秒，第15页\n餐厅·取餐\n导航：还要20分钟\n改进·朝目标走\n回报=一送达用时·价值=ETA·目标=每小时送最多单\n优势为正的走法多做、为负的少做，平均用时就下降；ETA随之变短，下一轮的基\n准线抬高→贴标签，第16页\n模仿学习的骑手\n强化学习的骑手\n人类干预\n跟着老骑手把路线走一遍，只会走过的\n自己跑单、看每单用时；快的走法多\n老骑手在拐错的路口接管一下方向，再\n路；最快也和师傅一样快\n走、慢的少走；能超过师傅\n放手\n导航说我只需要12分钟\n生活化示例·对应T*0.6Sec.III·Sec"
+  },
+  {
+    "second": 465,
+    "file": "frame-0465s.jpg",
+    "text": "8/28\n02强化学习：例子\n一单外卖=一条EPISODE：导航ETA=价值函数\n例子：外卖骑手\n奖励定义目标，价值把目标摊到每一步，优势给每一步打分，改进朝目标走\n①奖励rt·每一步的分\n每多花1分钟-1·送到0·洒了/超时一大扣分→机器人每步一1，第12页\n奖励：每多花1分钟一1·送到0·餐洒了/超时投诉一大扣分\n②回报R·一单的总分\n顾客·送达\n把这一单的奖励全加起来=一送达用时（失败再扣一笔）\n③目标·由奖励定义出来\n找一种跑法，让平均每单的总分最高=平均用时最短=每小时送最多单→吞吐\n量，第20页\n跑了5分钟\n④价值V（o）：把总分摊到每个路口\n导航：还要12分钟\n从这个路口出发，按现在的跑法平均还要多久=导航ETA→倒计时器，第13页\n优势=20-5-12=+3分钟\n5优势A·给单独一步打分\n这5分钟的走法比平时快\n这一段比ETA预期多省了几分钟：20-5一12=+3→单位换成秒，第15页\n餐厅·取餐\n导航：还要20分钟\n改进·朝目标走\n回报=一送达用时·价值=ETA·目标=每小时送最多单\n优势为正的走法多做、为负的少做，平均用时就下降；ETA随之变短，下一轮的基\n准线抬高→贴标签，第16页\n模仿学习的骑手\n强化学习的骑手\n人类干预\n跟着老骑手把路线走一遍，只会走过的\n自己跑单、看每单用时；快的走法多\n老骑手在拐错的路口接管一下方向，再\n路；最快也和师傅一样快\n走、慢的少走；能超过师傅\n放手\n导航的报的时间还差了\n生活化示例·对应T*0.6Sec.III·Sec"
+  },
+  {
+    "second": 495,
+    "file": "frame-0495s.jpg",
+    "text": "8/28\n02强化学习：例子\n一单外卖=一条EPISODE：导航ETA=价值函数\n例子：外卖骑手\n奖励定义目标，价值把目标摊到每一步，优势给每一步打分，改进朝目标走\n①奖励rt·每一步的分\n每多花1分钟-1·送到0·洒了/超时一大扣分→机器人每步一1，第12页\n奖励：每多花1分钟一1·送到0·餐洒了/超时投诉一大扣分\n②回报R·一单的总分\n顾客·送达\n把这一单的奖励全加起来=一送达用时（失败再扣一笔）\n③目标·由奖励定义出来\n找一种跑法，让平均每单的总分最高=平均用时最短=每小时送最多单→吞吐\n量，第20页\n跑了5分钟\n④价值V（o）：把总分摊到每个路口\n导航：还要12分钟\n从这个路口出发，按现在的跑法平均还要多久=导航ETA→倒计时器，第13页\n优势=20-5-12=+3分钟\n5优势A·给单独一步打分\n这5分钟的走法比平时快\n这一段比ETA预期多省了几分钟：20-5-12=+3→单位换成秒，第15页\n餐厅·取餐\n导航：还要20分钟\n改进·朝目标走\n回报=一送达用时·价值=ETA·目标=每小时送最多单\n优势为正的走法多做、为负的少做，平均用时就下降；ETA随之变短，下一轮的基\n准线抬高→贴标签，第16页\n模仿学习的骑手\n强化学习的骑手\n人类干预\n跟着老骑手把路线走一遍，只会走过的\n自己跑单、看每单用时；快的走法多\n老骑手在拐错的路口接管一下方向，再\n路；最快也和师傅一样快\n走、慢的少走；能超过师傅\n放手\n然后呢价值会把目标分摊到每一步\n生活化示例·对应n*0."
+  },
+  {
+    "second": 525,
+    "file": "frame-0525s.jpg",
+    "text": "9/28\n02强化学习：对比\nSFTVSRL：三层差别\nRL 和 SFT 差在哪\n多出来的维度是「未来」，不是「负样本」\nSFT·模仿学习\nRL·强化学习\n监督信号从哪来\n数据里的动作：模仿这个\n奖励：最大化未来回报，可以优化数据里没人做到过的目标\n时序信用分配\n没有；每一帧各算各的\n价值函数把episode末尾一个成/败信号，传回中间每一步\n数据分布\n人会进入的状态\n策略自己进入的状态，包括它自己犯的错\n一句话\n学人会做的动作\n学让未来更好的动作\nRL里的「负]\n有负样本RL\n低于这批数据的某个分位，和失败是两回事；具体比\nDPO有正负对但没有价值函数；DAgger没有负样\n例在步骤③的阈值那页\n本，却解决了分布问题\n只会走这个老骑手走过的路\nT*0.6·Sec.III·Appendix"
+  },
+  {
+    "second": 555,
+    "file": "frame-0555s.jpg",
+    "text": "11/28\n03*0.6:RECAP\nRL WITH EXPERIENCE & CORRECTIONS VIA ADVANTAGE-CONDITIONED POLICIES.FIG.1:ALG.1\nRECAP总览：三步循环\n采数据→训价值函数→训策略，可以重复\nFig.1·左：三类数据·中：VLA+价值函数·右：真机rollout、干预与标注\ndiverse robotics data\nassembling boxes\nπo.6visionlanguageactionmodel\nhigh-level\nlow-level\naction expert\nlanguage\nadvantage\nmaking espresso drinks\nrollouts\nsub-task commands\nfolding diverselaundry\nRecap\nvalue function\nwait for the\npick up the\nespresso to dispense\npillow\nVLM\nvalue head\nmultimodalwebdata\nRL training\ninterventions and labeling\nQ:Detect and label\nallobjects in\nlanguage\nthe scene.\nA:<1ocB112>\n<1oc0234>...\n①采数据\n②训价值函数\n③训策略\n用法\n当前策略上真机跑；人标每\n用到目前为止的全部数据\n价值函数算优势→二值化\n预训练做②③；每个工文币\n条episode成/败；可选中\n预测“照现在这样还要多久做\n→当文本token放进序\n做①②③一到\n途接管纠正\n完”\n版：跑一批单一\n它是分了三步循环\n→改跑法\nT*0.6:SeC.IV:Alg.1Fig.1"
+  },
+  {
+    "second": 585,
+    "file": "frame-0585s.jpg",
+    "text": "11/28\n03*0.6:RECAP\nRL WITH EXPERIENCE & CORRECTIONS VIA ADVANTAGE-CONDITIONED POLICIES.FIG.1:ALG.1\nRECAP总览：三步循环\n采数据→训价值函数→训策略，可以重复\nFig.1·左：三类数据·中：VLA+价值函数·右：真机rollout、干预与标注\nassembling boxes\ndiverserobotics data\nπ.6 vision language action model\nhigh-level\nlow-level\naction expert\nlanguage\nadvantage\nmaking espresso drinks\nrollouts\nsub-task commands\nfolding diverse laundry\nRecap\nvalue function\nwait for the\npick up the\nespresso to dispense\npillow\nVLM\nvalue head\nmultimodalweb data\nRL training\ninterventions and labeling\nQ:Detect and label\nallobjects in\nage\nthe scene.\nA:<10c0112>\n<1oc0234>...\n①采数据\n②训价值函数\n③训策略\n用法\n当前策略上真机跑；人标每\n用到目前为止的全部数据\n价值函数算优势→二值化\n预训练做②③；每个江文币\n条episode成/败；可选中\n预测“照现在这样还要多久做\n→当文本token放进序\n做①②③一到多\n途接管纠正\n列，照赏监督学习\n批单一\n就是就这里的valuefunction来训l\nn*0.6SeC.IVAlg"
+  },
+  {
+    "second": 615,
+    "file": "frame-0615s.jpg",
+    "text": "12/28\n031*0.6：步骤①\nREWARD·SEC.V-C·人只标1BIT\n步骤①\n奖励：三行定义\n回报=到成功还剩多少步，取负\n人做的事\n看录像，给整条episode点一下：成/败。1个bit\n-1/步·管快\n每一步的奖励rt\n多花一步多扣一分；最大化回报=尽快做完\nr=0最后一步且成功\n-Cfail·管对\nr =-Cfain最后一步且失败（大常数）\n例：成功的一杯120s，起点回报一6000；失败的一杯离结\n束还有500步时，没有Cfail是一500，比成功的起点还\nr=-1其余每一步\n；设Cfail=10万（假设值）就变成-100500\n累加（不打折扣）·按任务最大长度归一化到（-1，0）\n结果\n速度和成功率被压进同一个数；Cfail的数值论文没给\nRt=-(T－t)=－(还剩多少步)\n就像骑手\n每分钟一1管快；餐洒了那一笔管对：没有它，快\n了的单。分数反而比刚出发的高\n任务都通用的奖励\nT*0.6·Sec.V-C·素材整理55设计一"
+  },
+  {
+    "second": 645,
+    "file": "frame-0645s.jpg",
+    "text": "12/28\n031*0.6：步骤①\nREWARD·SEC.V-C·人只标1BIT\n步骤①\n奖励：三行定义\n回报=到成功还剩多少步，取负\n人做的事\n看录像，给整条episode点一下：成/败。1个bit\n-1/步·管快\n每一步的奖励rt\n多花一步多扣一分；最大化回报=尽快做完\nr=0最后一步且成功\n-Cfail·管对\nr =-Crain最后一步且失败（大常数）\n例：成功的一杯120s，起点回报一6000；失败的一杯离结\n束还有500步时，没有Cfail是一500，比成功的起点还\nr=-1其余每一步\n高；设Cfail=10万（假设值）就变成-100500\n累加（不打折扣）·按任务最大长度归一化到（-1，0）\n结果\n速度和成功率被压进同一个数；Cfail的数值论文没给\nRt=-(T－t)=－(还剩多少步)\n就像骑手\n每分钟一1管快；餐洒了那一笔管对：没有它，快\n数反而比刚出发的高\n那它的回报起点回报就是-6，000\nT*0.6·Sec.V-C·素材整"
+  },
+  {
+    "second": 675,
+    "file": "frame-0675s.jpg",
+    "text": "12/28\n031*0.6：步骤①\nREWARD·SEC.V-C·人只标1BIT\n步骤①\n奖励：三行定义\n回报=到成功还剩多少步，取负\n人做的事\n看录像，给整条episode点一下：成/败。1个bit\n-1/步·管快\n每一步的奖励rt\n多花一步多扣一分；最大化回报=尽快做完\nr=0最后一步且成功\n-Cfail·管对\nr =-Cfain最后一步且失败（大常数）\n例：成功的一杯120s，起点回报一6000；失败的一杯离结\n束还有500步时，没有Cfail是一500，比成功的起点还\nr=-1其余每一步\n高；设Cfail=10万（假设值）就变成-100500\n累加（不打折扣）·按任务最大长度归一化到（-1，0）\n结果\n速度和成功率被压进同一个数；Cfail的数值论文没给\nRt=-(T－t)=－(还剩多少步)\n就像骑手\n每分钟一1管快；餐洒了那一笔管对：没有它，快\n了的单\n分数反而比刚出发的高\n快快送到的时候把餐酒了\nπ*0.6·Sec.V-C·素材整理55设计"
+  },
+  {
+    "second": 705,
+    "file": "frame-0705s.jpg",
+    "text": "13/28\n031*0.6：步骤②\nDISTRIBUTIONALVALUE FUNCTION.2O1 BINS.MONTE CARLO.SEC.IV-A\n步骤\n2\n价值函数：倒着数帧\n1个bit展开成上万个逐帧标签\n一条32秒成功折衣录像：网络看到的画面\n还剩几帧\n要输出的标签\n第0帧·衣服还在筐里\n1600\n-1600\nFig.3下半·价值函数670M·输入同VLA·输出201个bin上的分布\n第800帧·摊平，捏住肩角\n800\n-800\n第1600帧·折好码放\n0\n0\nValueFunction\npre-trainedVLM:SigLIP（400M）+Gemma（270M)\nvaluehead\n1→10000\n纯监督\n没有TD、没有target\n200sx50Hz:人标1bit，\nnetwork、不会发散；论文自认不如\nprompt\nmetadata\n自动展开成10000帧标签\nQ函数最优，但“简单、极其可靠”\n为什么是分布\n能表达“大概还剩60秒，但有可能砸锅”；标量回归给不出。论\n文只引文献，没做消融\n训练·把R+离散成201个bin，做分类交叉熵\nV(o, t) = E, p(b I o, t) · v(b)\n就像训练导航\n把过去每一单倒着记，每个路口标上到送达实际还\n：看多了就会看着路口猜ETA\n比如说有一条32秒的折衣服视频\nT*0.6.SeC.IV-AEq"
+  },
+  {
+    "second": 735,
+    "file": "frame-0735s.jpg",
+    "text": "13/28\n031*0.6·步骤②\nDISTRIBUTIONALVALUE FUNCTION.2O1 BINS.MONTE CARLO.SEC.IV-A\n步骤\n2\n价值函数：倒着数帧\n1个bit展开成上万个逐帧标签\n一条32秒成功折衣录像：网络看到的画面\n还剩几帧\n要输出的标签\n第0帧·衣服还在筐里\n1600\n-1600\nFig.3下半·价值函数670M·输入同VLA·输出201个bin上的分布\n第800帧·摊平，捏住角\n800\n-800\n第1600帧·折好码放\n0\n0\nValueFunction\npre-trained VLM:SigLIP（400M）+Gemma(270M)\nvaluehead\n1→10000\n纯监督\n没有TD、没有target\n200sx50Hz:人标1bit，\nnetwork、不会发散；论文自认不如\nprompt\nmetadata\n自动展开成10000帧标签\nQ函数最优，但“简单、极其可靠”\n为什么是分布\n能表达“大概还剩60秒，但有可能砸锅”；标量回归给不出。论\n文只引文献，没做消融\n训练·把R+离散成201个bin，做分类交叉熵\nV(ot, t) = E, p(b I o, t) · v(b)\n就像训练导航\n把过去每一单倒着记，每个路口标上「到送达实际还\n钟看多了就会看着路口猜ETA\n你看就是这个逐帧的\nI*0.6.Sec.IV-A.Eq.2·Sec.V-C"
+  },
+  {
+    "second": 765,
+    "file": "frame-0765s.jpg",
+    "text": "13/28\n031*0.6：步骤②\nDISTRIBUTIONALVALUEFUNCTION.2O1 BINS.MONTE CARLO.SEC.IV-A\n步骤\n2\n价值函数：倒着数帧\n1个bit展开成上万个逐帧标签\n一条32秒成功折衣录像·网络看到的画面\n还剩几帧\n要输出的标签\n第0帧·衣服还在筐里\n1600\n-1600\nFig.3下半·价值函数670M·输入同VLA·输出201个bin上的分布\n第800帧·摊平，捏住肩角\n800\n-800\n第1600帧·折好码放\n0\n0\nValueFunction\npre-trained VLM:SigLIP（400M）+Gemma (270M)\nvaluehead\n1→10000\n纯监督\n200s×50Hz:人标1bit，\n没有TD、没有target\nnetwork、不会发散；论文自认不如\nprompt\nmetadata\n自动展开成10000帧标签\nQ函数最优，但“简单、极其可靠”\n为什么是分布\n能表达“大概还剩60秒，但有可能砸锅”；标量回归给不出。论\n文只引文献，没做消融\n训练·把Rt离散成201个bin，做分类交叉熵\nV(ot, t) = E, p(b I o, t) · v(b)\n就像训练导航\n把过去每一单倒着记，每个路口标上「到送达实际还\n钟1；看多了就会看着路口猜ETA\n离散到201个bin\nn*0.6·Sec.IV-A.Eq.2·Sec.V-C.Fig.3"
+  },
+  {
+    "second": 795,
+    "file": "frame-0795s.jpg",
+    "text": "13/28\n031*0.6：步骤②\nDISTRIBUTIONALVALUEFUNCTION.2O1BINS:MONTE CARLO.SEC.IV-A\n步骤\n2\n价值函数：倒着数帧\n1个bit展开成上万个逐帧标签\n一条32秒成功折衣录像·网络看到的画面\n还剩几帧\n要输出的标签\n第0帧·衣服还在筐里\n1600\n-1600\nFig.3下半·价值函数670M·输入同VLA·输出201个bin上的分布\n第800帧·摊平，捏住肩角\n800\n-800\n第1600帧·折好码放\n0\n0\nValue Function\n(270M)\nvaluehead\npre-trainedVLM:SigLIP（400M)+Ca\n1→10000\n纯监督\n没有TD、没有target\n200sx50Hz:人标1bit，\nnetwork、不会发散；论文自认不如\nprompt\nmetadata\n自动展开成10000帧标签\nQ函数最优，但“简单、极其可靠”\n为什么是分布\n能表达“大概还剩60秒，但有可能砸锅”；标量回归给不出。论\n文只引文献，没做消融\n训练·把Rt离散成201个bin，做分类交叉熵\nV(o, t) =E, p(b I o, t) · v(b)\n就像训练导航\n把过去每一单倒着记，每个路口标上「到送达实际还\n加上这个sigclip这个网络去训\nT*0.6·SeC.IV-AEq.2"
+  },
+  {
+    "second": 825,
+    "file": "frame-0825s.jpg",
+    "text": "14/28\n03几*0.6：价值函数\nFIG.4.FIG.13.VALUE DR0PSATMISTAKES\n价值函数能定位失误\n骤降处=手滑；回升处=纠正回来\nFig.4左·成功的折衣episode：左臂抢起把叠好的衣服弄皱（红）→恢复并折好（绿）\nFig.13·做咖啡：多次掉落手柄（红）→成功继续（绿）\nSuccessful Episode:Folding Laundry\nLeft arm swingsup and crumples thefolded shirt\nRecovers and folds\nDrops portafilter multiple times\nSucceeds & continues\n-0.3\n0.0\n0.1\nValue\n-0.4\n-0.2\n-0.3\n0.5\n-0.4\n20\n40\n60\n80\n100\n120\n148\n160\n25\n50\n75\n100\n125\n150\n175\nTime （Seconds)\nMake Coffee\nTime (s)\n曲线读法\n单条录像里没有这个标注\n定位是泛化出来的\n就像导航\n纵轴是归一化的“还要多\n失败episode的标签是均匀\n从数万小时预训练数据学到\n拐进堵死的小巷那一\n久”，0=完成；平稳上升=\n压低每一帧的；哪一帧出\n“什么画面后面要花很久”：\n跳高：没人标过\n顺利推进\n是从别的骑手的\n发现左臂抢起来的时候\nπ*0.6.Fig.4·AppendixA·Fig."
+  },
+  {
+    "second": 855,
+    "file": "frame-0855s.jpg",
+    "text": "15/28\n031*0.6：步骤③\nADVANTAGE:N=50STEPS=1S.THRESHOLDE:APPENDIXE\n步骤\n优势与二值化\n进步必须跑赢时钟\nFig.3·价值函数→advantage→二值化→标签\n优势·微调阶段往前看N=50步（1秒）\nA(Ot, a) = ∑=t+N-1 r + V(ot+N) -V(o)\nbinarization\nA(o,a)>E\nadvantage\n这一秒之前\n过了1秒\n现在\n优势\nA（o,a）=rt：+V（o+)-V（o）\n预计还要84秒\n时钟走了1秒\n预计还要80秒\n-1-80+84=+3\nV(ot)=-84\n∑r=-1\nV(ot+n) = -80\n秒\n这一秒做得比平均好\nValue Function\npre-trained VLM:SigLIP（400M)+Gemma（270M)\nvaluehead\n二值化：阈值E按任务分位数定\nI =1( A >ε)→positive / negative\nprompt\nmetadata\n就像不记赚了几分钟，只在每段路上盖一个「比平时快」的章；阈值=只给最快的三四成路\n段盖章。定法：把这一轮所有样本的优势值从大到小排，排到40%处的值就是\n30%\n40%\n10%\n预训练·示范数据里为正\n微调·每轮rollout里\nT恤任务\n的比例\n为正的比例\n天\n只追最快\n也就是如何计算它的advantage呢\nπ*0.6.SeC.III.Se"
+  },
+  {
+    "second": 885,
+    "file": "frame-0885s.jpg",
+    "text": "15/28\n031*0.6：步骤③\nADVANTAGE.N=5OSTEPS=1S.THRESHOLDE:APPENDIXE\n步骤\n优势与二值化\n进步必须跑赢时钟\nFig.3·价值函数→advantage→二值化→标签\n优势·微调阶段往前看N=50步（1秒）\nA(Ot, a) = ∑=t+N-1 r +V(ot+N) -V(o)\nbinarization\nA(o,a)>e\nadvantage\n这一秒之前\n过了1秒\n现在\n优势\nA（o,a）=r:+V（ot+n)-V（o）\n预计还要84秒\n时钟走了1秒\n预计还要80秒\n-1-80+84=+3\nV(ot)=-84\n∑r=-1\nV(ot+N) = -80\n秒\n这一秒做得比平均好\nValue Function\npre-trainedVLM:SigLIP（400M)+Gemma（270M)\nvaluehead\n二值化：阈值E按任务分位数定\nI =1( A >ε)→positive / negative\nprompt\nmetadata\n就像不记赚了几分钟，只在每段路上盖一个「比平时快」的章；阈值=只给最快的三四成路\n段盖章。定法：把这一轮所有样本的优势值从大到小排，排到40%处的值就是\n30%\n40%\n10%\n预训练·示范数据里为正\n微调·每轮rollout里\nT恤任务\n的比例\n为正的比例\n天，只追最快\nI*0.6.Sec.III"
+  },
+  {
+    "second": 915,
+    "file": "frame-0915s.jpg",
+    "text": "15/28\n031*0.6：步骤③\nADVANTAGE:N=5OSTEPS=1S.THRESHOLDE:APPENDIXE\n步骤\n优势与二值化\n进步必须跑赢时钟\nFig.3·价值函数→advantage→二值化→标签\n优势·微调阶段往前看N=50步（1秒）\nA(Ot, a) = Z=t+N-1 r + V(ot+N) -V(o)\nbinarization\nA(o,a)>E\nadvantage\n这一秒之前\n过了1秒\n现在\n优势\nA（o,a）=r：+V（ot+n)-V（o）\n预计还要84秒\n时钟走了1秒\n预计还要80秒\n-1-80+84=+3\nV(ot)=-84\n∑r=-1\nV(N) = -80\n秒\n这一秒做得比平均好\nValue Function\npre-trained VLM:SigLIP（400M)+Gemma （270M)\nvaluehead\n二值化：阈值E按任务分位数定\nI =1( A >ε)→positive / negative\nprompt\nmetadata\n就像不记赚了几分钟，只在每段路上盖一个「比平时快」的章；阈值=只给最快的三四成路\n段盖章。定法：把这一轮所有样本的优势值从大到小排，排到40%处的值就是\n30%\n40%\n10%\n预训练·示范数据里为正\n微调·每轮rollout里\nT恤任务\n的比例\n为正的比例\n天，只追最快\n也就是说在这一秒里面\nT*0.6·Sec.III·Sec.IV-B·Append"
+  },
+  {
+    "second": 945,
+    "file": "frame-0945s.jpg",
+    "text": "15/28\n031*0.6·步骤③\nADVANTAGE:N=50STEPS=1S.THRESHOLDE:APPENDIXE\n步骤\n优势与二值化\n进步必须跑赢时钟\nFig.3·价值函数→advantage→二值化→标签\n优势·微调阶段往前看N=50步（1秒）\nA(Ot, a) = ∑=t+N-1 r +V(ot+N) -V(o)\nbinarization\nA(o,a)>E\nadvantage\n这一秒之前\n过了1秒\n现在\n优势\nA（o,a）=rt:+V（ot+n)-V（o）\n预计还要84秒\n时钟走了1秒\n预计还要80秒\n-1-80+84=+3\nV(ot)=-84\n∑r=-1\nV(ot+n) = -80\n秒\n这一秒做得比平均好\nValue Function\npre-trained VLM:SigLIP（400M)+Gemma（270M)\nvalue head\n二值化·阈值E按任务分位数定\nI =1( A >ε)→positive / negative\nprompt\nmetadata\n就像不记赚了几分钟，只在每段路上盖一个「比平时快」的章；阈值=只给最快的三四成路\n段盖章。定法：把这一轮所有样本的优势值从大到小排，排到40%处的值就是\n30%\n40%\n10%\n预训练·示范数据里为正\n微调·每轮rollout里\nT恤任务\n的比例\n为正的比例\n天，只追最快\n呢那这里面论文规定啊\nT*0.6·Sec.III·Sec.IV-B·Appen"
+  },
+  {
+    "second": 975,
+    "file": "frame-0975s.jpg",
+    "text": "15/28\n031*0.6：步骤③\nADVANTAGE:N=50STEPS=1S.THRESHOLDE:APPENDIXE\n步骤\n优势与二值化\n进步必须跑赢时钟\nFig.3·价值函数→advantage→二值化→标签\n优势·微调阶段往前看N=50步（1秒）\nA(Ot, a) = Z=t+N-1 r + V(Ot+n) - V(o)\nbinarization\nA(o,a)>E\nadvantage\n这一秒之前\n过了1秒\n现在\n优势\nA（o,a）=rt:+V（o+n)-V（o）\n预计还要84秒\n时钟走了1秒\n预计还要80秒\n-1-80+84=+3\nV(ot) =-84\n∑r=-1\nV(ot+n) = -80\n秒\n这一秒做得比平均好\nValue Function\npre-trained VLM:SigLIP（400M)+Gemma（270M)\nvaluehead\n二值化：阈值E按任务分位数定\nI =1( A >ε)→positive / negative\nprompt\nmetadata\n就像不记赚了几分钟，只在每段路上盖一个「比平时快」的章；阈值=只给最快的三四成路\n段盖章。定法：把这一轮所有样本的优势值从大到小排，排到40%处的值就是\n30%\n40%\n10%\n预训练·示范数据里为正\n微调·每轮rollout里\nT恤任务\n的比例\n为正的比例\n天，只追最快\n或者40%作为这个闯值就可以\nI*O.6.Sec.III·Sec.IV-"
+  },
+  {
+    "second": 1005,
+    "file": "frame-1005s.jpg",
+    "text": "16/28\n031*0.6：步骤④\nADVANTAGECONDITIONING·EQ.3：一帧一条样本\n步骤\n一条训练样本长什么样\n每一帧一条样本、一个标签；上岗只填positive\n第t帧的样本·一个序列·标签只是输入，损失只算在动作上\n输入\n输入·任务\n骨干先出·子任务\n输入·这一帧自己的标签\n要预测·交叉熵\n要预测·flow matching\n3张图+关节角\n“make a doppio”\n“grind thebeans”\n“Adva tage: positive”\nFASTtoken·t到t+49步\nexpert·同一段连续动作\n第t+1帧是另一条样本：动作块和这条重叠49步，标签是它自己算的；一条6000\nepisode=6000条样本\nepisode级vs帧级\n同一条episode·起始帧tV（ot）\nV（0t+50)\n优势\n标签（∈=0.5s）\n人只标1个成/败；奖励、价值、优势、标签四层全是逐帧的\n1000\n-84.0 s-80.0 s\n+3.0\npositive\n两条例外\n1001\n-83.9 s-80.1s\n+2.8\npositive\n人类接管期间的帧一律positive；式3的a不调，改成30%的样本\n1500\n-70.0 s-72.0 s\n-3.0\nnegative\n随机删掉标签\n1501\n-70.1s-71.6 s\n-2.5\nnegative\n推理·β=1\n优势=-1+V（ot+5o）-V（ot）；相邻帧只差一点，标签一段一段同号，翻转发生在穿过ε的地\n永远填positive：π=Tref(a|1=True，o,e)，保证不比Tref差\n方；数字为示例\n(MARWIL/CFGRL)\n对比·AWR加权回归\n1*0.6\n训练目标·Eq.3：全部样本都用，一条不丢\n坏样本权重eA/β≈0，等于白采；就\n好坏编码进输入，不编码\nmin。 E[ -log π(a, I 0, ) =α log π(a I I, 0, t) ]\n像回看录像时把慢的路段快港跳过\n样本平权，只是标签不同\n就是叽上一步算出来的这个优势\n」，上路只\nT*0.6·SeC.IV-B.Eq"
+  },
+  {
+    "second": 1035,
+    "file": "frame-1035s.jpg",
+    "text": "16/28\n031*0.6：步骤④\nADVANTAGECONDITIONING：EQ.3·一帧一条样本\n步骤\n一条训练样本长什么样\n4\n每一帧一条样本、一个标签；上岗只填positive\n第t帧的样本·一个序列·标签只是输入，损失只算在动作上\n输入\n输入·任务\n骨干先出·子任务\n输入·这一帧自己的\n要预测·交叉熵\n要预测·flow matching\n3张图+关节角\n“make a doppio”\n“grind thebeans”\n“Advantage:positive\nFASTtoken·t到t+49步\nexpert·同一段连续动作\n第t+1帧是另一条样本：动作块和这条重叠49步，标签是它自己算的；一条6000帧的episode=6000条样本\nepisode级vs帧级\n同一条episode·起始帧tV（ot）\nV（ot+50)\n优势\n标签（∈=0.5s）\n人只标1个成/败；奖励、价值、优势、标签四层全是逐帧的\n1000\n-84.0 s-80.0 s\n+3.0\npositive\n两条例外\n1001\n-83.9 s-80.1s\n+2.8\npositive\n人类接管期间的帧一律positive；式3的a不调，改成30%的样本\n1500\n-70.0 s-72.0 s\n-3.0\nnegative\n随机删掉标签\n1501\n-70.1 s-71.6 s\n-2.5\nnegative\n推理·β=1\n优势=-1+V（ot+5o）-V（ot）；相邻帧只差一点，标签一段一段同号，翻转发生在穿过8的地\n永远填positive：π=Tref(a|I=True,o,e)，保证不比Tref差\n方；数字为示例\n(MARWIL/ CFGRL)\n对比·AWR加权回归\nπ*0.6\n训练目标·Eq.3·全部样本都用，一条不丢\n坏样本权重eA/β≈0，等于白采；就\n好坏编码进输入，不编码\nming E[ -log π(a, I 0, t) - α log(a I I, 0, ) ]\n样本平权，只是标签不同\n回看录像时把慢的路段快进跳过\n都会在我的训练数据里面\n「快/慢」，上路只\nI*0.6.Sec.IV-B.Eq.3·Sec.V-"
+  },
+  {
+    "second": 1065,
+    "file": "frame-1065s.jpg",
+    "text": "16/28\n031*0.6：步骤④\nADVANTAGECONDITIONING：EQ.3·一帧一条样本\n步骤\n一条训练样本长什么样\n每一帧一条样本、一个标签；上岗只填positive\n第t帧的样本·一个序列·标签只是输入，损失只算在动作上\n输入\n输入·任务\n骨干先出，子任务\n输入·这一帧自己的标签\n要预测·交叉熵\n要预测·flowmatching\n3张图+关节角\n“make a doppio”\n“grind thebeans”\n“Advantage:positive”\nFASTtoken·t到t+49步\nexpert·同一段连续动作\n第t+1帧是另一条样本：动作块和这条重叠49步，标签是它自己算的；一条6000帧的episode=6000条样本\nepisode级vs帧级\n同一条episode·起始帧tV（ot）\nV（0t+50)\n优势\n标签（∈=0.5s）\n人只标1个成/败；奖励、价值、优势、标签四层全是逐帧的\n1000\n-84.0 s-80.0 s\n+3.0\npositive\n两条例外\n1001\n-83.9 s-80.1s\n+2.8\npositive\n人类接管期间的帧一律positive；式3的a不调，改成30%的样本\n1500\n-70.0 s-72.0 s\n-3.0\nnegative\n随机删掉标签\n1501\n-70.1s-71.6 s\n-2.5\nnegative\n推理·β=1\n优势=-1+V（ot+5o）-V（ot)；相邻帧只差一点，标签一段一段同号，翻转发生在穿过e的地\n永远填positive：π=Tref（a|I=True,O，e)，保证不比Tref差\n方；数字为示例\n(MARWIL/CFGRL)\n对比·AWR加权回归\nT*0.6\n训练目标·Eq.3·全部样本都用，一条不丢\n坏样本权重eA/β≈0，等于白采；就\n好坏编码进输入，不编码\nmine E[ -log π(a, I 0, t) - α log π(at I I, Ot,f) ]\n像回看录像时招慢的路段快进跳过\n样本平权，只是标签不同\n如果它是好的话\n都贴「快/慢」，上路只\nT*0.6.Sec.IV-B.Eq.3·Sec.V-B·Append"
+  },
+  {
+    "second": 1095,
+    "file": "frame-1095s.jpg",
+    "text": "17/28\n03n*0.6：模型\nFIG.3:GEMMA34B+860MEXPERT.VALUEFUNCTI0N670M\n模型：π0.6→π*0.6\n四步里的东西各放在序列的哪里；标签插在子任务之后、动作之前\nFig.3上半·n*0.6VLA：骨干出子任务文本+FAST离散动作；actionexpert出连续动作；右下红绿小块=advantage标签\ndiscretized actions\ncontinuous actions\nlanguage subtasks\n\"tamp the coffee\"\n34142-72-135\n1.71.253.141.42\nwebdata\n“a dog catches a frisbee\"\nπosv1a\naction expert\npre-trained VLM: SigLIP (400M) + Gemma (4B)\n(860M)\n\"make a doppio”\nmetadata\n“caption the image”\nprompts\nbinarization\nnoise\nA(o,a)>e\n输入\n骨干先出\n新增·文本\n骨干再出\nactionexpert 860M\n3张图+关节角+任务\n子任务“tamp the\n“Advantage:positive”\nFAST离散动作token\nflowmatching→50Hz\n“make a doppio”\ncoffee\"\n连续动作块\n4B +860M\n670M\n位置决定影响范围\n标签在之后、动作之前：只有动作的\nGemma3骨干+actionexpert\n价值函数·SigLIP400M+Gemma270M\n似然带上这个条件，子任务预\nKnowledgeInsulation:expert停梯度\n同样的输入，输出一个分布\n响；就像标签只贴在「这段\n然后尺寸呢\n面，不管「下一站去哪」\nT*0.6·Sec.V-A·Sec.V-B.Fig.3"
+  },
+  {
+    "second": 1125,
+    "file": "frame-1125s.jpg",
+    "text": "17/28\n03n*0.6·模型\nFIG.3:GEMMA34B+860MEXPERT.VALUEFUNCTI0N670M\n模型：π0.6→π*0.6\n四步里的东西各放在序列的哪里；标签插在子任务之后、动作之前\nFig.3上半·n*0.6VLA：骨干出子任务文本+FAST离散动作；actionexpert出连续动作；右下红绿小块=advantage标签\ndiscretized actions\ncontinuous actions\nlanguage subtasks\n\"tamp the coffee\"\n34142-72135\n-1.71.253.141.42\nwebdata\n“a dog catches a frisbee”\nπosvla\naction expert\npre-trained VLM: SigLIP (400M) + Gemma (4B)\n(860M)\n\"make a doppio”\nmetadata\n“caption the image”\nbinarization\nnoise\nprompts\nA(o,a)>e\n输入\n骨干先出\nπ*0.6新增·文本\n骨干再出\nactionexpert 860M\n3张图+关节角+任务\n子任务“tamp the\n“Advantage: positive””\nFAST离散动作token\nflowmatching→50Hz\n“make a doppio”\ncoffee\"\n连续动作块\n4B +860M\n670M\n位置决定影响范围\n标签在之后、动作之前：只有动作的\nGemma3骨干+actionexpert\n价值函数·SigLIP400M+Gemma270M\n似然带上这个条件，子任务预\nKnowledgeInsulation:expert停梯度\n同样的输入，输出一个分布\n响；就像标签只贴在「这段\n然后第四步我们训的那个标签\n站去哪\nT*0.6.Sec.V-ASec.V-B"
+  },
+  {
+    "second": 1155,
+    "file": "frame-1155s.jpg",
+    "text": "17/28\n031*0.6：模型\nFIG.3:GEMMA34B+860MEXPERT.VALUEFUNCTI0N670M\n模型：π0.6→π*0.6\n四步里的东西各放在序列的哪里；标签插在子任务之后、动作之前\nFig.3上半·n*0.6VLA:骨干出子任务文本+FAST离散动作；actionexpert出连续动作；右下红绿小块=advantage标签\ndiscretized actions\ncontinuous actions\nlanguage subtasks\n\"tamp the coffee\"\n34142-72135\n1.71.253.141.42\nwebdata\n“a dog catches a frisbee\"\nπosvla\naction expert\npre-trained VLM: SigLIP (400M) + Gemma (4B)\n(860M)\n\"make a doppio\"\nmetadata\n“caption the image”\nbinarization\nnoise\nprompts\nA(o,a)>e\n输入\n骨干先出\nπ*0.6新增·文本\n骨干再出\naction expert 860M\n3张图+关节角+任务\n子任务“tamp the\n“Advantage:positive”\nFAST离散动作token\nflowmatching→50Hz\n“make a doppio”\ncoffee\"\n连续动作块\n4B +860M\n670M\n位置决定影响范围\n标签在之后、动作之前：只有动作的\nGemma3骨干+actionexpert\n价值函数·SigLIP400M+Gemma270M\n似然带上这个条件，子任务预\nKnowledgeInsulation:expert停梯度\n同样的输入，输出一个分布\n响；就像标签只贴在「这段\n这个很合理\n面，不管「下一站去哪」\nT*0.6·SeC.V-A·Sec.V-B.Fig.3"
+  },
+  {
+    "second": 1185,
+    "file": "frame-1185s.jpg",
+    "text": "18/28\n03n*0.6：完整流程\nALG.1：SEC.V-D·红标=需要人\n完整流程：七个阶段\n只有两处需要人；每轮都从预训练checkpoint重来\n阶段1·预训练价值函数人·每条1bit\n数据：通用预训练集，数万小时、多机器人、多任务示范·起\n阶段5·微调价值函数自动\n点：670MVLM·产物Vpre；就像用全城历史单训导航\n数据：D全部（示范+rollout+干预)·起点：Vpre，不接着上\n一轮·产物V1\n阶段2·预训练策略自动\n数据：同一预训练集，标签由Vpre算（约30%positive）·起\n：微调策略自动\n点：π0.6基座·产物πpre\nD全部，标签由V1重新算（约40%positive；干预段\n强制positive)·起点：TLpre·产物π1\n阶段3·目标任务SFT自动\n数据：这个任务的人类示范，在部署的那台机器人上遥操作采的\n阶段7：推理\n·起点：Tpre·标签全填positive=普通监督微调·产物π°；\nπ1上岗，标签永远填positive，其余和r0.5一样\n就像先照老骑手的路线走几天\n再来一轮：回到阶段4\n用π1再跑几百条加进D；V²/π²仍从Vpre/Tpre起（避免\n阶段4·真机采数据人·标注·接管·复位\nπ°上真机跑几百条：自主成功/自主失败/人中途接管·加进\n漂移）；论文实测2轮，“通常一轮就有显著提升\n数据集D，示范也留着\n以咖啡为例，走一遍\n阶段1一2和咖啡无关→阶段3的示范是人在这台机器人上做咖啡的录像→阶段4π°做414杯自主+429杯有人随时\n段5-6用这843条+示范，\n那第二阶段训练导航之后\nn*0.6:Alg.1·Sec.V-D·Appen"
+  },
+  {
+    "second": 1215,
+    "file": "frame-1215s.jpg",
+    "text": "18/28\n03n*0.6：完整流程\nALG.1：SEC.V-D·红标=需要人\n完整流程：七个阶段\n只有两处需要人；每轮都从预训练checkpoint重来\n阶段1·预训练价值函数人·每条1bit\n数据：通用预训练集，数万小时、多机器人、多任务示范·起\n阶段5·微调价值函数自动\n点：670MVLM·产物Vpre；就像用全城历史单训导航\n数据：D全部（示范+rollout+干预）·起点：Vpre，不接着上\n一轮·产物V1\n阶段2·预训练策略自动\n数据：同一预训练集，标签由Vpre算（约30%positive）·起\n阶段6·微调策略自动\n点：n0.6基座·产物m\n数据：D全部，标签由V1重新算（约40%positive；干预段\n强制positive)·起点：TLpre·产物π1\n阶段3·目标任务SFT自动\n数据：这个任务的人类示范，在部署的那台机器人上遥操作采的\n阶段7·推理\n·起点：Tpre·标签全填positive=普通监督微调·产物π°；\nπ1上岗，标签永远填positive，其余和π0.5一样\n就像先照老骑手的路线走几天\n再来一轮：回到阶段4\n用π1再跑几百条加进D；V²/π²仍从Vpre/Tpre起（避免\n阶段4·真机采数据人·标注·接管·复位\nπ°上真机跑几百条：自主成功/自主失败/人中途接管·加进\n漂移）；论文实测2轮，“通常一轮就有显著提升\n数据集D，示范也留着\n以咖啡为例，走一遍\n阶段1一2和咖啡无关→阶段3的示范是人在这台机器人上做咖啡的录像→阶段4π°做414杯自主+429杯有人随时\n段5-6用这843条+\n之后呢它的标签全部填positive\nT*0.6.Alg.1·Sec.V-D"
+  },
+  {
+    "second": 1245,
+    "file": "frame-1245s.jpg",
+    "text": "18/28\n03n*0.6·完整流程\nALG.1：SEC.V-D·红标=需要人\n完整流程：七个阶段\n只有两处需要人；每轮都从预训练checkpoint重来\n阶段1·预训练价值函数人·每条1bit\n数据：通用预训练集，数万小时、多机器人、多任务示范·起\n阶段5·微调价值函数自动\n点：670MVLM·产物Vpre；就像用全城历史单训导航\n数据：D全部（示范+rollout+干预）·起点：Vpre，不接着上\n一轮·产物V1\n阶段2·预训练策略自动\n数据：同一预训练集，标签由Vpre算（约30%positive）·起\n阶段6·微调策略自动\n点：π0.6基座·产物Tpre\n数据：D全部，标签由V1重新算（约40%positive；干预段\n强制positive）·起点：TLpre·产物πt1\n阶段3·目标任务SFT自动\n数据：这个任务的人类示范，在部署的那台机器人上遥操作采的\n阶段7·推理\n·起点：Tpre·标签全填positive=普通监督微调·产物π°；\nπ1上岗，标签永远填positive，其余和π0.5一样\n就像先照老骑手的路线走几天\n再来一轮·回到阶段4\n用π1再跑几百条加进D；V²/π²仍从Vpre/Tpre起（避免\n阶段4·真机采数据人·标注·接管·复位\nπ°上真机跑几百条：自主成功/自主失败/人中途接管·加进\n漂移）；论文实测2轮，“通常一轮就有显著提升\n数据集D，示范也留着\n以咖啡为例，走一遍\n阶段1一2和咖啡无关→阶段3的示范是人在这台机器人上做咖啡的录像→阶段4π°做414杯自主+429杯有人随时\n段5-6用这843条+示范，从Vpre/Tpre重训→阶段7连续做13小时\nπ*0.6.Alg.1·Sec.V-D.AppendixE"
+  },
+  {
+    "second": 1275,
+    "file": "frame-1275s.jpg",
+    "text": "18/28\n03n*0.6：完整流程\nALG.1·SEC.V-D·红标=需要人\n完整流程：七个阶段\n只有两处需要人；每轮都从预训练checkpoint重来\n阶段1·预训练价值函数人·每条1bit\n数据：通用预训练集，数万小时、多机器人、多任务示范·起\n阶段5：微调价值函数自动\n点：670MVLM·产物Vpre；就像用全城历史单训导航\n数据：D全部（示范+rollout+干预）·起点：Vpre，不接着上\n一轮·产物V1\n阶段2·预训练策略自动\n数据：同一预训练集，标签由Vpre算（约30%positive）·起\n阶段6·微调策略自动\n点：π0.6基座·产物Tpre\n数据：D全部，标签由V重新算（约40%positive；干预段\n强制positive)·起点：TLpre·产物π1\n阶段3·目标任务SFT自动\n数据：这个任务的人类示范，在部署的那台机器人上遥操作采的\n阶段7·推理\n·起点：Tpre·标签全填positive=普通监督微调·产物π°；\nπ1上岗，标签永远填positive，其余和r0.5一样\n就像先照老骑手的路线走几天\n再来一轮：回到阶段4\n用π1再跑几百条加进D；V²/π²仍从Vpre/Tpre起（避免\n阶段4·真机采数据人·标注·接管·复位\nπ°上真机跑几百条：自主成功/自主失败/人中途接管·加进\n漂移）；论文实测2轮，“通常一轮就有显著提升\n数据集D，示范也留着\n以咖啡为例，走一遍\n阶段1一2和咖啡无关→阶段3的示范是人在这台机器人上做咖啡的录像→阶段4π°做414杯自主+429杯有人随时\n段5-6用这843条+示范\n然后呢我们就会采集到一段\nπ*0.6.Alg.1·Sec.V-D.Ap"
+  },
+  {
+    "second": 1305,
+    "file": "frame-1305s.jpg",
+    "text": "18/28\n03n*0.6：完整流程\nALG.1：SEC.V-D·红标=需要人\n完整流程：七个阶段\n只有两处需要人；每轮都从预训练checkpoint重来\n阶段1·预训练价值函数人·每条1bit\n数据：通用预训练集，数万小时、多机器人、多任务示范·起\n阶段5·微调价值函数自动\n点：670MVLM·产物Vpre；就像用全城历史单训导航\n数据：D全部（示范+rollout+干预）·起点：Vpre，不接着上\n一轮·产物V1\n阶段2·预训练策略自动\n数据：同一预训练集，标签由Vpre算（约30%positive）·起\n阶段6·微调策略自动\n点：π0.6基座·产物ore\n数据：D全部，标签由V重新算（约40%positive；干预段\n强制positive)·起点：Tpre·产物π1\n阶段3·目标任务SFT自动\n数据：这个任务的人类示范，在部署的那台机器人上遥操作采的\n阶段7·推理\n·起点：Tpre·标签全填positive=普通监督微调·产物π°；\nπ1上岗，标签永远填positive，其余和π0.5一样\n就像先照老骑手的路线走几天\n再来一轮：回到阶段4\n用π1再跑几百条加进D；V²/π²仍从Vpre/Tpre起（避免\n阶段4·真机采数据人·标注·接管·复位\nπ°上真机跑几百条：自主成功/自主失败/人中途接管·加进\n漂移）；论文实测2轮，“通常一轮就有显著提升\n数据集D，示范也留着\n以咖啡为例，走一遍\n阶段1一2和咖啡无关→阶段3的示范是人在这台机器人上做咖啡的录像→阶段4π°做414杯自主+429杯有人随时\n段5-6用这843条+示\n就是重复这个二三段这个过程\nn*0.6.Alg.1.Sec.V-D"
+  },
+  {
+    "second": 1335,
+    "file": "frame-1335s.jpg",
+    "text": "19/28\n03几*0.6：阶段4\nDATA COLLECTION.AUTONOMOUS+INTERVENTIONS:APPENDIX E\n真机采数据：三种episode\n干预修大错，自主rollout调速度\n①纯自主→成功\n按算出来的优势贴标签·例：一杯浓缩从磨豆到出\n任务\n真机数据\n机器\n品全部自己做完\nT恤/短裤\n每轮300条纯自主，不用干预；2轮\n4台\n②纯自主→失败\n多样衣物\n450评测+287干预\n整条一Cfail；中间纠正得好的段仍可为正·例：手柄\n定向去毛病\n约1000自主+280+378干预\n3台\n掉了，或200s没做完\n装箱\n每轮600自主+360干预；2轮\n3台\n③中途人接管纠正，再放手\n接管段强制positive，就像老骑手带的那段默认算\n咖啡\n414自主+429干预；1轮\n「快j；机器人犯错段算出来是negative·例：锁手\n柄卡住，人接过来锁上，再放手去萃取\n干预的分工·论文原话\nT恤为什么不用干预\n接管本身是破坏性事件；专家也\n策略已快到接近遥操作员，人跟\n保证不了一致质量；改不了“整体\n不上、接不了管；也为了检验纯\n对照组\n速度”这种细节\nRL的贡献\n帧2900一3000机器人犯错/帧3000一3600人\n接管：画面几乎一样，模型同时看到错和对\n那第三种就是中途人类遥操接管\nI*0.6.Sec.V-D.Sec"
+  },
+  {
+    "second": 1365,
+    "file": "frame-1365s.jpg",
+    "text": "20/28\n·04实验·任务与指标\nFIG.6.SEC.VI-A.THROUGHPUT.SUCCESS RATE\n五个任务、两个指标\n吞吐量把速度和成功率算进同一个数\nFig.6·上：初始·下：成功·底：成功判据\n吞吐量throughput\n每小时成功完成多少次=速度成功\n率\n一小时做10杯成9杯→9；做4\nSuccess\n杯成4杯→4。只看成功率会选错\n成功率\nFold Shirts &Shorts\nLaundry Diverse\nLaundry Ablation\nAssemble Box\nMake Espresso\nCriteria\nRoughly Rectangular\n人看录像、多维度打分、聚合成一个成\nRoughly Rectangular\nRoughly Rectangular\nNo Damage toBox\nNo Item Dropped\nPlaced on Stack\nPlaced on Stack\nPlaced on Stack\nComplete Box Build\nPortafilter Locked\n/败\nCollar Faceup\nLabel Pasted on Side\nEspresso Dispensed\nBox Stacked Stably\nNo Spill Transport\nT恤/短裤\n多样衣物\n定向去毛病\n双份浓缩\n装箱·工厂\n取出→摊平→折叠\n11类；只报最难的扣\n单件橙T恤，领口必\n磨豆→压粉→锁手\n平板→折箱→贴标\n→码放；200s\n扣子衬衫；500s\n须朝上；200s\n柄→萃取→出品；\n→放进货箱；600s\n不掉不洒；200s\n这些都要有呢\nI*O.6.Sec.VI-A·Sec.VI-C·Fig.6"
+  },
+  {
+    "second": 1395,
+    "file": "frame-1395s.jpg",
+    "text": "22/28\n·04实验：主结果①\nFIG.7：THROUGHPUT·误差棒=标准误·估读\n主结果：吞吐量\n每小时成功次数；最右一根是RECAP\nT恤/短裤\n多样衣物·最难项\n浓缩咖啡\n装箱\nLaundry （T-Shirts and Shorts)\nLaundry （Diverse -Hardest Item)\nMakeEspresso\nBox Assembly\n10\n25\n20\n15\nndub\nThroughput\n10\nIte.5\nle.6\nng.6\nng.6\nng.6\nIte.5\nTle.6\nno.6\nme.6\nng.6\nle.6\nng.6\nng.6\nTg.6\nTla.6\nPretrain\nPretrain\nme.6\nng.6\nng.6\nPretrain\nPretrain\nofflineRL offlineRL\nOurs\nPretrain\nPretrain\nofflineRL offlineRL\nOurs\nofflineRL offlineRL\nOurs\nofflineRL offlineRL\nOurs\nPretrain\n+SFT\nPretrain\n+SFT\nPretrain\n+SFT\nPretrain\n+SFT\n2×以上\n《33→\n60\n≈10 → ≈13\n≈3→→≈17\n多样衣物=4→=8.5·咖啡\nT恤·成功率已接近限，吞吐量\n装箱·大部分失败是超时\nT恤.π0.5→π0\n=15→=29次/小时·④\n仍显著涨\n的提升（①→②）\n5\n可以看到它基本上使用了最终的\nπ*0.6.Fig.7.Sec.VI"
+  },
+  {
+    "second": 1425,
+    "file": "frame-1425s.jpg",
+    "text": "28/28\n2025-04·上期\n2025-11·本期\nTt0.5\nπ*0.6\n五类数据co-training·进没见过的家·上限仍是示范\n价值函数+一句“Advantage：positive”·从自己的经验里\n学·吞吐量2×·13小时咖啡\n下期：TO.7·可prompt的通用模型，零样本追平RLspecialist\nπ*0.6未开源·思路可在openpi的n0.5上复现：加一个价值头，把advantage二值化写进prompt\n整个派0.6的复杂度相比派0派0和派0.5"
+  }
+]

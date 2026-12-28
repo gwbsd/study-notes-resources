@@ -1,0 +1,312 @@
+[
+  {
+    "second": 10,
+    "file": "frame-0010s.jpg",
+    "text": "96.85\n%\n每\n格=一局仿真\n■成功失败\nSpatial 98.8%\nObject98.2%\nGoal 98.0%\nLong 92.4%\n可是这个数到底是怎么跑出来的"
+  },
+  {
+    "second": 40,
+    "file": "frame-0040s.jpg",
+    "text": "00为什么用仿真·仿真一列是LIBERO实测\n先在仿真里做：快、不怕坏、开局一模一样\n真机\n仿真\n一局多久\n一两分钟，还要人把东西摆回去\n一步21毫秒，一局约5秒（不算模型）\n撞坏了\n要修，可能伤人\n重开就行\n同时跑几台\n有几台跑几台\nGPU仿真能同时开千个环境\n每局开局\n很难摆得一模一样\n每道题50个固定开\n各家考同一批\n判成功\n人看\n代码判：碗心离盘心<3厘米\n做完还要把这些东西不归位啊"
+  },
+  {
+    "second": 70,
+    "file": "frame-0070s.jpg",
+    "text": "00全景·以这期跑的π0.5+LIBERO为例\n模型出动作，LIBERO出题判卷，MuJoCo算物理\n仿真\n模型\n动作\nLIBERO\n出题、判卷\nπt0.5\n7个数，每0.05秒一个\nbenchmark\n130道题：摆什么、摆在哪、怎样算成功·每一步判一次\n看画面、听\n决定下一步怎动\n观测\nrobosuite\n机器人、控制器、相机\n机器人框架\nFranka机械臂·动作→关节力矩·两台相机\n换成别的VLA、\nMuJoCo\n算物理、出画面\n或者写死的脚本也行\n两张图+机器人状态\n物理引擎\n每2毫秒：碰撞→受力→积分·虚拟相机渲染\n就是我根据当前的画面还"
+  },
+  {
+    "second": 100,
+    "file": "frame-0100s.jpg",
+    "text": "00全景·以这期跑的π0.5+LIBERO为例\n模型出动作，LIBERO出题判卷，MuJoCo算物理\n仿真\n模型\n动作\nLIBERO\n出题、判卷\nrt0.5\n7个数，每0.05秒一个\nbenchmark\n130道题：摆什么、摆在哪、怎样算成功·每一步判一次\n看画面、听指令，\n决定下一步怎么动\n观测\nrobosuite\n机器人、控制器、相机\n机器人框架\nFranka机械臂·动作→关节力矩·两台相机\n换成别的VLA、\nMuJoCo\n算物理、出画面\n或者写死的脚本也行\n两张图+机器人状态\n物理引擎\n每2毫秒：碰撞→受力→积分·虚拟相机渲染\n比如说一台Franka的机械臂"
+  },
+  {
+    "second": 130,
+    "file": "frame-0130s.jpg",
+    "text": "40\n0 1\nMuJoCo"
+  },
+  {
+    "second": 160,
+    "file": "frame-0160s.jpg",
+    "text": "01MuJoCa·基本情况\nMuJoCo:\n带接触的多关节动力学\nMulti-Jointdynamics\n2012\n2021/2022\nwith Contact\nTodorov等·IROS论文\n为「基于模型的控制设计的物理引擎\nDeepMind 收购/开源（Apache 2.0)\n名字就是它干的事\nrobosuite →\n0.002\nLIBERO、RoboCasa\npip install mujoco\n默认一步的时长\n还有Meta-World、DeepMind Control\n官方Python包，我们用的3.2.3\nSuite\n然后并且这个Google啊做了件大好事"
+  },
+  {
+    "second": 190,
+    "file": "frame-0190s.jpg",
+    "text": "01MuJoCo·基本情况\nMuJoCo:\n带接触的多关节动力学\nMulti-Jointdynamics\n2012\n2021 /2022\nwith Contact\nTodorov等·IROS论文\n为「基于模型的控制设计的物理引擎\nDeepMind 收购/开源（Apache 2.0)\n名字就是它干的事\nrobosuite→\n0.002\nLIBERO、RoboCasa\npip install mujoco\n默认一步的时长\n还有Meta-World、DeepMind Control\n官方Python包，我们用的3.2.3\nSuite\n比如robosuite以及在Robos"
+  },
+  {
+    "second": 220,
+    "file": "frame-0220s.jpg",
+    "text": "01MuJoCo·核心定义\nMJCF → mjModel + mjData → mj_step\nmjModel\n不随时间变\n质量、尺寸、形状、关节能转多少\n柜子摆在哪、一步多长（△t）\n个常用函数\nMJCF\nmj_step\n编译\nmj_forward\nXML场景文件\n读mjModel，改写mjData\nbody·joint·geom\n只重算位置、接触\n时间往前推一个△t\nactuator · camera ·light\n不推进时间\nmjData\n随时间变\n位置qpos、速度qvel、电机指令ctrl\n这一刻的接触、时间\n写回新的状态，下一步接着推\n你在这里面就是对你的"
+  },
+  {
+    "second": 250,
+    "file": "frame-0250s.jpg",
+    "text": "01MuJoCo·核心定义\nMJCF → mjModel + mjData → mj_step\nmjModel\n不随时间变\n质量、尺寸、形状、关节能转多少\n柜子摆在哪、一步多长（△t）\n个常用函数\nMJCF\nmj_step\n编译\nmj_forward\nXML场景文件\n读mjModel，改写mjData\n只重算位置、接触\nbody ·joint · geom\n时间往前推一个△t\nactuator · camera ·light\n不推进时间\nmjData\n随时间变\n位置qpos、速度qvel、电机指令ctrl\n这一刻的接触、时间\n写回新的状态，下一步接着推\n这个世界有有哪些东西"
+  },
+  {
+    "second": 280,
+    "file": "frame-0280s.jpg",
+    "text": "01MuJoCo·核心定义\nMJCF → mjModel + mjData → mj_step\nmjModel\n不随时间变\n质量、尺寸、形状、关节能转多少\n柜子摆在哪、一步多长（△t）\n一个常用函数\nMJCF\nmj_step\n编译\nmj_forward\nXML场景文件\n读mjModel，改写mjData\nbody·joint·geom\n只重算位置、接触\n时间往前推一个△t\nactuator · camera -light\n不推进时间\nmjData\n随时间变\n位置qpos、速度qvel、电机指令ctrl\n这一刻的接触、时间\n写回新的状态，下一步接着推\n还有速度这两个"
+  },
+  {
+    "second": 310,
+    "file": "frame-0310s.jpg",
+    "text": "01MuJoCo·核心定义\nMJCF → mjModel + mjData → mj_step\nmjModel\n不随时间变\n质量、尺寸、形状、关节能转多少\n柜子摆在哪、一步多长（△t）\n个常用函数\nMJCF\nmj_step\n编译\nmj_forward\nXML场景文件\n读mjModel，改写mjData\nbody·joint·geom\n只重算位置、接触\n时间往前推一个△t\nactuator · camera ·light\n不推进时间\nmjData\n随时间变\n位置qpos、速度qvel、电机指令ctrl\n这一刻的接触、时间\n写回新的状态，下一步接着推\n也就这个MGdata是随着"
+  },
+  {
+    "second": 340,
+    "file": "frame-0340s.jpg",
+    "text": "01MuJoCo·config·我们的小球例子\n小球的场景文件：一块地板、一个球、一盏灯\n<mujoco>\n一份场景文件\n<option timestep=\"0.002\"/>\n每一步2毫秒\n<worldbody>\n世界里有什么\n<lightpos=\"003\"/>\n一盏灯，3米高\n<geom type=\"plane\"\ne=\"1 10.1\"/>\n地板：一个平面\n<body name=\"ball\" pos=\"0 0 1\">\n小球：一个刚体，放在1米高\n<freejoint/>\n自由关节：能平移、能转\n<geom type=\"sphere\" size=\"0.05\"mass=\"0.1\"/>\n形状：半径5厘米，0.1千克\n我好照亮整个场景"
+  },
+  {
+    "second": 370,
+    "file": "frame-0370s.jpg",
+    "text": "01MuJoCo·物理引擎的一步\n把时间切成2毫秒一段，一段一段往前算\n物理：每一步都做\n状态\n①碰撞检测\n②受力→加速度\n③积分\n新状态\n位置qpos·速度qvel\n哪些形状碰上了\n重力+电机+接触力\n速度+=加速度×△t\n时刻t+△t\n插进去多深\n牛顿第二定律\n位置+=速度x△t\n△t=0.002秒，一秒重复500次\n需要时才做\nLIBERO里\n渲染：虚拟相机→一张图\n判定：任务条件成立了吗\n每50毫秒一次\n服务器没有显示器，用EGL在显卡上离屏画\n比如：碗在不在盘子上→成功/没成功\n仿真具体的过程啊"
+  },
+  {
+    "second": 400,
+    "file": "frame-0400s.jpg",
+    "text": "01MuJoCo·物理引擎的一步\n把时间切成2毫秒一段，一段一段往前算\n物理：每一步都做\n状态\n①碰撞检测\n②受力→加速度\n③积分\n新状态\n位置qpos·速度qvel\n哪些形状碰上了\n重力+电机+接触力\n速度+=加速度×△t\n时刻t+△t\n时刻t\n插进去多深\n牛顿第二定律\n位置+=速度x△t\nAt=0.002秒，一秒重复500次\n需要时才做\nLIBERO里\n渲染：虚拟相机→一张图\n判定：任务条件成立了吗\n每50毫秒一次\n服务器没有显示器，用EGL在显卡上离屏画\n比如：碗在不在盘子上→成功/没成功\n然后就直接跳过"
+  },
+  {
+    "second": 430,
+    "file": "frame-0430s.jpg",
+    "text": "01MuJoCo·物理引擎的一步\n把时间切成2毫秒一段，一段一段往前算\n物理：每一步都做\n状态\n①碰撞检测\n②受力→加速度\n③积分\n新状态\n位置qpos·速度qvel\n哪些形状碰上了\n重力+电机+接触力\n速度+=加速度×△t\n时刻 t+t\n时刻t\n插进去多深\n牛顿第二定律\n位置+=速度x△t\n△t=0.002秒，一秒重复500次\n需要时才做\nLIBERO里\n渲染：虚拟相机→一张图\n判定：任务条件成立了吗\n每50毫秒一次\n服务器没有显示器，用EGL在显卡上离屏画\n比如：碗在不在盘子上→成功/没成功\n身上的所有力加起来"
+  },
+  {
+    "second": 460,
+    "file": "frame-0460s.jpg",
+    "text": "01MuJoCo·物理引擎的一步\n把时间切成2毫秒一段，一段一段往前算\n物理：每一步都做\n状态\n①碰撞检测\n②受力→加速度\n③积分\n新状态\n位置qpos·速度qvel\n哪些形状碰上了\n重力+电机+接触力\n速度+=加速度×△t\n时刻 t+△t\n时刻t\n插进去多深\n牛顿第二定律\n位置+=速度x△t\nAt=0.002秒，一秒重复500次\n需要时才做\nLIBERO里\n渲染：虚拟相机→一张图\n判定：任务条件成立了吗\n每50毫秒一次\n服务器没有显示器，用EGL在显卡上离屏画\n比如：碗在不在盘子上→成功/没成功\n那新的速度就等于现在的速度呢"
+  },
+  {
+    "second": 490,
+    "file": "frame-0490s.jpg",
+    "text": "01MuJoCo·物理引擎的一步\n把时间切成2毫秒一段，一段一段往前算\n物理：每一步都做\n状态\n①碰撞检测\n②受力→加速度\n③积分\n新状态\n位置qpos·速度qvel\n哪些形状碰上了\n重力+电机+接触力\n速度+=加速度×△t\n时刻 t+△t\n时刻t\n插进去多深\n牛顿第二定律\n位置+=速度x△t\nAt=0.002秒，一秒重复500次\n需要时才做\nLIBERO 里\n渲染：虚拟相机→一张图\n判定：任务条件成立了吗\n每50毫秒一次\n服务器没有显示器，用EGL在显卡上离屏画\n比如：碗在不在盘子上→成功/没成功\n我这个MGdata里面的qpose和QVEL"
+  },
+  {
+    "second": 520,
+    "file": "frame-0520s.jpg",
+    "text": "01MuJoCo·物理引擎的一步\n把时间切成2毫秒一段，一段一段往前算\n物理：每一步都做\n状态\n①碰撞检测\n②受力→加速度\n③积分\n新状态\n位置qpos·速度qvel\n哪些形状碰上了\n重力+电机+接触力\n速度+=加速度×△t\n时刻t+t\n时刻t\n插进去多深\n牛顿第二定律\n位置+=速度x△t\n△t=0.002秒，一秒重复500次\n需要时才做\nLIBERO里\n渲染：虚拟相机→一张图\n判定：任务条件成立了吗\n每50毫秒一次\n服务器没有显示器，用EGL在显卡上离屏画\n比如：碗在不在盘子上→成功/没成功\n它去控制这个modulecode"
+  },
+  {
+    "second": 550,
+    "file": "frame-0550s.jpg",
+    "text": "10/\n40\n01MuJoCo·小球落地·每个数都是仿真里读出来的\n开动以后：每2毫秒把这四步算一遍\n①碰撞检测\n②受力\n③加速度\n④积分：更新速度v、高度z\n0.98N\n第1步\n球底离地95cm\n只有重力\na=力÷质量\nv = 0 -9.81 × 0.002 = -0.0196 m/s\nt = 0 s\n没碰上\n0.1 ×9.81=0.98 N↓\n-9.81m/s2\n在空中\nz = 1 - 0.0196 × 0.002 = 0.99996 m\n同样的四步重复到第220步：v变成一4.32m/s，z掉到4.61cm\n0.98 N\n第221步\n球心4.61cm<半径5 cm\n重力0.98N↓+地面推力↑\n(45.1\n0.98) + 0.1\n4.32 + 441 × 0.002 = 3.43 m/s\nt = 0.440 s\n插进地面3.9mm\n推力45.1N↑\n+441 m/s² ↑\nz = 4.61 cm - 0.69 cm = 3.92 cm\n别碰到地面\n45N\n是重力的46倍\n地面每一步接着往上推：到第230步速度刹到0，这时插得最深2.9cm；之后退回来，慢慢停住\nV 0.98 N\n第500步\n还插着一点点\n地面推力=重力\n合力为0\nV=0\nt =1s\n0.37mm\n0.98N↑=0.98N↓\n0\nz不变：4.96cm\n0.98 N\n停住了\n也就是这个负负的9.81米每秒方"
+  },
+  {
+    "second": 580,
+    "file": "frame-0580s.jpg",
+    "text": "10/\n40\n01MuJoCo·小球落地·每个数都是仿真里读出来的\n开动以后：每2毫秒把这四步算一遍\n①碰撞检测\n②受力\n③加速度\n④积分：更新速度v、高度z\n0.98N\n第1步\n球底离地95cm\n只有重力\na=力+质量\nv = 0 -9.81 × 0.002 =-0.0196m/s\nt = 0 s\n没碰上\n0.1 × 9.81= 0.98 N↓\n-9.81m/s²\n在空中\nz = 1 - 0.0196 × 0.002 = 0.99996 m\n同样的四步重复到第220步：v变成一4.32m/s，z掉到4.61cm\n0.98N\n第221步\n球心4.61cm<半径5 cm\n重力0.98N↓+地面推力↑\n(45.1  0.98) + 0.1\nV = 4.32 + 441 × 0.002 = 3.43 m/s\nt = 0.440 s\n插进地面3.9mm\n推力45.1N↑\n+441 m/s² ↑\nz = 4.61 cm - 0.69 cm = 3.92 cm\n别碰到地面\n45N\n是重力的46倍\n地面每一步接着往上推：到第230步速度刹到0，这时插得最深2.9cm；之后退回来，慢慢停住\n 0.98 N\n第500步\n还插着一点点\n地面推力=重力\n合力为0\nV=0\nt =1s\n0.37mm\n0.98 N ↑= 0.98 N↓\n0\nz不变：4.96cm\n停住了\n地面才开始有一个往上推的力对吧"
+  },
+  {
+    "second": 610,
+    "file": "frame-0610s.jpg",
+    "text": "10/\n40\n01MuJoCo·小球落地·每个数都是仿真里读出来的\n开动以后：每2毫秒把这四步算一遍\n①碰撞检测\n②受力\n③加速度\n④积分：更新速度v、高度z\n0.98N\n第1步\n球底离地95cm\n只有重力\na=力+质量\nv = 0 -9.81 × 0.002 = -0.0196 m/s\nt = 0 s\n没碰上\n0.1 ×9.81=0.98 N↓\n-9.81m/s²\n在空中\nz = 1 - 0.0196 × 0.002 = 0.99996 m\n同样的四步重复到第220步：v变成-4.32m/s，z掉到4.61cm\n0.98N\n第221步\n球心4.61cm<半径5 cm\n重力0.98N↓+地面推力↑\n(45.1  0.98) + 0.1\nV = 4.32 + 441 × 0.002 = 3.43 m/s\nt = 0.440 s\n插进地面3.9mm\n推力45.1N↑\n+441 m/s² ↑\nz = 4.61 cm - 0.69 cm = 3.92 cm\n别碰到地面\n45N\n是重力的46倍\n地面每一步接着往上推：到第230步速度刹到0，这时插得最深2.9cm；之后退回来，慢慢停住\n 0.98 N\n第500步\n还插着一点点\n地面推力=重力\n合力为0\nV=0\nt =1s\n0.37mm\n0.98 N↑=0.98N↓\n0\nz不变：4.96cm\n0.98 N\n停住了\n那地面的推力刚好就是0.98牛"
+  },
+  {
+    "second": 640,
+    "file": "frame-0640s.jpg",
+    "text": "G\n01MuJoCo·核心定义·LIBERO场景一共18个joint\n能动的东西，都是body加一种joint\njoint 只有四种：hinge·slide·ball·free\n①hingex7\n机械臂的7个关节：只能转，各占1个数\n②slide x2\n两根手指：只能滑，各占1个数\nfreex5\n碗、盘子、饼干盒、小瓷碗：各占7个数\nslidex3\n柜子的三个抽展：能拉出来\nhinge x1\n灶台旋钮：能拧\n6\nsite\ngrip_site：手的参考点，不参与碰撞\n它可以沿着一个方向滑"
+  },
+  {
+    "second": 670,
+    "file": "frame-0670s.jpg",
+    "text": "01MuJoCo·核心定义·LIBERO场景一共18个joint\n能动的东西，都是body加一种joint\njoint 只有四种：hinge·slide·ball·free\nhingex7\n机械臂的7个关节：只能转，各占1个数\n②slidex2\n两根手指：只能滑，各占1个数\nfreex5\n碗、盘子、饼干盒、小瓷碗：各占7个数\nslide x3\n柜子的三个抽展：能拉出来\nhinge x1\n灶台旋钮：能拧\n6\nsite\ngrip_site：手的参考点，不参与碰撞"
+  },
+  {
+    "second": 700,
+    "file": "frame-0700s.jpg",
+    "text": "01MuJoCo·核心定义·LIBERO场景一共18个joint\n能动的东西，都是body加一种joint\njoint 只有四种：hinge·sllde·ball·free\n①hingex7\n机械臂的7个关节：只能转，各占1个数\n②slide x2\n两根手指：只能滑，各占1个数\nfreex5\n碗、盘子、饼干盒、小瓷碗：各占7个数\nslidex3\n柜子的三个抽展：能拉出来\nhinge x1\n灶台旋钮：能拧\n6\nsite\ngrip_site：手的参考点，不参与碰撞\n它本身不参与碰撞"
+  },
+  {
+    "second": 730,
+    "file": "frame-0730s.jpg",
+    "text": "01MuJoCo·核心定义·小球开局那一刻\n小球的状态：qpos 7 个数，qvel6个数\nqpos\n0\n0\n0\nnq=7\n位置 （米）\n朝向（四元数，1000=没转）\n朝向用4个数记\n转动只有3个方向\n所以nq≠nv\nqvel\n0\n0\n0\n0\n0\nnv=6\nvy\n平移速度（米/秒）\n转动速度（弧度/秒）"
+  },
+  {
+    "second": 760,
+    "file": "frame-0760s.jpg",
+    "text": "01MuJoCo·核心定义·小球开局那一刻\n小球的状态：qpos 7 个数，qvel 6 个数\nqpos\n0\n0\n0\n0\nnq=7\n位置 （米）\n朝向（四元数，1000=没转）\n朝向用4个数记\n转动只有3个方向\n所以nq≠nv\nqvel\n0\n0\n0\n0\nnv=6\nvy\nuy\n平移速度（米/秒）\n转动速度（弧度/秒）\n就是它可能会重复表示这种"
+  },
+  {
+    "second": 790,
+    "file": "frame-0790s.jpg",
+    "text": "16/\n01MuJoCo·自己跑的·0.25倍速\n0.44秒碰到地面，和自由落体公式一样\n仿真时间t\n0.97 s\nqpos:7个数\n0.0000.000\n0.050\n位置（米）\n四元数：1000=没转\nqvel：6个数，这里只有竖直速度vz不是0\nncon：接触点个数\nvz=0.00m/s\nt=0.44s碰到地面\n球心高度z（米）\n它就是完全符合我们"
+  },
+  {
+    "second": 820,
+    "file": "frame-0820s.jpg",
+    "text": "18/40\n步长改成0.05秒，球整个钻进地面\ntimestep=0.002s每秒算500次\ntimestep=0.05s\n每秒只算20次\n球心高度+4.6cm\n0.83\n球心高度\n6.6cm\n0.50\n步步长太大了"
+  },
+  {
+    "second": 850,
+    "file": "frame-0850s.jpg",
+    "text": "18/40\n步长改成0.05秒，球整个钻进地面\ntimestep=0.0025每秒算500次\ntimestep =0.05 s\n每秒只算20次\n球心高度+5.0cm\n1.305\n球心高度+4.4cm\n这也是后面我们看Libra里面"
+  },
+  {
+    "second": 880,
+    "file": "frame-0880s.jpg",
+    "text": "761\n01MuJoCo·小结\n仿真是近似\n接触是软的：撞地陷2.9厘米，停下还陷0.37毫米\n步长要小：0.05秒一步，球钻进地面10厘米\n参数是人填的：质量、摩擦、接触软硬\n画面是算出来的：光照、材质都简化过\n仿真和真实世界之间的这些差距，统称_sim-to-realgap\n所计算的那些东西"
+  },
+  {
+    "second": 910,
+    "file": "frame-0910s.jpg",
+    "text": "01MuJoCo·小结\n仿真是近似\n接触是软的：撞地陷2.9厘米，停下还陷0.37毫米\n步长要小：0.05秒一步，球钻进地面10厘米\n参数是人填的：质量、摩擦、接触软硬\n画面是算出来的：光照、材质都简化过\n仿真和真实世界之间的这些差距，统称sim-to-realgap\n一些呢力相关的仿真"
+  },
+  {
+    "second": 940,
+    "file": "frame-0940s.jpg",
+    "text": "02LIBERO·UTAustin等·NeurIPS2023数据集与benchmark赛道\nLIBERO：VLA论文最常用的仿真考试\n4 x 10\n50条\n130\n道题\n一句指令+一个场景+一个成功条件\nVLA论文用的四组：\n每道题的人类示范\nSpatial/Object/Goal/Long\n人用3D鼠标遥控录的\n50个\nFrankaPanda单臂\n96.85%\n每道题的固定开局\n每秒20步，每步7个数\n第1局就用第1个\nT0.5四组平均，已经刷满\n它呢总共有130道题"
+  },
+  {
+    "second": 970,
+    "file": "frame-0970s.jpg",
+    "text": "02LIBERO·UTAustin等·NeurIPS2023数据集与benchmark赛道\nLIBERO：VLA论文最常用的仿真考试\n4 x 10\n50条\n130\n道题\nVLA论文用的四组：\n每道题的人类示范\n一句指令+一个场景+一个成功条件\nSpatial/Object/Goal/Long\n人用3D鼠标遥控录的\n50个\nFrankaPanda单臂\n96.85%\n每道题的固定开局\n每秒20步，每步7个数\nn0.5四组平均，已经刷满\n第1局就用第1个\n就是它考验的是同一个场景"
+  },
+  {
+    "second": 1000,
+    "file": "frame-1000s.jpg",
+    "text": "02LIBERO·UTAustin等·NeurIPS2023数据集与benchmark赛道\nLIBERO：VLA论文最常用的仿真考试\n4 x 10\n50条\n130\n道题\nVLA论文用的四组：\n每道题的人类示范\n一句指令+一个场景+一个成功条件\nSpatial/Object/Goal/Long\n人用3D鼠标遥控录的\n50个\nFrankaPanda单臂\n96.85%\n每道题的固定开局\n每秒20步，每步7个数\n第1局就用第1个\nTπ0.5四组平均，已经刷满\n你把那个代码写好了就可以"
+  },
+  {
+    "second": 1030,
+    "file": "frame-1030s.jpg",
+    "text": "02LIBERO·读代码·行数是我们拉下来的这两份代码\nLIBERO不算物理：真正算物理的只有最底下一层\nVLA / agent /脚本\n策略\n看观测，每0.05秒给7个数\ndx dy dz droll dpitch dyaw夹爪\nenv.step(action)\n仿真层7,223行Python\nLIBERO\n出题、判卷\n读BDDL题目文件→摆场景、读固定开局·每一步判一次成没成功\nsuper(）.step()\n核心10个文件4,600行\nrobosuite\n机器人、控制器、相机\n前6个数一OSC控制器→7个关节力矩·第7个管夹爪·一步拆成25个子步·整理观测\nsim-step（)×25\nC语言写的引擎\nMuJoCo\n物理和出图\n每0.002秒积分一次·碰撞和接触力·相机渲染\nLibra这个全景图是怎么做的"
+  },
+  {
+    "second": 1060,
+    "file": "frame-1060s.jpg",
+    "text": "02LIBERO·读代码·行数是我们拉下来的这两份代码\nLIBERO不算物理：真正算物理的只有最底下一层\nVLA/ agont /脚本\n策略\n看观测，每0.05秒给7个数\ndx dy dz droll dpitch dyaw夹爪\nenv.step(action)\n仿真层7,223行Python\nLIBERO\n出题、判卷\n读BDDL题目文件→摆场景、读固定开局·每一步判一次成没成功\nsuper().step（)\n核心10个文件=4,600行\nrobosuite\n机器人、控制器、相机\n前6个数→OSC控制器→7个关节力矩·第7个管夹爪·一步拆成25个子步·整理观测\nsim.step()× 25\nC语言写的引擎\nMuJoCo\n物理和出图\n每0.002秒积分一次·碰撞和接触力·相机渲染\n包括判断的逻辑都在这里然后呢"
+  },
+  {
+    "second": 1090,
+    "file": "frame-1090s.jpg",
+    "text": "02LIBERO·读代码·行数是我们拉下来的这两份代码\nLIBERO不算物理：真正算物理的只有最底下一层\nVLA/ agent /腰本\n策略\n看观测，每0.05秒给7个数\ndx dy dz droll dpitch dyaw夹爪\nenv.step(action)\n仿真层7,223行Python\nLIBERO\n出题、判卷\n读BDDL题目文件→摆场景、读固定开局·每一步判一次成没成功\nsuper(）. step（)\n核心10个文件4,600行\nrobosuite\n机器人、控制器、\n前6个数→OSC控制\n关节力矩·第7个管夹爪·一步拆成25个子步·整理观测\nsim.step()\nx25\nC语言写的引擎\nMuJoCo\n物理和出图\n每0.002秒积分一次·碰撞和接触力·相机渲染\n这个这个玩意做的"
+  },
+  {
+    "second": 1120,
+    "file": "frame-1120s.jpg",
+    "text": "02LIBERO·读代码·行数是我们拉下来的这两份代码\nLIBERO不算物理：真正算物理的只有最底下一层\nVLA/agent/脚本\n策略\n看观测，每0.05秒给7个数\ndx dy dz droll dpitch dyaw夹爪\nenv.step(action)\n仿真层7,223行Python\nLIBERO\n出题、判卷\n读BDDL题目文件→摆场景、读固定开局·每一步判一次成没成功\nsuper(）.step（)\n核心10个文件4,600行\nrobosuite\n机器人、控制器、相机\n前6个数→OSC控制器→7个关节力矩·第7个管夹爪·一步拆成25个子步·整理观测\nsimstep(）×25\nC语言写的引擎\nMuJoCo\n物理和出图\n002秒积分一次·碰撞和接触力·相机渲染\n两毫秒以后的世界长什么样"
+  },
+  {
+    "second": 1150,
+    "file": "frame-1150s.jpg",
+    "text": "02LIBERO·读代码·行数是我们拉下来的这两份代码\nLIBERO不算物理：真正算物理的只有最底下一层\nVLA/agent/脚本\n策略\n看观测，每0.05秒给7个数\ndx dy dz droll dpitch dyaw夹爪\nenv.step(action)\n仿真层7,223行Python\nLIBERO\n出题、判卷\n读BDDL题目文件→摆场景、读固定开局·每一步判一次成没成功\nsuper(）.step()\n核心10个文件=4,600行\nrobosuite\n机器人、控制器、相机\n前6个数→OSC控制器→7个关节力矩·第7个管夹爪，一步拆成25个子步·整理观测\nsim.step（）×25\nC语言写的引\nMuJoCo\n物理和出图\n每0.002秒积分一次·碰撞和接触力·相机渲染\n然后判卷对吧"
+  },
+  {
+    "second": 1180,
+    "file": "frame-1180s.jpg",
+    "text": "02LIBERO·两台相机·相机真实视角·观测一共32项\n每一步交回来：两张图、机器人读数、物体坐标\n你可以理解成它是从对面"
+  },
+  {
+    "second": 1210,
+    "file": "frame-1210s.jpg",
+    "text": "25\n02LIBERO·robosuite里一次env.step\n动作走1步，物理算25步\n动作\n1个动作：往哪挪、挪多快，管50毫秒\n每秒20个\n每格2毫秒：控制器算一次该怎么用力，MuJoCo往前推一步\n物理\n拍照，\n每秒500步\n交回模型\n我我们再往下看一下这个rootsuit"
+  },
+  {
+    "second": 1240,
+    "file": "frame-1240s.jpg",
+    "text": "02LIBERO·robosuite里一次env.step\n动作走1步，物理算25步\n动作\n1个动作：往哪挪、挪多快，管50毫秒\n每秒20个\n每格2毫秒：控制器算一次该怎么用力，MuJoCo往前推一步\n物理\n拍照，\n每秒500步\n交回模型\n50ms\n就是整个一个动作的结果"
+  },
+  {
+    "second": 1270,
+    "file": "frame-1270s.jpg",
+    "text": "02LIBERO·判定函数check_ontop·实测\n判成功：碗心离盘心不到3厘米，才算放在盘子上\n①碗和盘子有接触\n②碗心不比盘心低\ncm\n③两个中心水平距离<3cm\n实测：把碗放到离盘心不同距离的地方，让它自己落稳\n0cm\n1.98cm\n3.49cm\n5.05cm\n俯视：碗落在盘子上，碗心偏了2cm\n成功\n成功\n失败\n失败"
+  },
+  {
+    "second": 1300,
+    "file": "frame-1300s.jpg",
+    "text": "40\n03n0.5·openpi官方权重pi05_libero·一张RTX3090\n模型和仿真分成两个进程，用websocket连起来\n客户端\n跑仿真\n服务端\nwebsocket·本机8000端口\n跑模型\nLIBERO + robosuite 1.4.0 + mujoco 3.2.3\n请求\nopenpi·rO.5（LIBERO微调版）\nPython 3.8\n两张图224×224\nPython 3.11 + JAX\n物理在CPU上算，出图用显卡（EGL）\n8个机器人状态数\n权重12.4GB，显存峰值约9GB\n最小例子_pie5.py\n一句指令\nscripts/serve_policy.py\n--envLIBERO\n每5步问一次模型\n回答\n一直开着，等客户端来问\n回答10步，只执行前5步\n10步×7个数\n第一次要编译，约11秒\n成功就停，最多220步\n来回约150毫秒\n之后每次约116毫秒\n然后再返回给这个派"
+  },
+  {
+    "second": 1330,
+    "file": "frame-1330s.jpg",
+    "text": "29/\n40\n03π0.5·openpi官方权重pi05_libero·一张RTX3090\n模型和仿真分成两个进程，用websocket连起来\n客户端\n跑仿真\nwebsocket·本机8000端口\n服务端\n跑模型\nLIBERO + robosuite 1.4.0 + mujoco 3.2.3\n请求\nopenpi·rπO.5（LIBERO微调版）\nPython 3.8\nPython 3.11 + JAX\n两张图224×224\n物理在CPU上算，出图用显卡（EGL）\n8个机器人状态数\n权重12.4GB，显存峰值约9GB\n最小例子_pi85.py\n一句指令\nscripts/serve_policy.py\n--env LIBERO\n每5步问一次模型\n回答\n一直开着，等客户端来问\n回答10步，只执行前5步\n第一次要编译，约11秒\n10步×7个数\n成功就停，最多220步\n来回约150毫秒\n之后每次约116毫秒\n然后一样它会把"
+  },
+  {
+    "second": 1360,
+    "file": "frame-1360s.jpg",
+    "text": "03r0.5·第1次请求的真实输入·已转180°，和训练时一致\n模型真正看到的：两张224像素的小图+一句指令\n第三人称\n手腕\n第三个图位：全黑\nbase_0_rgb\nleft_wrist_0_rgb\nmask=False，模型当它不存在\n他是要三个相机的"
+  },
+  {
+    "second": 1390,
+    "file": "frame-1390s.jpg",
+    "text": "33/40\n03π0.5·上排第三人称相机，下排手腕相机\n抓空了就张开重来：每5步重新看一次画面\n开始\n第47步·合爪\n第67步·抓空\n第79步·再合\n第94步·拾起\n第109步·成功\n因为你仿真你只有调用一下这个"
+  },
+  {
+    "second": 1420,
+    "file": "frame-1420s.jpg",
+    "text": "03π0.5·实测\n跑一局的账\n2/2\n20次\n11.2秒\n同样设置跑两次，都成功\n这一局问了模型20次\n第一次问：JAX要先编译\n第109步/第114步\n150毫秒\n96.85%\nGB\n之后每次来回\n服务端显存峰值\n官方500局的平均成功率\n模型本身约116毫秒\n一张24GB的3090够用\n我们只跑了1局，不能拿来比\n呢基本准确率还是非常高的"
+  },
+  {
+    "second": 1450,
+    "file": "frame-1450s.jpg",
+    "text": "36/40\n04新benchmark·和LIBERO比，换了哪一层\n新benchmark：换题、换引擎、换渲染\nLIBERO-Plus/PRO2025\nRoboTwin 2.0 IcML 2026\nRoboCasa365ICLR2026\n引不变，还是LIBERO\n换引擎：SAPIEN（PhysX）\n引擎不变：robosuite+MuJoCo\n同一批题换条件：相机、光照、指令、物体位置\n双臂50个任务：干净场景里训练，随机场景里考\n2,500个厨房、365个任务，300个是多步组合；\n带移动底盘\n世界模型评测2025-2026\n1the blue bin”\n1\n没有物理引\n视频模型读「当前画面+动作]，直接生成下一\nBEHAVIORChallenge2025/2026\nRoboLab RSS 2026\n帧：排名和真机接近，成功率偏低\n换引攀：OmniGibson（基于Isaac Sim）\n换渲染：IsaacLab，要RTX显卡\n例：Veo评估器、Ctri-World\n全身移动操作的长程家务：50个任务，今年100个\n不给训练数据，只考用真实数据训出来的模型\n把物体换个位置等等"
+  },
+  {
+    "second": 1480,
+    "file": "frame-1480s.jpg",
+    "text": "36\n04新benchmark·和LIBERO比，换了哪一层\n新benchmark：换题、换引擎、换渲染\nLIBERO-Plus/PRO2025\nRoboTwin 2.0 IcML 2026\nRoboCasa365ICLR 2026\n引不变，还是LIBERO\n换引擎：SAPIEN（PhysX）\n引不变：robosuite+MuJoCo\n同一批题换条件：相机、光照、指令、物体位置\n双臂50个任务：干净场景里训练，随机场景里考\n2,500个厨房、365个任务，300个是多步组合；\n带移动底盘\n世界模型评测2025-2026\nthe blue bin\n没有物理引擎\n视频模型读「当前画面+动作]，直接生成下一\nBEHAVIORChallenge2025/2026\nRoboLab RSS 2026\n帧；排名和真机接近，成功率偏低\n换引擎：OmniGibson（基于IsaacSim）\n换渲染：IsaacLab，要RTX显卡\n例：Veo评估器、Ctrl-World\n全身移动操作的长程家务：50个任务，今年100个\n不给训练数据，只考用真实数据训出来的模型\n大家现在都会测"
+  },
+  {
+    "second": 1510,
+    "file": "frame-1510s.jpg",
+    "text": "36/\n40\n04新benchmark·和LIBERO比，换了哪一层\n新benchmark：换题、换引l擎、换渲染\nLIBERO-Plus/PRO 2025\nRoboTwin 2.0 IcML 2026\nRoboCasa365ICLR2026\n引擎不变，还是LIBERO\n换引擎：SAPIEN（PhysX)\n引擎不变：robosuite+MuJoCo\n同一批题换条件：相机、光照、指令、物体位置\n双臂50个任务：干净场景里训练，随机场景里考\n2,500个厨房、365个任务，300个是多步组合；\n带移动底盘\n世界模型评测2025-2026\n the blue bin”\n1\n没有物理引擎\n视频模型读「当前画面+动作]，直接生成下一\nBEHAVIORChallenge2025/2026\nRoboLab RSS2026\n帧：排名和真机接近，成功率偏低\n换引擎：Omnic\non（基于IsaacSim）\n换染：IsaacLab，要RTX显卡\n例：Veo评估器、Ctri-World\n全身移动操作的\n务：50个任务，今年100个\n不给训练数据，只考用真实数据训出来的模型\n刚刚我们讲这个Libra的时候有个BDDL"
+  },
+  {
+    "second": 1540,
+    "file": "frame-1540s.jpg",
+    "text": "36/\n04新benchmark·和LIBERO比，换了哪一层\n新benchmark：换题、换引擎、换渲染\nLIBERO-Plus/PRO 2025\nRoboTwin 2.0IcML2026\nRoboCasa365ICLR2026\n引擎不变，还是LIBERO\n换引擎：SAPIEN（PhysX）\n引擎不变：robosuite+MuJoCo\n同一批题换条件：相机、光照、指令、物体位置\n双臂50个任务：干净场景里训练，随机场景里考\n2,500个厨房、365个任务，300个是多步组合；\n带移动底盘\n世界模型评测2025-2026\n1 the blue bin”\n没有物理引擎\n型读「当前画面+动作]，直接生成下一\nBEHAVIORChallenge2025/2026\nRoboLab RsS2026\n和真机接近，成功率偏低\n换引擎：OmniGibson（基于IsaacSim）\n换渲染：IsaacLab，要RTX显卡\n评估器、Ctrl-World\n全身移动操作的长程家务：50个任务，今年100个\n不给训练数据，只考用真实数据训出来的模型\n直接我用世界模型里面评测"
+  },
+  {
+    "second": 1570,
+    "file": "frame-1570s.jpg",
+    "text": "40\n04新benchmark·三个引擎对比·各家官方文档\n引擎换了，原理没换\n每一步都是：碰撞检测→接触力→积分，再渲染。差在下面这几处\nMuJoCo\nSAPIEN\nIsaac Sim\n谁在用\nLIBERO、RoboCasa365\nRoboTwin 2.0\nBEHAVIOR、RoboLab\n物理\n自己算\n英伟达PhysX\n接触力\n软接触：允许陷进去一点，解一个优化问题\n迭代求解：一轮一轮把穿透推开\n同时跑几个\nCPU为主，一个核一个环境\n一张GPU同时跑上千个环境\nOpenGL光栅化，比较简单\n光棚化，也能开光追\nRTX光线追踪，要带光追核心的卡\n场景文件\nMJCF\nUSD\n它有很强的泛用性"
+  },
+  {
+    "second": 1600,
+    "file": "frame-1600s.jpg",
+    "text": "04新benchmark·三个引擎对比·各家官方文档\n引擎换了，原理没换\n每一步都是：碰撞检测→接触力→积分，再渲染。差在下面这几处\nMuJoCo\nSAPIEN\nIsaac Sim\n谁在用\nLIBERO、RoboCasa365\nRoboTwin 2.0\nBEHAVIOR、RoboLab\n物理\n自己算\n英伟达PhysX\n接触力\n软接触：允许陷进去一点，解一个优化问题\n迭代求解：一轮一轮把穿透推开\n同时跑几个\nCPU为主，一个核一个环境\n一张GPU同时跑上千个环境\nOpenGL光栅化，比较简单\n光棚化，也能开光追\nRTX光线追踪，要带光追核心的卡\n场景文件\nMJCF\nUSD\n抓取在两个隐形里面"
+  },
+  {
+    "second": 1630,
+    "file": "frame-1630s.jpg",
+    "text": "40\n04新benchmark·三个引擎对比·各家官方文档\n引擎换了，原理没换\n每一步都是：碰撞检测→接触力→积分，再渲染。差在下面这几处\nMuJoCo\nSAPIEN\nIsaacSim\n谁在用\nLIBERO、RoboCasa365\nRoboTwin2.0\nBEHAVIOR、RoboLab\n物理\n自己算\n英伟达PhysX\n接触力\n软接触：允许陷进去一点，解一个优化问题\n迭代求解：一轮一轮把穿透推开\n同时跑几个\nCPU为主，一个核一个环境\n一张GPU同时跑上千个环境\n回\nOpenGL光栅化，比较简单\n光栅化，也能开光追\nRTX光线追踪，要带光追核心的卡\n场景文件\nMJCF\nUSD\n它用了一些RTX光线追踪啊"
+  },
+  {
+    "second": 1660,
+    "file": "frame-1660s.jpg",
+    "text": "40\n04新benchmark·三个引擎对比·各家官方文档\n引擎换了，原理没换\n每一步都是：碰撞检测→接触力→积分，再渲染。差在下面这几处\nMuJoCo\nSAPIEN\nIsaac Sim\n谁在用\nLIBERO、RoboCasa365\nRoboTwin 2.0\nBEHAVIOR、RoboLab\n物理\n自己算\n英伟达PhysX\n接触力\n软接触：允许陷进去一点，解一个优化问题\n迭代求解：一轮一轮把穿透推开\n同时跑几个\nCPU为主，一个核一个环境\n一张GPU同时跑上千个环境\nOpenGL光栅化，比较简单\n光棚化，也能开光追\nRTX光线追踪，要带光追核心的卡\n场景文件\nMJCF\nUSD\n接口都是一样的"
+  },
+  {
+    "second": 1690,
+    "file": "frame-1690s.jpg",
+    "text": "788\n40\n04新benchmark·π0.5和各榜第一·排行榜2026-09-28查·协议不同，数字不能横比\nπt0.5：LIBERO上97，新benchmark上12到46\n蓝条：n0.5黑竖线：这个榜的第一名\n各榜第一\nLIBERO\n96.85\n没有官方排行榜\n四组平均·在LIBERO自带的示范上微调\n各家自己报，早就刷满\nLIBERO-PRO\n=21\nn0.5自己\n只把物体换个位置四组平均\n另外5个楼型基本都是0\nRoboTwin 2.0\n46.0\nME-Dex-1.0 68.1\n随机场景（Hard）·官方复测\n理想汽车·9月24日上榜\nRoboLab\n28.\n3Action42.9\n不在仿真里训练·用真实数据训的版本\n模型(WAM)\nRoboCasa365\n16.9\nPaimon-0 58.1\n50个目标任务·论文表1\nPrimotion ·闭源\nBEHAVIOR2025\n12.4\nRobot Learning Collective\n完整做完的比例·这条是冠军，从n0.5改的\n冠军，从n0.5 改的\n259\n58%\n100%\n然后像这个当前"
+  },
+  {
+    "second": 1720,
+    "file": "frame-1720s.jpg",
+    "text": "04新benchmark·π0.5和各榜第一·排行榜2026-09-28查·协议不同，数字不能横比\nπt0.5:LIBERO上97，新benchmark上12到46\n蓝条：n0.5黑竖线：这个榜的第一名\n各榜第一\nLIBERO\n96.85\n没有官方排行榜\n四组平均·在LIBERO自带的示范上微调\n各家自己报，早就刷满\nLIBERO-PRO\n=21\nn0.5自己\n只把物体换个位置·四组平均\n另外5个模型基本都是0\nRoboTwin 2.0\n46.0\nME-Dex-1.0 68.1\n随机场景（Hard）·官方复测\n理想汽车·9月24日上模\nRoboLab\n28.0\nFLUX 3 Action 42.9\n不在仿真里训练，用真实数据训的版本\n世界动作模型(WAM)\nRoboCasa365\n16.9\nPaimon-0 58.1\n50个目标任务·论文表1\nPrimotion · 闭源\nBEHAVIOR2025\n12.\nRobot Learning Collective\n完整做完的比例·这条是冠军，从n0.5改的\n冠军。从m0.5 改的\nB%\n25\n58%\n75%\n100%\n那当前最最先进的这个是"
+  },
+  {
+    "second": 1750,
+    "file": "frame-1750s.jpg",
+    "text": "40\n04新benchmark·r0.5和各榜第一·排行榜2026-09-28查·协议不同，数字不能横比\nπt0.5:LIBERO上97，新benchmark上12到46\n蓝条：n0.5黑竖线：这个榜的第一名\n各榜第一\nLIBERO\n96.85\n没有官方排行榜\n四组平均·在LIBERO自带的示范上微调\n各家自己报，早就刷满\nLIBERO-PRO\n=21\nn0.5自己\n只把物体换个位置·四组平均\n另外5个楼型基本都是0\nRoboTwin 2.0\n46.0\nME-Dex-1.0 68.1\n随机场景（Hard）·官方复测\n理想汽车9月24日上榜\nRoboLab\n28\nFLUX 3 Action 42.9\n不在仿真里训练·用真实数据训的版本\n世界动作模型(WAM)\nRoboCasa365\n16.9\nPaimon-0 58.1\n50个目标任务·论文表1\nPrimotion · 闭源\nBEHAVIOR2025\nRobot Learning Collective\n完整做完的比例·这条是冠军，从n0.5改的\n冠军，从n0.5改的\n259\n58%\n75%\n108%\n虽然有这个symtoralgap"
+  },
+  {
+    "second": 1780,
+    "file": "frame-1780s.jpg",
+    "text": "38/\n40\n04新benchmark·π0.5和各榜第一·排行榜2026-09-28查·协议不同，数字不能横比\nπ0.5：LIBERO上97，新benchmark上12到46\n蓝条：π0.5黑竖线：这个榜的第一名\n各榜第一\nLIBERO\n96.85\n没有官方排行榜\n四组平均·在LIBERO自带的示范上微调\n各家自己报，早就刷满\nLIBERO-PRO\n=21\nn0.5自己\n只把物体换个位置·四组平均\n另外5个模型基本都是0\nRoboTwin 2.0\n46.0\nME-Dex-1.0 68.1\n随机场景（Hard）·官方复测\n理想汽车·9月24日上棚\nRoboLab\n28.\nFLUX 3 Action 42.9\n不在仿真里训练，用真实数据训的版本\n世界动作模型（WAM)\nRoboCasa365\n16.9\nPaimon-0 58.1\n50个目标任务·论文表1\nPrimotion ·闭源\nBEHAVIOR2025\nRobot Learning Collective\n完整做完的比例·这条是冠军，从n0.5改的\n冠军，从n0.5 改的\n25S\n58%\n75%\n108%\n所以现在一般我们要做研究或者实"
+  },
+  {
+    "second": 1810,
+    "file": "frame-1810s.jpg",
+    "text": "39/40\n05小结\n仿真在干嘛\n物理：把时间切成2毫秒，碰撞→受力→积分\nMuJoCo：MJCF写场景，mjData记状态，mj_step往前推\nLIBERO：出题判卷；robosuite管机器人；MuJoCo算物理\n模型：循环里的一环：看两张图→给10步→走5步→再看\n新benchmark：换题、换引擎、换渲染\n是负责翻译器对吧"
+  },
+  {
+    "second": 1840,
+    "file": "frame-1840s.jpg",
+    "text": "40/40\n机器人仿真\n把时间切小，一步一步算，再让模型坐进这个循环里\nMuJoCo·LIBERO·TtO.5·新benchmark\n可lip\n实验还是很有帮助的"
+  }
+]

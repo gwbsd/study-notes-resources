@@ -1,0 +1,72 @@
+[
+  {
+    "second": 565,
+    "file": "frame-0565s.jpg",
+    "text": "02 PLANET·2018-11-HAFNER等\nRSSM：确定性的h记历史，随机的s表达多种未\n(a) Deterministic model (RNN)\n(b)Stochastic model (SSM)\n(c)Recurrent state-space model (RSSM)\nencoder、dynamics、\nrewar\n就叫循循环状态空间模型\n000局D4PG100,000局"
+  },
+  {
+    "second": 570,
+    "file": "frame-0570s.jpg",
+    "text": "02 PLANET·2018-11·HAFNER等\nRSSM：确定性的h记历史，随机的s表达多种未\n(a) Deterministic model (RNN)\n(b)Stochastic model (SSM)\n(c)Recurrent state-space model (RSSM)\nencoder、dynamics、reward\n头\n用的类似这样的东西\n1,000局≈D4PG100,000局"
+  },
+  {
+    "second": 580,
+    "file": "frame-0580s.jpg",
+    "text": "03DREAMERV1·2019-12\n在想象里训lactor-critic，不再每步规划\n从真实状态出发想象15步，不渲染像素\ncritic补15步之外的回报\nactor的梯度沿动力学反传：DMC20任务\n大家可能也不太知道"
+  },
+  {
+    "second": 1255,
+    "file": "frame-1255s.jpg",
+    "text": "18/23\n06 DAYDREAMER·A1四足\n从仰面躺着到走路，真机1小时\nsug\n5分钟翻身\n就这样来回循环的训练的时候\n没有相机"
+  },
+  {
+    "second": 1260,
+    "file": "frame-1260s.jpg",
+    "text": "18/23\n06DAYDREAMER·A1四足\n从仰面躺着到走路，真机1小时\n5分钟翻身·20分钟\n同时腾跃的步态往前走\n角和IMU，没有相机"
+  },
+  {
+    "second": 1265,
+    "file": "frame-1265s.jpg",
+    "text": "18/23\n06 DAYDREAMER·A1四足\n从仰面躺着到走路，真机1小时\n5分钟翻身·20分钟站起\n送他慢慢站起来了\n有关节角和IMU，没有相机"
+  },
+  {
+    "second": 1280,
+    "file": "frame-1280s.jpg",
+    "text": "18/23\n06 DAYDREAMER·A1四足\n推倒后10分钟适应；SAC只学会翻身\nA1QuadrupedWalking\n11\nDreamer\nAvg Reward\nSAC\n9\n5\n60 mins\n0\n20\n40\n60\nMinutes\n训完1小时后用杆子推，再学10分钟\nreward\n是\n这个著名的推倒实验\n单次运行"
+  },
+  {
+    "second": 1290,
+    "file": "frame-1290s.jpg",
+    "text": "/6T\n06DAYDREAMER·A1四足\n推倒后10分钟适应；SAC只学会翻身\nA1QuadrupedWalking\n11\nDreamer\nAvg Reward\nSAC\n9\n5\n0\n20\n40\n60\nRobust Locomotion\nMinutes\n训完1小时后用杆子推，再学10分钟\nreward是手写的五\n然后轻推的话\n速度\n单次运行"
+  },
+  {
+    "second": 1295,
+    "file": "frame-1295s.jpg",
+    "text": "06DAYDREAMER·A1四足\n推倒后10分钟适应；SAC只学会翻身\nA1QuadrupedWalking\n11\nDreamer\nAvg Reward\nSAC\n9\n0\n20\n40\n60\nRobust Locomotion\nMinutes\n训完1小时后用杆子推，再学10分钟\n也能马上这个翻身再站起来"
+  },
+  {
+    "second": 1300,
+    "file": "frame-1300s.jpg",
+    "text": "19/\n06 DAYDREAMER·A1四足\n推倒后10分钟适应；SAC只学会翻身\nA1QuadrupedWalking\n11\nDreamer\nAvgReward\nSAC\n9\n0\n20\n40\n60\nRobust Locomotion\nMinutes\n训完1小时后用杆子推，再学10分钟\nreward\n学习曲线也证明了它比\n次运行"
+  },
+  {
+    "second": 1340,
+    "file": "frame-1340s.jpg",
+    "text": "06DAYDREAMER·在线适应\n日出光照突变，性能归零；不改算法，几小时后恢\nXArmVisualPickPlace\nObjects/Minute\n10.0\nDreamer\nsunrise\n7.5\nrecovery\n夜间·64x64\n5.0\n2.5\n0.0\n0\n5\n10\n15\nHours\n日出·64x64\n通过在梦里这种训练"
+  },
+  {
+    "second": 1345,
+    "file": "frame-1345s.jpg",
+    "text": "2018-03\n2018-11\n2019-12\n2020-10\n2022-06\n2023-01\nWorldModels\nPlaNet\nDreamerv1\nDreamerv2\nDayDreamer\nDreamerv3\n在latent里预测\nRSSM:h+s\n想象15步+critic\n离散latent\n真机1小时学会走\n一套超参\n在梦里训C\nreward头，联合训练\n边采边训的循环\n五年没变的骨架：在latent里预测·h记历史+z随机·动作是模型的输入\n在梦里训策略，部署只跑策略\n下期：世界模型·第2期\n23年以前世界模型的这条路"
+  },
+  {
+    "second": 1350,
+    "file": "frame-1350s.jpg",
+    "text": "2018-03\n2018-11\n2019-12\n2020-10\n2022-06\n2023-01\nWorldModels\nPlaNet\nDreamerv1\nDreamerv2\nDayDreamer\nDreamerv3\n在latent里预测\nRSSM:h + s\n想象15步+critic\n离散latent\n真机1小时学会走\n一套超参\n在梦里训C\nreward头，联合训练\n边采边训的循环\n五年没变的骨架：在latent里预测·h记历史+z随机·动作是模型的输入\n在梦里训策略，部署只跑策略\n下期：世界模型·第2期\n对吧动辄几几b的模型"
+  },
+  {
+    "second": 1355,
+    "file": "frame-1355s.jpg",
+    "text": "2018-03\n2018-11\n2019-12\n2020-10\n2022-06\n2023-01\nWorldModels\nPlaNet\nDreamerv1\nDreamerv2\nDayDreamer\nDreamerv3\n在latent里预测\nRSSM:h + s\n想象15步+critic\n离散latent\n真机1小时学会走\n一套超参\n在梦里训C\nreward头，联合训练\n边采边训的循环\n五年没变的骨架：在latent里预测。h记历史+z随机\n。动作是模型的输入\n在梦里训策略，部署只跑策略\n下期：世界模型·第2期\n它非常粗糙"
+  }
+]

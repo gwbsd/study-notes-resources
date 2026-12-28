@@ -1,0 +1,117 @@
+[
+  {
+    "second": 30,
+    "file": "frame-0030s.jpg",
+    "text": "01 WORLD MODELS·2018-03-HA& SCHMIDHUBER\n世界模型：给定动作，预测接下来会看到什么\nWORLD\nCONTROL\nMODEL\nNETWORK\nNETWORK\nQOUT\nPREDR\nPREDIN\nN\n左：论文第一张图，ScottMcCloud《理角\n啊这个人呢\n1990年的RNN控制器+RNN世界模型"
+  },
+  {
+    "second": 135,
+    "file": "frame-0135s.jpg",
+    "text": "01WORLDMODELS·结构\n三个模块：V看，M记和预测，C决定\nenvironment\naction\nVAE(V)\nobservation\nworld model\nMDN-RNN (M)\naction\nV:VAE，一帧64x64压成32个数z·M：MDN-RNN，用（z,a,h）预测下-个z的分布：C:线性层，输入[z，\n然后呢重点这个世界模型就m"
+  },
+  {
+    "second": 255,
+    "file": "frame-0255s.jpg",
+    "text": "01WORLDMODELS·训练\n世界模型不看分数，只有C看分数\nSTEP 1\nSTEP4.5\nSTEP2\nSTEP 3\n随机乱开\nCMA-ES进化\n训V\n训M\n10,000局\nC\n回重←Z回\n（z,a,h）→下-个z\n录下画面和动作\n只看每局总分，不用梯度\n4.35m\n0.42\n867\nM\nV·VAE参数量\nM·MDN-RNN参数量\nC·线性层参数量\n看他重建的像不像"
+  },
+  {
+    "second": 315,
+    "file": "frame-0315s.jpg",
+    "text": "01WORLDMODELS·实验·CARRACING\n只给z：632分\n给z和h：906分\nC只看z_t·632±251左右摇摆，急弯冲出\nC看[z_t,h_t]·906±21第一个「解决j这个环境的方法\nC的参数量\n就算解决了这个问题\n非行榜838"
+  },
+  {
+    "second": 415,
+    "file": "frame-0415s.jpg",
+    "text": "01WORLDMODELS·实验·VIZDOOMTAKECOVER\n把C放进M生成的梦里训练，再搬回真实游戏\n1001\nAMMO\nHEALTH\nARM5\n梦里训好的C，放回真实游戏：100局平均1092步，排行榜\n真实画面（左）·V重建出的画面（右）\n820\n梦里不需\n呢它可能有一些错误\n接喂给C"
+  },
+  {
+    "second": 475,
+    "file": "frame-0475s.jpg",
+    "text": "B/\n01WORLDMODELS·作与温度T\nC会钻M的漏洞：梦里满分，真实里崩\n采样温度T·梦里分数VS真实分数\nT\n梦里\n真实\n0.10\n2086\n193\n1.00\n1145\n868\n1.15\n918\n1092\n1.30\n732\n753\n随机策略\n210\n梦里的怪物永远不发火球，火球刚成形就消失\nT越高梦越随机、越难钻，\n太\n作者在早期的实验里面\n再采集的循环，没有做"
+  },
+  {
+    "second": 545,
+    "file": "frame-0545s.jpg",
+    "text": "02 PLANET·2018-11-HAFNER等\nRSSM：确定性的h记历史，随机的s表达多种未\n(a) Deterministic model (RNN)\n(b)Stochastic model (SSM)\n(c)Recurrent state-space model (RSSM)\nencoder、dynamics、\n这个世界模型就绑定了任务\n局D4PG100,000局"
+  },
+  {
+    "second": 575,
+    "file": "frame-0575s.jpg",
+    "text": "10/23\n02PLANET·模型设计消融·CHEETAHRUN\n纯GRU几乎不学，纯随机SSM学得慢\nPlaNet (RSSM)\nStochastic(SSM)\nDeterministic (GRU)\nA3C(100k episodes,proprio)\nD4PG (100k episodes)\n1000\n800\n600\n400\n200\n0\n5\n250\n750\n1000\nGRU只能\n呢这个RSSM模型比其他的模型都好\n并用最好"
+  },
+  {
+    "second": 595,
+    "file": "frame-0595s.jpg",
+    "text": "03DREAMER·训练循环\n策略钻到哪里，下一轮真实数据就修哪里\n真实环境\n存进去\nReplaybuffer\n当前actor采1局\n真实序列（画面，动作，分数）\n新actor回环境\n每100次梯度更新，采1局新数据\n50条×50步\n想象15步\n从每个真实状态出发\n训世界模型\n只在梦里更新actor和critic\n重建+reward+KL\nWorldModels：数据只采一次，V→M→C串行走完，Dreamer：三块一起循环着训l，钻漏洞的那一局本身就是模型最\n比如说抽50条真实的这个序列"
+  },
+  {
+    "second": 645,
+    "file": "frame-0645s.jpg",
+    "text": "03DREAMER·训练循环\n策略钻到哪里，下一轮真实数据就修哪里\n真实环境\n存进去\nReplay buffer\n当前actor采1局\n真实序列（画面，动作，分数）\n新actor回环境\n每100次梯度更新，采1局新数据\n50条×50步\n想象15步\n从每个真实状态出发\n训世界模型\n只在梦里更新actor和critic\n重建+reward+KL\nWorldModels：数据只采一次，V→M→C串行走完：Dreamer：三块一起循环着训l，钻漏洞的那一局本身就是模型最\n我们到真实环境里面"
+  },
+  {
+    "second": 710,
+    "file": "frame-0710s.jpg",
+    "text": "14/23\n05 DREAMERV3·2023-01\n一套超参，8个领域150+任务\nAtari\nProcGen\nDMLab\nMinecraft\n57tasks,200M steps\n16 tasks,50M steps\n30 tasks,100M steps\n1 task,100M steps\n900\n70\n70\n9\n600\nRainbow\nMuZero\nDreamer\n50 30 10\nRainbow\nDreamer\n50 0 10\nDreamer\n63\nR2D2+\nRainbow\nIMPALA\nDreamer\nIMPALA\n300\nPPO\nPPO\nPPG\nPPO\nPPO\nAtaril00k\nProprio Control\nVisual Control\nBSuite\n26 tasks,400K steps\n18 tasks,500K steps\n20 tasks, 1M steps\n23 tasks\n130\n900\n900\n70\n90\nDreamer\n600\nDreamer\nDreamer\n50 230 10\nBootDQN\n600\nDrQ-v2\nDreamer\n50\nD4PG\nDMPO\nPPO\nTWM\nIRIS\n300\nPPO\n300\nPPO\nCURL\nPPO\nDQN\n10\nD\n0\nTuned experts\nUnified configuration\nsymlog·twohot·freebits·回报\n它是呢提出了\n到钻石12M→400M单调提升"
+  },
+  {
+    "second": 750,
+    "file": "frame-0750s.jpg",
+    "text": "14/23\n05 DREAMERV3·2023-01\n一套超参，8个领域150+任务\nAtari\nProcGen\nDMLab\nMinecraft\n57 tasks,200M steps\n16 tasks,50M steps\n30 tasks,100M steps\n1 task,100M steps\n900\n70\n70\n9\n600\nRainbow\nMuZero\nDreamer\n50 30 10\nRainbow\nDreamer\n50 0 10\nDreamer\n630\nRainbow\nIMPALA\nDreamer\nR2D2+\nIMPALA\n300\nPPO\nPPO\nPPG\nPPO\nPPO\nAtaril00k\nProprio Control\nVisual Control\nBSuite\n26 tasks,400K steps\n18 tasks,500K steps\n20 tasks, 1M steps\n23 tasks\n130\n900\n900\n70\n90\nDreamer\n600\nDreamer\nDreamer\n50 230 10\nBootDQN\n600\nDrQ-v2\nDreamer\n50\nTWM\nD4PG\nDMPO\nPPO\nIRIS\n300\nPPO\n300\nPPO\nCURL\nPPO\nDQN\n10\nD\n0\nTuned experts\nUnified configuration\nsymlog·twohot·free bits·\n回\n去掉value的梯度呢\n钻石\n12M→400M单调提升"
+  },
+  {
+    "second": 785,
+    "file": "frame-0785s.jpg",
+    "text": "06 DAYDREAMER·2022-06.WU,ESCONTRELA,HAFNER·UC BERKELEY\nDreamerv2原样搬上4台真机\nA1Quadruped\nUR5Multi-Object\nXArmVisualPick\nSpheroOllieVisual\nWalking\nVisualPickPlace\nandPlace\nNavigation\n模型在物理世界成不成立"
+  },
+  {
+    "second": 825,
+    "file": "frame-0825s.jpg",
+    "text": "06DAYDREAMER·流程\nlearner和actor两个进程，靠replay和checkpo\n通信\nReal World\nReplayBuffer\nActorCritic\nWorld Model\nlearner进程：训世界模型+actor-critic，每20秒存一版新\n也就是每1/20秒读一次这个传感器"
+  },
+  {
+    "second": 870,
+    "file": "frame-0870s.jpg",
+    "text": "16/23\n06DAYDREAMER·流程\nlearner和actor两个进程，靠replay和checkpc\n通信\nRealWorld\nReplayBuffer\nActorCritic\nWorld Model\nactor进程：读传感器→出动作→写replay，20Hz\nlearner进程：训世界模型+actor-critic，每20秒存一版新\n然后把这个东西发给电机"
+  },
+  {
+    "second": 925,
+    "file": "frame-0925s.jpg",
+    "text": "16/23\n06DAYDREAMER·流程\nlearner 和 actor 两个进程，靠replay和checkpc.\n通信\nRealWorld\nReplayBuffer\nActorCritic\nWorld Model\nlearner进程：训世界模型+actor-critic，每20秒存一版新\n所以具体做法就是我从"
+  },
+  {
+    "second": 970,
+    "file": "frame-0970s.jpg",
+    "text": "06DAYDREAMER·流程\nlearner和actor两个进程，靠replay和checkpo..\n通信\nReal World\nReplayBuffer\nActorCritic\nWorld Model\nactor进程：读传感器→出动作→写replay，20Hz，learner进程：训世界模型+actor-critic，每20秒存一版新\nactor"
+  },
+  {
+    "second": 1035,
+    "file": "frame-1035s.jpg",
+    "text": "06DAYDREAMER·流程\nlearner和actor两个进程，靠replay和checkpc.\n通信\nRealWorld\nReplayBuffer\nActorCritic\nWorld Model\nlearner进程：训世界模型+actor-critic，每20秒存一版新\n一个狗如何站起来"
+  },
+  {
+    "second": 1155,
+    "file": "frame-1155s.jpg",
+    "text": "06DAYDREAMER·模型\n编码器融合多模态；想象在latent里并行16K条\nenc\ndec\nenc\ndec\nenc\ndec\nenc\nenc：关节角、图像、深度→离散z\nRSSM不看输入预测未来的z\nreward头让梦里能算分\nactor/critic只在\n就是你没法量化每每一个细节对吧"
+  },
+  {
+    "second": 1215,
+    "file": "frame-1215s.jpg",
+    "text": "06DAYDREAMER·模型\n编码器融合多模态；想象在latent里并行16K条\nenc\ndec\nenc\ndec\nenc\ndec\nenc\nenc:关节角、图像、深度→离散z\nRSSM不看输入预测未来的z\nreward头让梦里能算分\nactor/critic只在\n然后呢decoder从状态重建出每个模态"
+  },
+  {
+    "second": 1285,
+    "file": "frame-1285s.jpg",
+    "text": "06 DAYDREAMER·A1四足\n推倒后10分钟适应；SAC只学会翻身\nA1QuadrupedWalking\n11\nDreamer\nAvg Reward\nSAC\n9\n5\n0\n20\n40\n60\nRobust Locomotion\nMinutes\n训完1小时后用杆子推，再学10分钟\nreward是手\n然后反复把它推倒\n单次运行"
+  },
+  {
+    "second": 1335,
+    "file": "frame-1335s.jpg",
+    "text": "06DAYDREAMER·在线适应\n日出光照突变，性能归零；不改算法，几小时后恢\nXArmVisualPickPlace\nObjects/Minute\n10.0\nDreamer\nsunrise\n7.5\nrecovery\n夜间·64x64\n5.0\n2.5\n0.0\n0\n5\n10\n15\nHours\n日出·64x64\n可以通过自我循环的训练"
+  },
+  {
+    "second": 1370,
+    "file": "frame-1370s.jpg",
+    "text": "2018-03\n2018-11\n2019-12\n2020-10\n2022-06\n2023-01\nWorldModels\nPlaNet\nDreamerv1\nDreamerv2\nDayDreamer\nDreamerv3\n在latent里预测\nRSSM:h + s\n想象15步+critic\n离散latent\n真机1小时学会走\n一套超参\n在梦里训C\nreward头，联合训练\n边采边训的循环\n五年没变的骨架：在latent里预测·h记历史+z随机·动作是模型的输入\n在梦里训策略，部署只跑策略\n下期：世界模型·第2期\n预测下一帧的动作对吧"
+  }
+]

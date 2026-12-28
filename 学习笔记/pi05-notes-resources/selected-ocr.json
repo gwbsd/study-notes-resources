@@ -1,0 +1,112 @@
+[
+  {
+    "second": 45,
+    "file": "frame-0045s.jpg",
+    "text": "26\n●00回顾\nn0：2024-10：上期第13-16页\n回顾π0\n数据·架构·配方，本期按这三条对比π0.5\nvual  Ag11ex\nR5e\n34.2%\n10%\n51%\n13.7%\nMob1le\n13.7%\n16.3%\n数据·n0Fig.4\n架构·πOFig.3\n配方·n0Fig.1\n9.03亿时间步·7种构型·68\nPaliGemma3B+action\n预训练700k步→按任务后训\n类任务\nexpert300M\n练5-100+小时\n全部在实验室采集，9.1%开源OXE；只有动\nflowmatching一次出50步；状态走\n全程flowmatching；评测环境与训练数据同\n作数据\nexpert；只输出动作\n分布\nn0.5的目标\n在训练没见过的家里，只给一句\n架构采用了这个伽鸟\nn02410.24164:π0.52504.16054\nD"
+  },
+  {
+    "second": 105,
+    "file": "frame-0105s.jpg",
+    "text": "3/26\n01前置·概览\nPHYSICALINTELLIGENCE.2025-01→2025-04\nπ0.5之前的两步\n离散token训练，高层／低层分工\nn0.5附录·语言跟随评测的初始场景\n2025-01·n0-FAST·arXiv2501.09747.→第4-7页\nDCT+BPE把1秒动作块压成约30个离散token／臂；自回归训练比flow版π0\n少5xGPU时数，语言跟随更好；一块要解码30一60个token，4090上约750ms\n2025-02.HiRobot·arXiv2502.19417.→第8-10页\n两个PaliGemma3B：高层VLM把开放指令翻成原子指令，低层π0执行；指令准确\n率比零样本GPT-40高40个百分点以上\n2025-04·n0.5（本期）·arXiv2504.16054.CoRL2025.→第11页起\n作者35人·PhysicalIntelligence\n两件事合进一个模型：离散token预训练+flow后训练；同一套权重先出子任务、再\nKevinBlack·DannyDriess·Karl\n出动作\nPertsch\nChelseaFinn·S\n2025-09·openpi发布pi05_base\n当前能直接拿到的最强开源VLA基座；另有pi05_droid/pi05_libero\nKarol Hausman\n作者按字母序；πO的\n我们先讲两篇铺垫工作\nFAST笔记·HiRobot笔记·openpi"
+  },
+  {
+    "second": 135,
+    "file": "frame-0135s.jpg",
+    "text": "26\n01前置·n0-FAST·团队\nPHYSICALINTELLIGENCE:UCBERKELEY.STANF0RD:2025-01:ARXIV2501.09747\nπO-FAST团队与背景\n把动作变回离散token，让自回归VLA训得动\nFASTFig.1·灵巧任务+DROID零样本泛化\n2024-10·n0（上期）\nflowmatching出动作：推理快；训练收敛慢，语言跟随弱\n2025-01·π0-FAST（本页）\nDCT+BPE压缩动作块；自回归训练少5xGPU时数；DROID上第一个零样本部署\n的策略\n同期开源·FAST+通用tokenizer\nHuggingFacephysical-intelligence/fast;openpi有pio_fast_base/\npiO_fast_droid权重\n作者9人·共同一作\nKarlPertsch·KyleStachowicz\n2025-04·π0.5（本期）\nPertsch是上期OpenVLA的共同一作，\n预训练全部用FASTtoken，后训练再接flowexpert→第20页\nStanford→Pl;Stachow\nBerkeley。资深作者CH\n2025-05.KnowledgeInsulation·2505.23705\nLevine\n骨干用FASTtoken监督、flowexpert停梯度，成为π0.6/π0.7的标准配方\n首先这个派Faas团队也是派和\nFAST作者表·openpiREADME"
+  },
+  {
+    "second": 225,
+    "file": "frame-0225s.jpg",
+    "text": "26\n01前置·n0-FAST：问题\nFASTSEC.III：FIG.1：示例数值为自算\nπO-FAST要解决的问题\ntoken按时间切，高频下相邻token几乎不变\nFASTFig.1·分数vs控制频率\n老分桶法：同一个关节1秒内从0.10平滑转到0.30·每维切256个桶，桶宽2/256=0.0078\nComparing Action Tokenizers across\nControl Frequencies\nScore\n50Hz·每步只变0.004，约每两步才跨一个桶→50个token，一半是重复\n140\n141\n141\n142\n142\n143\n143\n144\n144\n145\n145\n146\n146\n147\n共50个\n5Hz·每步变0.05，跨6个桶→5个token，全都不同\n140\n147\n153\n160\n166\nFAST的看法·同一段轨迹的DCT系数·「从0.10到0.30J只在c1里出现一次\n乘y取整→\nk0\nk1\n×48→BPE\n2-3个token\nC49\nData Control Frequency (Hz)\nFAST OpenVLA-style\n学成「抄上一个]\ntoken数与频率无关\n一句话\n按时间切，余\n下一个token与上一个相同→损失=0、梯度\n采样率提高只多出高频里的0，低频系数不变\n=0；有信息的位置只剩偶尔+1\n=30token/秒/臂\ntoken；按频率\n那这样就让他的训练非常困难\n每个\nFAST·Sec.III玩具实验·"
+  },
+  {
+    "second": 315,
+    "file": "frame-0315s.jpg",
+    "text": "01前置·nO-FAST：方法\nACTIONTOKENIZATION·DCT→量化→展平→BPE\nTO-FAST方法\n把1秒的动作块压成几十个token\nFASTFig.4·五步：归一化→每维DCT→乘v取整→低频优先展平→BPE\n124\n12\n3\n12\nDiscrete\nCosine\n-86\nTransform\n(DCT)\nQuantize\n344\n45\nN\nNW\n178\n15\nNormalized action chunk\n(first 2 dimensions displayed)\nFrequency components\n(first 2 dimensions displayed)\nSparse frequency matrix（each dim\nFlatten\nByte\n124\n-86\n178\n12\n124\n344\nPair\n-86\n-45\n178\n12\n15\nEncoding\n(BPE)\n233\n19\n1022\nLow-frequency components first\nCompressed action tokens\n上一页的例子走一遍这五步：50个几乎重复的时间域数值→两个大系数+48个0→两三个token\n700→53\n=30 token / 秒 /\n2个超参\nFAS\n臂\n叠T恤·14维·50Hz·1\nV=10·词表1024·全部可\n100万条\n秒块·13.2x\n与频率基本无关·DR0ID105→\n逆·只训BPE词表，几分钟\n/双臂\n合并成词表里的TOKEN\nFAST.SeC.III·SeC.IV·Alg.1"
+  },
+  {
+    "second": 405,
+    "file": "frame-0405s.jpg",
+    "text": "26\n01前置·n0-FAST：结果\nFIG.1·FIG.6·FIG.11·RTX4090·估读\nTO-FAST结果与代价\n训练快5倍、更听指令；推理慢7倍\nFASTFig.1·评测分数Vs训练步数\nFASTFig.11·通用模型·πO-FASTvsfLow版n0·五任务\n5x faster\nGeneralist VLA Performance\n80\nVLA Training\n%Task Progress\n100\n80\n60\n40\n20\nAVERAGE\nTFAST\n≈0 → ≈85%\n5×少\nDROID零样本\n代价·推理·4090\n750 ms v-\n收桌子20Hz·naive→\nGPU时数·TO-FAST五任务平均\n三所大学·首个不微调直接部署的\n码30-\nFAST；叠T恤=0→=65%\n=flow版π0\nDROID策略\n2B骨\n300M\n但是训练特别慢\nFAST.Fig.1·Fig.6·Fig.11·Sec.VI-E"
+  },
+  {
+    "second": 465,
+    "file": "frame-0465s.jpg",
+    "text": "8/26\n01前置·HIROBOT·团队\nPI:STANF0RD:BERKELEY.2025-02:ARXIV2502.19417\nHiRobot团队与背景\n两个PaliGemma3B：高层出原子指令，低层π0执行\nFig.2·高层VLM出原子指令+回话·低层n0出动作\nUser Prompt /Interjection\nHigh-Level Policy\nRobot\n(VLM)\nVerbal\nResponse\n2022-04·SayCan（上期提过）\nLLM给技能打分选下一步；看不到图像\nLow-Level Language Command\n2024-03.YAYRobot.LucyShi.Stanford\nLow-LevelPolicy\n(VLA)\nActions\n人在机器人做任务时实时用语言纠正；高层出指令、低层执行，高层是从零训的小模型\nJoints\n2024-10.n0（上期）\n低层\n作者15人·一作\nLucyXiaoyang Shi·Stanford·PI\n2025-02·HiRobot（本页）\n资深作者ChelseaFinn·SergeyLevine；Karl\n高层换成PaliGemma3BVLM，低层换成T0；用大VLM合成用户对话来训高层\nPertsch、Brianlchter、DannyDriess三篇都\n在\n2025-04.π0.5（本期）\n高层、低层合成同一个模型→第18页\n发表·开源\nICML2025·未天\n是一系列的原子指令\nHiRobot作者表·YAYRobot2403.12910\nOD"
+  },
+  {
+    "second": 505,
+    "file": "frame-0505s.jpg",
+    "text": "g\n26\n01前置：HIROBOT：方法\nFIG.3：APPENDIXA：动作是真的，对话是反推的\nHi Robot的数据怎么来\n动作没法伪造；会导致这个动作的那句话，可以让大模型反推\n采遥操作示范：D_demo\nFig.3·四步\n人带着机器人做完整任务；每条只有一个粗标签「makeasandwichJ，没有步骤标注，没有用户的话\nCOLLECTION\nROBOT DATA\nANNOTATION\nHUMAN\n<SKILL>\n①人工切段，D_labeled\n切成1一3秒的小段，每段一句原子指令「pickuponepieceoflettuceJ；小幅纠正动作用规则自动抽成\n『move theright armtotheleftj\nSYNTHETIC DATA\nHIGH-LEVEL POLICY\nGENERATION\nTRAINING\n<IMGS>\n<USER>\n②大VLM反推对话·D_Syn\nData-Generator VLM\n喂给它：画面+这段的原子指令+前面做过的步骤。问它：用户说了什么，机器人此刻才会做这个→输出\nHigh-Level Policy\n用户的话+机器人的回话\n<USER>\n<R0BOT SPEECH>\nne something\ncan you get\nsuze,I can\n<ROBOT SPEECH>\n<SKILL>\ngrab you a\nsweet?\nKitKat!\n③训两个模型：各训各的\n高层PaliGemma3B：画面+用户的话→回话+原子指令，数据D_syn+D_labeled；低层rO：原子指\n令+画面→动作，数据D_labeled+D_demo\n例：画面在拿生菜，指令「pickupthelettuce」→用户「能给我加点生菜吗」，机器人\n用户的话\n否定任务\n现场纠正\n特定约束\n回话确认\n澄清\n「好的」；用世界知识：用户「我乳糖不耐」→机器人「好，我不放奶酪]\n错误处理\n动作一点没变\n每1s重跑\n为什么非要合成\n示范里没有对话\n合成的只有语言这一侧·高层没见过动作，低层没\n用户一开口立刻重跑\n·Whisper转文字：回话\n见过用户的话\n听第二就是高层和底层是分开训的\nHi Robot.Sec.4.3\nD"
+  },
+  {
+    "second": 535,
+    "file": "frame-0535s.jpg",
+    "text": "13/26\n02n0.5·数据①\nPRE-TRAININGMIXTURE.MM/ME/CE/HL/WD.POST+VI\n数据·五类来源\nπ0只有一类动作数据；π0.5五类，三类不来自目标机器人\nFig.4·预训练五类·后训练加VI、去CE\n来\n内容\n与目标的关系\nPre-training\n源\nLaboratory\nDiverse mobile manipulator\nHigh-level subtask\nVerbal instruction\ncross-embodinent\nMM\n移动机器人·家务·约400h·约100家\n目标机器人·目\n标任务·2.4%\n1305\nME单/双臂固定机械臂·更多家庭\n不同本体·同类\n911<]0eB197closet\nPack\n环境\n81335\nCE\n实验室跨本体·TO数据扩展版+OXE\n不同环境·不同\nabla\n任务\ncR3761o815oc84a1ten\nSubtaak:\nnove Left ar ferward and pick up r\nFold\nHL\n人工标注：边界框+子任务文本\n高层监督·输出\nDiverse non-mobile manipulator\nMulti-modal web data\n是文本\nbescribe this reg1on:\nPolicy: put plete 1n\nFront legs of elephant\npaete\nWD\n网页图说/VQA/检测·CapsFusion·\n语义知识·没有\n1P1O\n1dy table\nCOCO·Cambrian-7M·PixMo·VQAv2\n动作\nThat kind of pie 1s this?\nite\nVI\n语言遥操作示范·后训练新增→第22页\n高层示范·占\nMM高层样本\nPost-training\n11%\n5+1类\n同一序列\n优势\n泛化靠迁移：目\n预训练五类：后训练加VI、去CE\n动作、子任务、边界框、VQA答案全是token，\n一个模型一起训\n的样本只占2.4\n的机器人和网页\n我们一类类看啊\nn0.5·Sec.IV-C:Sec.IV-D·Fig.4\nBOSTA\nD"
+  },
+  {
+    "second": 555,
+    "file": "frame-0555s.jpg",
+    "text": "12/26\n02n0.5.平台\nMOBILEMANIPULATORS:5OHZ:PD跟踪\n机器人平台\n两种移动双臂平台，18-19维状态／动作\nFig.5·相机x4·双臂·升降·全向底盘\n4x images\nfront&rearcamera\n部件\n数值形态\n相机×4\n前、后、左右腕·RGB；高层用4路，低\n2x6DoFarm+1DoFgripper\n层用腕+前3路\n双臂\n2×6DoF+2个夹爪\n2x wrist camera\n底盘\n全向·3维速度（平移2+旋转1)\n躯干升降\n1-2维\n1-2 DoF lift mechanism\n合计\n18／19维，两种平台各一\n控制\n50Hz目标位姿+底母\n器；无轨迹规划、于\n3DoF holonomic base\nπ0的移动平台3路相机，状态/\n多一路后视相机，只给高层推理用\n然后它是五十赫兹的一个\nn0.5.Sec.IV-E.Fig.5"
+  },
+  {
+    "second": 675,
+    "file": "frame-0675s.jpg",
+    "text": "13/26\n02n0.5·数据①\nPRE-TRAININGMIXTURE.MM/ME/CE/HL/WD.POST+VI\n数据·五类来源\nπ0只有一类动作数据；π0.5五类，三类不来自目标机器人\nFig.4·预训练五类·后训练加VI、去CE\n来\n内容\n与目标的关系\nPre-training\n源\nLaboratory\nDiverse mobile manipulator\nHigh-level subtask\nVerbal instruction\nMM\n移动机器人·家务·约400h·约100家\ncross-embodiment\n目标机器人·目\n标任务·2.4%\n1105\nME单/双臂固定机械臂·更多家庭\n不同本体·同类\nPack\n环境\n81330\nCE\n实验室跨本体·TπO数据扩展版+OXE\n不同环境·不同\nablo\n任务\n0R7688510c841ten\nSubtaak:\nnove Left ar ferxard and pick up r\nFold\nHL\n人工标注：边界框+子任务文本\n高层监督·输出\nDiverse non-mobile manipulator\nMulti-modal web data\n是文本\nPolicy:put plete 1n\nFront iegs ef elephant\nput piete\nWD\n网页图说/VQA/检测·CapsFusion·\n语义知识·没有\nole11\n1dy table\nCOCO·Cambrian-7M·PixMo·VQAv2\n动作\nBhat kind of pie 1s this?\nVI\n语言遥操作示范·后训练新增→第22页\n高层示范·占\nMM高层样本\nPost-training\n11%\n5+1类\n同一序列\n优势\n泛化靠迁移：目\n预训练五类：后训练加VI、去CE\n动作、子任务、边界框、VQA答案全是token，\n的样本只占2.4\n一个模型一起训\n的机器人和网页\n能放在一起训\nn0.5.Sec.IV-C.Sec.IV-D·Fig.4\nSTA"
+  },
+  {
+    "second": 695,
+    "file": "frame-0695s.jpg",
+    "text": "13/26\n02n0.5.数据①\nPRE-TRAININGMIXTURE.MM/ME/CE/HL/WD.POST+VI\n数据·五类来源\nπ0只有一类动作数据；π0.5五类，三类不来自目标机器人\nFig.4·预训练五类·后训练加VI、去CE\n来\n内容\n与目标的关系\nPre-training\n源\nLaboratory\nDiverse mobile manipulator\nHigh-level subtask\nVerbal instruction\ncross-embodiment\nMM\n移动机器人·家务·约400h·约100家\n目标机器人·目\n标任务·2.4%\n1105\nME单/双臂固定机械臂·更多家庭\n不同本体·同类\nPack\n环境\n81330\nCE\n实验室跨本体·πO数据扩展版+OXE\n不同环境·不同\nabla\n任务\ncR37%1815ocb84m1Tten\nSubtaek:\nnove Left anm ferxard and pick up \nFold\nHL\n人工标注：边界框+子任务文本\n高层监督·输出\nDiverse non-mobile manipulator\nMulti-modal web data\n是文本\npescribe thisregion:\nPolicy:put plete 1n\nFront legs of elephant\npaete\nWD\n网页图说/VQA/检测·CapsFusion·\n语义知识·没有\nele 11r\n1dy table\nCOCO·Cambrian-7M·PixMo·VQAv2\n动作\nBhat kind of pie 1s this?\nVI\n语言遥操作示范·后训练新增→第22页\n高层示范·占\nMM高层样本\nPost-training\n11%\n5+1类\n同一序列\n优势\n泛化靠迁移：目\n预训练五类：后训练加VI、去CE\n动作、子任务、边界框、VQA答案全是token，\n一个模型一起训\n的样本只占2.4\n的机器人和网页\n然后直接送给这个VOLA模型去学习\nn0.5.Sec.IV-C"
+  },
+  {
+    "second": 765,
+    "file": "frame-0765s.jpg",
+    "text": "16/26\n02n0.5：架构①\nARCHITECTURE·尺寸与IO相同\nπ0.5 架构\n骨干和expert尺寸不变；输出多了文本，输入多了离散状态\nFig.3·左：预训练，全部输出都是离散token·右：后训练与推理，加actionexpert\npre-training\npost-training&inference\nlanguage subtasks\n“put the plate in the sink“\ndiscretized actions\ncontinuous actions\nopenvocabulary captions\n\"a dog catches a frisbee”\nsubtask prediction\n-1.71.253.141.42\nbounding boxes\n35145223\n“pick up the pillow”\npre-trained VLM\npre-trained VLA\naction expert\nSigLIP （408M）+Gemma (2.6B)\n(300M)\n“clean the kitchen”\n“clean the bedroom\n“pickup the pillow\n“pick up the pillow”\nhigh-level prompt1ow-levelcommand\n“caption the image*\nnoise\n\"localize the gripper”\nmultimodal web&\ntask-specific prompts\nrobot data\nVLM权重·PaLiGemma3B·输入\nVLM权重·输出·自回归\naction exper\n图像3一4张（每张256token）+指令+离散化的\n文本：子任务/图说/边界框·FAST动作\n带噪动作50t\nqt (文本 token)\n听派OFAST那条路\nn0.5.Sec.IV-A·AppendixE·Fig.3"
+  },
+  {
+    "second": 915,
+    "file": "frame-0915s.jpg",
+    "text": "17/26\n02n0.5·架构②\nnOVSnO.5.ATTENTIONMASK\n架构·与πO逐项对比\n两种动作表示互不可见，VLM侧仍是标准VLM\nn0\nn0.5\n骨干\nPaliGemma3B\n相同·SigLIP400M+Gemma2.6B\nFig.17·注意力掩码·深色=可见\naction expert\n300M·从零，全程\n相同尺寸·后训练时才加入\nImage\n参与\n本体状态qt\n线性投影→expert\n离散成文本token→VLM\nImage\n输出\n只有连续动作\n文本（子任务/VQA／框）+FAST动作token+连\n续动作\nStatePrompt\n流时间T\n单独MLP→adaptiveRMSNorm，注入expert每一\nQuery\n拼进动作嵌入\n层\n注意力\n图文/qt/动作三\n前缀·FAST动作·expert动作；两种动作互不可\n块\n见，VLM不看expert\n相机\n3路\n高层4路·低层3路\nActionExpert\n优势\nVLM侧没有新模态、没有新loSS：网页数据、子任务文本、动\nImage\nImage\nProml\n作token用同一套权重、同一个交叉熵训；expert只在后训练\n接上\n都看不到这个结果层的\nn0.5.Sec.IV-A·AppendixE·Fig"
+  },
+  {
+    "second": 975,
+    "file": "frame-0975s.jpg",
+    "text": "18/26\n02n0.5·架构③\nHIERARCHICALINFERENCE·高层→低层\n同一个模型先出子任务，再出动作\n高层文本，低层动作，一套权重\nFig.3右半·推理：先采样子任务文本，再以它为条件去噪出动作\npost-training &inference\n①高层·4路相机+总任务\n“clean thebedroom”→自回归采样子任务\n“pick up the pillow”\ncontinuous actions\nsubtaskprediction\n②低层·3路相机+\n10步去噪→50步动作块，执行\n“pickup thepillow\n③每个动作块重来\npre-trained VLA\naction expert\n(300M)\n高层频率低于低层；同一个transformer、同一套权\n重\n“clean the bedroom\"\n\"pick up the pillow\n谁出子任务\n模型数\nhigh-levelpromptlow-levelcommand\nnoise\nπO-HL（上期)\n高层另一个VLM+πO\nHi Robot\n两个PaliGemma3B，\n分解·动作只依赖子任务，不看总任务\nT(at:t+H,  1 0t, ) = π(att+H I o, e) · π(e I 0t, )\nT0.5\n1个：子任务预测和动\n出\n底层并不需要理解这个清理\nn0.5.Sec.IV-A.Sec.IV-E"
+  },
+  {
+    "second": 1025,
+    "file": "frame-1025s.jpg",
+    "text": "19/26\n02n0.5·架构④\nFIG.13·同一个低层，换不同的高层·估读\n架构·优势的证据\n自己出子任务，好于人类专家和零样本GPT-4\nFig.13·低层全部用n0.5，只换高层\n高层\n含义\n平均进度\n100%\nT0.5\n模型自己出子任务\n~78%\nimplicit HL\n训练含HL数据，推理不出子任务\n70%·p=0.144\n80%\n（p=0.144)\nhuman HL\n人类专家实时下子任务\n~63%·p=0.016\n(p=0.011)(p=0.009)(p=0.008)\n(p=0.016)\nAverage TaskProgress\nno HL\n训练也不含HL数据\n≈62%\n（p=0.002)\n60%\nnoVI / noWD\n去掉语言遥操作/网页数据\n~60%/≈60%\nGPT-4\n零样本，给任务描述+常用标签表\n≈57%·p=0.002\n40%\n优势\n高层用机器人数据训过才管用；不显式出子任务也有\n20%\n=70%，收益大半来自把子任务预测数据放进训练\n0%\nπ0.5\nimplicit HL no HL\nnoVI\nnoWD\nGPT-4 HL human HL\n它只有57%等等\nn0.5·Sec.V-E·Fig.13·柱状图无数值，为估读\nVIS\nD"
+  },
+  {
+    "second": 1095,
+    "file": "frame-1095s.jpg",
+    "text": "20/26\n02n0.5·训练①\nPRE-TRAINING280K.POST-TRAINING80K\n训练·先离散、后flow\n预训练当普通VLM训l，后训练再接actionexpert\nFig.3左半·预训练：四种输出都是token\npre-training\n预训练\n后训练\n步数\n280k\n80k\nlanguage subtasks\n“put the plate in the sink\"\ndiscretized actions\n-171234142-72-135\n动作表示\nFAST离散token·a=\nFASTtoken+flowexpert·a=10·expert随机初\nopenvocabularycaptions\n“a dog catches a frisbee”\n0\n始化\nbounding boxes\n335145223\n损失\n文本交叉熵（含动作\n交叉熵+α×flowmatching\ntoken)\npre-trained VLM\n数据\nMM+ME+CE+HL+\nMM+ME（成功、不超长）+WD+HL（多环境）+\nSigLIP（400M)+Gemma （2.6B)\nWD\nVI;去掉CE\n目的\n广：吸收异构来源\n专：家庭移动操作+实时推理\n\"clean the kitchen\"\n\"pick up the pillow\"\n\"caption the image\"\n式（1）·两项相加，α决定expert参不参与\n\"localize the gripper\"\nE[ H(x1:,f(o, e) + α I/  - at+H - f(at\nmultimodal web &\nt:t+\ntask-specific prompts\nrobot data\nπ0：全程flow，700k步，再按单个任务后训练5-100+小时；r0\n作”这一整个领域\n新增一类语言的遥操数据\nn0.5·Sec.IV-B·Sec.IV-C\nSe"
+  },
+  {
+    "second": 1125,
+    "file": "frame-1125s.jpg",
+    "text": "21/26\n02n0.5.训练②\nFIG.12：FIG.16：同一批跨本体数据：可比步数：估读\n训练·优势的证据\n与π0、与“πO+混合配方”比\nFig.12.\nmock家庭4任务\nFig.16·语言跟随\n100%\nTO.5\n100%\nAverage TaskProgress\nπo-FAST+\nπO.5\nFlow (no HL)\n80%\n80%\nπo-FAST+\nπo300k\nFlow (no HL)\nπo80k\nπo300k\n60%\n60%\nπ080k\n40%\n40%\n20%\n20%\n0%\ndishes\nitems\nlaundry\n0%\nmake bed\nFollowRate\nSuccess Rate\nin sink\nin drawer\nbasket\n≈92·55.42\n≈77% vs\n优势·两段各拿一头\nT0到300k步\n离散token预训练：训\n· 18%\n≈18%\n仍差\n得快、听得懂指令；\ndishes in sink·n0.5\n跟随率·n0.5vsπ0300k；\nflow后训练：10步去\nTO-FAST\nπ0-FAST+FloW.n0300k\nπ0-FAST+FloW=68%\n无HL\nπ080k\n噪、连续精细动作\n你派0只有18%和42%左右\nπ0.5.Sec.V-D·AppendixC\nST\nOD"
+  },
+  {
+    "second": 1165,
+    "file": "frame-1165s.jpg",
+    "text": "22/26\n02n0.5：训练③\nVERBALINSTRUCTION：后训练新增的监督\n后训练新增：语言遥操作\n人只发子任务指令，动作由已训好的低层做\nFig.4·VI列\nVerbalinstruction\n①低层策略在跑\nPut cup in sink\n已训好的低层策略控制机器人；人不碰遥操作手柄\n②专家看场景，实时下子任务\n“Putcupinsink”→机器人执行；做完再给下一条\nPlace pillow on bed\n③记录的是高层示范\n(观测，总任务）→子任务的配对；策略实际做的事可以重标（Policy:putplateinsink→Relabeled:\nput plate on rack)\n④用量很小\n只占MM高层样本约11%；后训练时与HL、WD一起训\nPolicy: put plate in sink\nRelabeled: put plate on rack\n≈78% →≈60%\n优势\n高层示范不需要遥操作\n去掉VI·p=0.009·Fig.13\nPolicy:push the top drawer\n嘴，采得快、便宜，模\nRelabeled:pick up blue shirt\n步该做什么”\n平均进度就会从这个78%掉到60%\nn0.5.Sec.IV-D.Se"
+  },
+  {
+    "second": 1195,
+    "file": "frame-1195s.jpg",
+    "text": "23/26\n02n0.5·实验①\nFIG.6·APPENDIXB：全部是训练没见过的环境\n实验·评测环境与打分\nmock房间做对照实验，真实家庭做最终评测\nFig.6·左：mock厨房/卧室·右：真实厨房/卧室\nMock Kitchens\nReal Kitchens\nMockBedrooms\nReal Bedrooms\n4个任务\n10次／任务\n一句指令\n进度\ndishes in sink8分·\n40次/策略·交替执行·双\n“placethedishes inthe\n按rubr\nitemsindrawer4分\n侧t检验\nsink”，2-5分钟·子任务模型\n一半盘子\nlaundrybasket3分·make\n自己出\nbed5分\nn0.5·Sec.V.AppendixB·Fig.6"
+  },
+  {
+    "second": 1245,
+    "file": "frame-1245s.jpg",
+    "text": "24/26\n02n0.5：实验\n2\nFIG.7：3个真实家庭·两种机器人·估读\n实验·真实家庭\n三个家各做厨房+卧室任务\nFig.7a·蓝字是模型自己预测的子任务\nFig.7b·每任务10次的平均进度\nHome 1\n100%\nHuman:“put the\nitems in the drawer\npull out the toppick up tong\n80%\nHL prediction:\npullout the\nput tong into\npush the top\nAverage Task Progress\ndrawer\nright drawer\ndrawer\ndrawer\nHome 2\n60%\nBedroom laundry in basket\nBedroom laundry in basket\nHuman:“place the\nKitchen items in drawer\nKitchen items in drawer\nBedroom laundry basket\nKitchen dishes in sink\nBedroom laundry basket\nKitchen dishes in sink\nKitchen items in drawer\nKitchen dishes in sink\ndishes in the sink\"\nHL prediction:\npick up plate\nput plate in the\nput cup in the\npick up the spoon pick up bowl\n40%\nsink\nsink\nHome3\nHuman:“put the\n20%\nlaundry in the\nlaundry basket\"\nHL prediction:\npick up shirt\npick up shirt\nput clothes in\nput the shirt in\nput clothes in\nthe laundry\nthe laundry\nlaundry basket\n0%\nbasket\nbasket\nReal Home 1 Real Home 2\nReal Home 3\nMock Environments\n≈65-94%\n2-5 min\n结论\n端到端VLA第-\n真实家庭各任务进度·与mock环境相当\n多阶段任务·只给高层指令\n过的真实家庭里\n的这种复杂动作的一个模型\nπ0.5·Sec.V-A·Fig.7·柱状\nBOS\n友"
+  },
+  {
+    "second": 1305,
+    "file": "frame-1305s.jpg",
+    "text": "25/26\n02n0.5·小结\nDATA·ARCHITECTURE·RECIPE\nπ0.5小结\n三条各改了什么，各带来什么\npost-training& inference\n%001\n0.5\nFlow(no HL)\nxo-FAST+\nAverage Task Progress\n88%\ng300k\n60%\nsubtask prediction\n68%\n80k\n40%\n20%\n1n-donain data no pre-tratning\n8%\n60\n86\n188\ndishes\nitems\nlaundry\nhigh-1evelpronpt\n1ow-levelcomm\nin sink\nin drawer\nbasket\nmake bed\nrof Locations\n数据·第13-15页·Fig.8\n架构·第16-19页·Fig.3\n训练·第20-22页·Fig.12\n一类→五类来源；目标机器人\n尺寸不变；输出加文本，状态改\n先280k步离散token，再80k\n的家务数据只占2.4%\n离散；同一个模型先出子任务再\n步接flowexpert；后训练新增\n出动作\n语言遥操作\n优势：104个地点、没见过测试家在测试\n家训过；不做co-training=5%；网页数据\n优势：自己出子任务~78%，高于人类专家\n优势：训得快、听得懂指令，又保住10步去\n管陌生物体\n63%和零样本GPT-4~57%\n噪的实时性；π0训到300k步仍差\n局限·论文自述+我读出来的\n评测任务仍是训练里有的类别，泛化的是环境和物体；每步先解码子任务文本，延迟高于πO\n有记忆→下期πO\n这样就是可以保证我输出的时候\nn0.5·Sec.VI·调研笔记\nBOSZ"
+  }
+]

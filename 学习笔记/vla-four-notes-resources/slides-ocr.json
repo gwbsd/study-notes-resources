@@ -1,0 +1,242 @@
+[
+  {
+    "requested": 25,
+    "second": 24,
+    "file": "sample-0025.jpg",
+    "text": "开源VLA微调测评·第37期\n都上过真机\n16\n轮真机\n1\n次完整成功\n秒上限\n每个模型都上\n抓柠檬放进院\n同一份数据，四个都调过\n12,909.\nWAL1.0SS.05\n6\n上\n引言\n都上过真机"
+  },
+  {
+    "requested": 65,
+    "second": 65,
+    "file": "sample-0065.jpg",
+    "text": "00时间线论文/权重放出的时间\n一年零三个月，四家的最新版都放出来了\n2025-04.权重2025-09\n2026-02\n2026-05\n2026-07\nTtO.5\nGR00TN1.7\nWALL-OSS0.5\nLingBot-VLA2.0\nPhysical Intelligence约\n0.3B\n英伟达·38\n自变量机器人·4.16B\n蚂蚁灵波·6B\n机械臂：单臂、双臂、移动双臂\n人形、双臂为主，也有单\n双臂为主，带底盘、升降、头\n单警到人形、巧手，20种本体\n01-05\n大家最常用的一个模型\n模型特点"
+  },
+  {
+    "requested": 115,
+    "second": 115,
+    "file": "sample-0115.jpg",
+    "text": "00时间线论文/权重放出的时间\n一年零三个月，四家的最新版都放出来了\n2025-4权重2825-9\n2026-02\n2026-85\n2026-07\nTtO.5\nGR00TN1.7\nWALL-OSS0.5\nLingBot-VLA2.0\nPhyslcal ntelligence的2B+0.3B\n英伟达38\n自变量机器人·4.16B\n蚂蚁灵波6B\n机械臂：单臂、双臂、移动双臂\n人形、双臂为主，也有单臂\n双臂为主，带底盘、升降、头\n单警到人形、巧手，20种本体\n01:55\n蚂蚁公司出的一个Vola模型\n模型特点"
+  },
+  {
+    "requested": 160,
+    "second": 160,
+    "file": "sample-0160.jpg",
+    "text": "00全景自绘\n每个模型都按这四格讲：架构·训练·推理·数据\n训练：预训练目标·微调默认\n图像1-4路\n视觉语言骨干\n动作专家\n动作块\n一句指令\n看图：听指\n从提声去噪出动作\n米1-2秒\n本体状态\n来源\n架构：骨干怎么接动作专家\n推理：几步多快\n每个精型控西：华\n02:40\n执行完之后会更新它的新的图像\nVNM架构"
+  },
+  {
+    "requested": 205,
+    "second": 206,
+    "file": "sample-0205.jpg",
+    "text": "01π0.5架构·论文图3\n一个骨干，先说子任务，再出50步动作\npre-training\npost-training&inference\nlanguage subtasks\n\"put the plate In the sink\"\ndiscretized actions\nm\ncontinuous-actions\nsubtask prediction\nopen vocabulary captions\n\"a dog catches a frisbee*\nbounding boxes\npick up the pillo\npre-tralned ViM\npre-trained VLA\nsotleexper\nL2（400M]+\n\"clean the kitchen\nelean the bedroom\nplckap thpi1lo\n\"pick up the pillow*\nhigh-levelpromptlow-levelconmand\n\"ception the ienge'\nnoise\n个千，为算子，再当步\n\"localize the gripper*\ntaok-specific prompto\n03:26\n然后来输出机器人的动作\nVNM架构"
+  },
+  {
+    "requested": 245,
+    "second": 244,
+    "file": "sample-0245.jpg",
+    "text": "01n0.5·架构论文图3\n一个骨干，先说子任务，再出50步动作\npre-training\npost-training&inference\nlanguage subtasks\nput the plete in the sink\ndiscretized actions\ncontinuous actions\nsubtask prediction\nopen vocabulary captions\n\"a dog catches a frisbee\nbounding boxes\n\"pick up the pillo”\npre-tealaed VLM\nactiee expert\ngL3P（400M]0\npre-trained VLA\n（\n\"clean the kitchen'\nclean the bedrooa\npick thepillo\n\"pick up the pillow*\nhigh-levelpronptlow-levelconmand\n\"ception the ienge\nnoise\n个需千，附子任，再0步\nlocalize the gripaer\ntaok-specific prompto\n4×0\n因为这样训练更快\n训练与微调"
+  },
+  {
+    "requested": 285,
+    "second": 285,
+    "file": "sample-0285.jpg",
+    "text": "01n0.5·训经验\nchines.eu/blog/pl05-fine-tuning/2026-10-14截图\n别人是怎么微调n0.5的：一家公司的实战博客\nTrnw ptrteter.eckt\netatevigoccipltsbcostthresti1\nAfu-yfnrtetLnt\nrba ttnerLt\ntivittehehytteneie：lngatet\ncltty-t\nt\n]tft）\nkrielrf dt femtsthieiy.t\n32\nEmniricalresultsfine-\n2\ng o.5onareal\n人会他：\nufacturingtask\nlmgigatfmtitt\nm04:45\n就如果你是要微调派0.5的话\n训练与微调"
+  },
+  {
+    "requested": 330,
+    "second": 330,
+    "file": "sample-0330.jpg",
+    "text": "01n0.5·微调经验Dream\n第三方真机实测：数字是他们的，图按数字重画\n数据多样和部署设置，比超参数重要\n有机器人预可（只用PaGemma）+用x0.5权重\n0.5权76%\nLoRA（rank256）全梦\n全76%\n样4小时：1小睡一5小晒型\n5个路63%\n4%\n第：4h-10h-21n\n10h14\n21.176%\n21h再品1小时西的高量\n+h高票9%\n1小时教助教一再加240实人工干提试造\n+240次干预88%\n不一默认好\n：93%\n05.30m\n然后第二就是Lora微调和\n训练与微调"
+  },
+  {
+    "requested": 380,
+    "second": 381,
+    "file": "sample-0380.jpg",
+    "text": "01n0.5·微调经验·DreamMachlnes博客第三方真机实测，数字是他们的，图按数字重画\n数据多样和部署设置，比超参数重要\n有机器人预越（只用PaGmma）用0.5权\n0.576%\nLoRA（rank256）全调\n76%\n同样4小时：1个一5小场型\n5个号-63%\n40-03\n4h-10h-21n\n10有\n21.h76%\n21h再加1小时西，的高量\n+1高量%\n1小时教助最一再加240实人工干是试题\n+240次于额88\n默认调好\n93%\n06:20\n所以这也告诉我们\n训练与微调"
+  },
+  {
+    "requested": 430,
+    "second": 431,
+    "file": "sample-0430.jpg",
+    "text": "01n0.5微调经验Dream\n第三方真机实测，数字是他们的，图按数字重画\n数据多样和部署设置，比超参数重要\n有机人（只用PaGmma）用0.5权\n0.5权量76%\nLoRA（rak256）余\n70%\n网样4小时：1个睡数一5小型\n个号63%\n40%\n4h-10-21m\n10h.441\n21176%\n21h再加小时而，的高责量数\n+1h高量购\n小时教助数一再加240人工干是试路\n+240次于题88%\nE\n70%\n-00\n就是我们正常采数据的话\n训练与微调"
+  },
+  {
+    "requested": 480,
+    "second": 481,
+    "file": "sample-0480.jpg",
+    "text": "01n0.5微调经验Dream\nMachins博客\n第三方真机实测：数字是他们的，图按数字重面\n数据多样和部署设置，比超参数重要\nVL\n有机器人账（只用PaGoma）+用x0.5权\n0.5权量76%\nLoRA（rank256）→全调\n全76%\n样4-小时：1.个路-5个\n5个号量63年\n0%\n量4h-10h-21m\n10h04\n21h70%\n21h再品1小时而高量教\n+h高量%\n1小时教动数一再加20款人工干是试\n+240次干88\n08:01\n就是他只改了部署的这一块\n训练与微调"
+  },
+  {
+    "requested": 530,
+    "second": 531,
+    "file": "sample-0530.jpg",
+    "text": "01π0.5微调经验RTC实时动作块P12025-06的论文，不用重训自绘，按博客的默认设置画\nRTC：新块来了，先冻结、再衔接、再自由\n控步·50步1秒-一块50步\n第20抄：队到还列30。享当脏画去下一快\n旧块\n实际执行到前27步\n耐下的作旗\n新块\n接16步\n自由：新峡自己的预测\n再下一块\n样：40去要第47步切过冻7、里1、其念自由\n冻站：推理期\n日块引导去，权重递减，不整事后平均·自由：新块自已的预测\n08.51\n走一段停一段这样\n抖动问题"
+  },
+  {
+    "requested": 580,
+    "second": 581,
+    "file": "sample-0580.jpg",
+    "text": "01n0.5·微调经验·RTC实时动作块P12025-06的论文，不用重训自绘，按博客的默认设置画\nRTC：新块来了，先冻结、再衔接、再自由\n第20：队还察0步\n掌当航观去要下一块\n旧块\n实际执行别算27步\n前下的作做\n维理140\n第27步切到新块\n新峡\n冻7\n接16步\n自由：新峡自己的预则\n再下一块\n周40第47步切过7、指16、其自由\nRTC：开请\n冻：推理期间已起\n导去，权重递减，不是事后平均·自由：新块自已的预测\n09:41\n一种方法就是把几块平均\n抖动问题"
+  },
+  {
+    "requested": 630,
+    "second": 631,
+    "file": "sample-0630.jpg",
+    "text": "01π0.5·微调经验RTC实时动作块P12025-06的论文，不用重训自绘，按博客的默认设置画\nRTC：新块来了，先冻结、再衔接、再自由\n控制步·50步1秒·一块50步\n第20步：队列还到30步掌当酒去要下一块\n旧块\n买际执行到前27步\n购下的作像\n推0\n新块\n西接16步\n自由：新峡自己的预测\n再下一块\n样：第40曼第47步证冻7、重16其余看由\nATG:亲了\n自\n冻焙：推理期间已经按旧\n权重递减，不是事后平均·自由：新块自己的预测\n0x31\n拿当前这个异步到\n抖动问题"
+  },
+  {
+    "requested": 680,
+    "second": 679,
+    "file": "sample-0680.jpg",
+    "text": "01n0.5微调经验DreamMachlnes博客两臂拆箱播零件21小时数据·每设置真机40次\n他们的六条建议\n≈3 万\n5e-5\n全参微调，别用LoRA\n步\nbatch256\nLoRA低23-43个百分点\n就到顶：验证Ioss和真机成功率没关系\n学习率和batch在测的范围里都不敏感\n场景多样>数据量\n干预数据最划算\n部署设置同样值钱\n同样4小时，5个场景比1个！\n0次接管纠正，超过21小时被动\n同一个checkpoint，一收到块就要下一块、\n点\n新旧块衔接20步：53一76→93%\n9\n定要这个全参微调\n总结"
+  },
+  {
+    "requested": 730,
+    "second": 729,
+    "file": "sample-0730.jpg",
+    "text": "01n0.5，微调经验DreamMachlnes博客·两臂拆箱零件21小时数据·每设置真机40次\n他们的六条建议\n≈3 万\n5e-5\n全参微调，别用LoRA\n步\nbatch256\nLoRA低23一43个百分点\n就到顶：验证loss和真机成功率没关系\n学习率和batch在测的范围里都不敏感\n场景多样>数据量\n干预数据最划算\n部署设置同样值钱\n接管纠正，超过21小时被动\n同样4小时，5个场景比1个场景\n同一个checkpoint，一收到块就要下一块、\n点\n新旧块衔接20步：53一76→93%\n3万\n209\n21小时的被动采集\n总结"
+  },
+  {
+    "requested": 780,
+    "second": 780,
+    "file": "sample-0780.jpg",
+    "text": "02GR00TN1.7英伟达Isaa0N1论文2025-03N1.7权重2026-02Apache2.0\n人形没有互联网规模的动作数据，所以用数据金字塔\nN1.7.2026-02\nN1·2025-03\nN1.6\nN1.5\n骨干换威Cosmos-Reason2-2E\n2.2B-Eage-2骨干\n请还调骨干读部4层\n相对末捷位姿动作和人手视费共用\n据金字塔8,376小时\n再加2万小时人手现频\n不是特斯拉的：Cosmos在这是视觉语言模型，不是世界模型\n13:00\n到N1.5 N1.6\nGROOT-N1.7"
+  },
+  {
+    "requested": 830,
+    "second": 830,
+    "file": "sample-0830.jpg",
+    "text": "02GR00TN1.7英伟达Isaa0N1论文2025-03N1.7权重2026-02Apache2.0\n人形没有互联网规模的动作数据，所以用数据金字塔\nN1.7.2026-02\nN1·2025-03\nN1.6\nN1.5\n骨干换威Cosmos-Heason2-28\n2.2B-Eage-2骨干\n请还调骨干顶部4层\n相对末捷位婆动作和人手视装共用\n据金字塔8,376小时\n再加2万小时人手视频\n不是特斯拉的：Cosmos在这量是视觉语言模型，不是世界模型\nSym2看图精指：om1用去主动作\n350\nN1.5 N1.6\nGROOT-N1.7"
+  },
+  {
+    "requested": 880,
+    "second": 880,
+    "file": "sample-0880.jpg",
+    "text": "02GR00T架构N1论文图3N1.7把骨干Eagle-2换成Cosmos-Reason2-2B，其余结构相同\nSystem2看图听指令，System1用DiT去噪出动作\nSystem2：图+指令一中间层特征，每次观测只算一次·System1：特征+状态+加噪动作块→去噪方向，走K次·绿\n色=每种本体一套的小网络\nImuige\nImage Observation\nTokens\nEnoode\nVision-Language\nMor\nDiffusion\nLanguege lnstruction\nTransformer\nPick up the industry\nTokonize\nSystem2\nobeEaen\nyellowbin,\nTeat\nSystem\nMotor Action\nTokons\nEncoda\nRebet State\nDenoising\n那同时还\n40\ntwo里面的这个\nGROOT-N1.7"
+  },
+  {
+    "requested": 930,
+    "second": 930,
+    "file": "sample-0930.jpg",
+    "text": "02GR00TN1.7·推理N1论文+官方README+我们实测\n四个里推理最快的一个\n63.9\n~0.1s\n步\nms\n去骤只跑1B的DT，干每次观测只算一次\nN1论文：L40上出一块16步动作\n我们在H200上实测的单次推理\n16→40步\n[-1, 1]\nONNX·TensorRT\n动作块：我们16步，N1.7最长40步\n输出先截断再反缩放\n83.0\n-1\n15:30\nGROOT-N1.7"
+  },
+  {
+    "requested": 980,
+    "second": 981,
+    "file": "sample-0980.jpg",
+    "text": "02GR00T·数据N1论文图2+附录图N1.7官方README\n金字塔8,376小时，N1.7再加2万小时人手视频\nReal-WorldData\nSynthetic Data\nEG\n4D\nreddit\nWebData&\nHuman Videos\nraww\n业字83小时，了再\n用Rob(\n10:20\n条人类\nGROOT-N1.7"
+  },
+  {
+    "requested": 1030,
+    "second": 1028,
+    "file": "sample-1030.jpg",
+    "text": "WALL-OSS 0.5\nWALL-OSS0.5\n就是国内自变\nIOSS 0.5\nGROOT-N1.7"
+  },
+  {
+    "requested": 1080,
+    "second": 1081,
+    "file": "sample-1080.jpg",
+    "text": "03WALL-OSS0.5架构·技术报告图2\n两套权重，一个注意力：VL专家+动作专家\nMultimodal CE Loss\nDiscrete Action CE Loss\nContinuous Action FM Loss\n(Generalizatiee Ancbor)\n(Gradieat Bridge)\n(Precise Action)\nLHHead\nFM Head\nVLExpert\nAction Expert\nFFN\nFFN\nJoint Attention\nOKV\nQACV\nisianLaquog\nHvoouscrete Actueu\nVLEncoder\nRVo Tokenizer/Proiector\n两客权惠\n一个理力ML考京+请市专\nIsage & Instruction\n那\n8:01\nWALL-OSS0.5"
+  },
+  {
+    "requested": 1130,
+    "second": 1131,
+    "file": "sample-1130.jpg",
+    "text": "03WALL-OSS0.5训练技术报告2.2节WalI-X代码\n三条目标各管一件事，公开的微调只剩flow这一条\n①离散动作token交叉\n②多模态预测交叉焙\n③连续动作flowmatching\n把强楼度送进骨干·样度桥\n保住看图说话·泛化错\n部著时真正用的精换动作\n同一个MoT骨干：VL专家+动作专家\n公开的微调：只有flow·只全\n很强的这种梯\nWALL-OSS0.5"
+  },
+  {
+    "requested": 1180,
+    "second": 1181,
+    "file": "sample-1180.jpg",
+    "text": "03WALL-OSS0.5推理·技术报告2.3节+公开代码+我们实测\n每步去噪整个主干重算一遍，四个里最慢\n公开代码：视觉编码器算一次，10步里VL专家和动作专家每步重跑：论文的21Hz是加速版，没放出来\n21/15 Hz\n10\n0.49\n步\nS\n去噪：每步把图文、状态、动作token全部\n段们在H200上实测，四个里最慢：执行器\n论文：5090,224/448²,CUDAGraph\n重过一通3B主干\n上限0.6\n+算子融合，比e0gr快4x\n0.2-0.3\n-12\n关节空间要自\nGB\n每步老理\n四个蛋季\n官方服务把状态当末端\n部署文档：5090开加速：不开约1.5s\n上推理占的显存\n400\n0.2-04.\n它推理是最慢\n9x41\nWALL-OSS0.5"
+  },
+  {
+    "requested": 1230,
+    "second": 1229,
+    "file": "sample-1230.jpg",
+    "text": "03WALL-OSS0.5数据·技术报告图4\n20多种本体，动作全部换算成末端位姿\nAction trajectorycomposition\nEmbodimentcomposition\nOpen-source subsets\nAgilotWorid Beta\nRoboMIND v2.0\n21:74\nFractal\n%E21\nRealomin\n160\nOpn-toutco\nDROID\n10.7%\nSeif-callecteu\nRoboCOIN\n60%\nRoboMIND vl\n3日%\nRoboChallenge\n16%\nBRIDGEV2\n20\nGalaxea Open-Worid\n2.4%\n全部转化成\n20.29\nWALL-OSS0.5"
+  },
+  {
+    "requested": 1280,
+    "second": 1277,
+    "file": "sample-1280.jpg",
+    "text": "LingBot-VLA 2.0\nLingBot-VLA2.0\n然后接下来再讲这\n2m19on\nWALL-OSS0.5"
+  },
+  {
+    "requested": 1330,
+    "second": 1330,
+    "file": "sample-1330.jpg",
+    "text": "04LingBot-VLA2.0蚂蚊灵波技术报售+权重2026-07Apacho-2.0\n从实验室到应用：数据、动作空间、预测未来\n同门\n2.0改了三件事\nLingBot-VA·2026-01\n①数据管线重做\n根频动作世界模至\n6万小时、20种本体，加1万小时人手视题\nLingBot-Depth\n深度模型，这次当老师\n②动作空间扩到全身\nLingBot-VLA1.0\n手臂、末，爽爪，巧手、睡、头，底盘，55维\n上一版\n③预测未来当代理任务\nLingBot-VLA2.0·2026-07·6B\n深度给凡何：视频特征给清文对序\n从童到用：作润\n对吧它的数据首先更\n2210m\nLingBot-VLA..."
+  },
+  {
+    "requested": 1380,
+    "second": 1380,
+    "file": "sample-1380.jpg",
+    "text": "04LingBot-VLA2.0架构技术报告图1左半从上往下统一动作空间→理解专家→MoE动作专家\n先统一动作，再看图听话，MoE出动作\n输入：三路图+指令+两组查询+状态+加噪动作：输出：动作块·两组查询学什么，下一页\nUnify\nActionSpace\nArm7D/6D\nEEFD\nGripperiD\nMove3D\nWt4D\nHead2D\nHand6D\nLingBot-Depth\nDetall of MoE Layer\nContinueus Actenis\nDINO-Video\nAction Expert with\nUnderstanding Expert\nMoELayers\nNosed Actiors\n这样的话人形和单臂\n-23:00\nLingBot-VLA..."
+  },
+  {
+    "requested": 1430,
+    "second": 0,
+    "file": "sample-1430.jpg",
+    "text": "先质一动作，再看图话，E认作\n23元50m\n个人观点，仅供参考\nLingBot-VLA..."
+  },
+  {
+    "requested": 1480,
+    "second": 1430,
+    "file": "sample-1480.jpg",
+    "text": "04LingBot-VLA2.0双查询蒸耀技水报告图1右半+4.2节\n两组查询学两个老师：深度管几何，视频特征管未来\n老师只在训练时出现，上机只要RGB，不需要深度相机\nLingBot-Depth&DINO-Video\nCurrert Targets\nFuture Targets\nDistillation Loss\nCurrentQueties\nFutufe Queries\nAignmerit Layens\nLinear-Norm\nCross Attention\nLinear\nment Queties\nVLM\nQuerios\n然后让他看同一张图"
+  },
+  {
+    "requested": 1530,
+    "second": 1531,
+    "file": "sample-1530.jpg",
+    "text": "04LingBot-VLA2.0·双查询蒸辑技水报告图1右半+4.2节\n两组查询学两个老师：深度管几何，视频特征管未来\n老师只在训练时出现，上机只要RGB，不需要深度相机\nLingBot-Depth&DINO-Video\nCurrent Targets\nFuture Targets\n中\nDistillation toss\nCurrentQueties\nFuture Queries\nCedfFHuture\nAlignment Lyens\nLinear-Norm\nCross Attention\nLinear\ngrmentQueries\nVLM\nQuerios\n当前查询对齐当前帧的两种特征"
+  },
+  {
+    "requested": 1580,
+    "second": 1581,
+    "file": "sample-1580.jpg",
+    "text": "04LingBot-VLA2.0训练官方README的可视化+接术报告4.2节\n老师教出来的效果：RGB进去，深度和未来都猜得出\nDepth-TargetDepth-Pred\nDlNO-Target\nDINO-Pred\nFutureimage\nDepth-TargetDepth-Pred.\nDINO-TargetDINO-Pred\n左半边们是当前的帧"
+  },
+  {
+    "requested": 1630,
+    "second": 1631,
+    "file": "sample-1630.jpg",
+    "text": "04LingBot-VLA2.0推理官方代码+我们实测\n四个里最大，不开编译追不上执行器\n10\n50\n0.22\n步\n步\n去噪\n官方默认动作块：我们改成20步\nH200开torch.compile\n0.69\n6B\nFP32=BF16\nS\n开编译后一样快\n不开编译，超过执行器0.6秒上限\n四个里最大\n或者一些呢开torchcompile呀这种"
+  },
+  {
+    "requested": 1680,
+    "second": 1682,
+    "file": "sample-1680.jpg",
+    "text": "05对比·四个放在一起\n哪个对你的数据对口，看预训练动作空间那一行\nno.5\nGR00T N1.7\nWALL-OSS0.5\nLINGBOT-VLA2.0\n机构·大小\nPhysicalIntelllgence·2B+0.3B\n英伟达·3B\n自变量机器人·4.16B\n蚂蚊灵波·6B\n主打本体\n机械臀单臂、双臂、移动双臂\n人形、双臂为主，也有单臂\n双臂+底盘、升降、头\n单臂到人形、灵巧手，20种\n骨干\nPaliGemma\nCosmos-Reason2-2B\nGwen2.5-VL-3B\nQwen3-VL-4B\n动作专家\n逐层读骨干特征\nDiIT，只取中间一层\nMoT，联合注意力\nMoE，32选4\n训练目标\n离散token+flow\nflow\n离散+多模态+flow\nflow+两个老师蒸馆\n微调默认\n全参或LoRA\n冻结骨干\n只全参\n全参\n推理\n10步去噪·50步块\n4步·16步块·=0.1s\n10步（每步重算主干）·1秒峡·0.49s\n10步·50步块·0.22s\n预训练数据\n五类共调，约400h家务\n8,376h+2万h人手视频\n20多本体，100万+轨迹\n6万h，含1万h人手视频\n预训练动作空间\n关节/末端都有\n相对末端位姿\n26维末端位姿，无关节\n65维，含手臂关节\n许可\n开源权重+openpi\nApache2.0\n代码Apache-2.0\nApache-2.0\n然后wall是两套两套权重"
+  },
+  {
+    "requested": 1730,
+    "second": 1732,
+    "file": "sample-1730.jpg",
+    "text": "05对比·四个放在一起\n哪个对你的数据对口，看预训练动作空间那一行\nn0.5\nGR00T N1.7\nWALL-OSS0.5\nLINGBOT-VLA2.0\n机构·大小\nPhysicalIntelligence·2B+0.3B\n英伟达·3B\n自变量机器人·4.16B\n蚂蚊灵波·6B\n主打本体\n机械臂：单臂、双臂、移动双臂\n人形、双臂为主，也有单臂\n双臂+底盘、升降、头\n单臂到人形、灵巧手，20种\n骨干\nPallGemma\nCosmos-Reason2-2B\nGwen2.5-VL-3B\nQwen3-VL-4B\n动作专家\n逐层读骨干特征\nDiIT，只取中间一层\nMoT，联合注意力\nMoE，32选4\n训练目标\n离散token+flow\nflow\n离散+多模态+fiow\nflow+两个老师蒸馆\n微调默认\n全参或LoRA\n冻结骨干\n只全参\n全参\n推理\n10步去噪·50步块\n4步·16步块·=0.1s\n10步（每步重算主干）·1秒峡·0.49s\n10步·50步块·0.22s\n预训练数据\n五类共调，约400h家务\n8,376h+2万h人手视频\n20多本体，100万+轨迹\n6万h，含1万h人手视频\n炼动作空间\n关节/末端部有\n相对末端位姿\n26维末端位姿，无关节\n55维，含手臂关节\n许可\n开源权重+openpi\nApache2.0\n代码Apache-2.0\nApache-2.0\n这个是呢非"
+  },
+  {
+    "requested": 1780,
+    "second": 1782,
+    "file": "sample-1780.jpg",
+    "text": "06我们的实验一个下午，起点、时长、刚度、摆放一直在调，不算成功率\n36份记录，6次完整抓放\n0.5\n20.98\nLingBot-VLA2.0\n15份4次\nGROOT东\nGROOT全量\n4份：1次\nWALL-0SS0.5\n6份·1次\n招起了自进据\n没/中/\n175\n200\n绿轮起长（6上瓶120）\n并不能真实的代表这"
+  },
+  {
+    "requested": 1830,
+    "second": 1830,
+    "file": "sample-1830.jpg",
+    "text": "06我们的实验一个下午，起点、时长、刚度、摆放一直在调，不算成功事\n36份记录，6次完整抓放\nO.5\nLingBot-VLA2.0\n15份4次\nGROOT东\nGROOT全量\n4份1次\nWALL-0SS0.5\n6份1次\n没/中/\n200\n轮花（5上120）\n我这个这个级别的微调"
+  },
+  {
+    "requested": 1880,
+    "second": 1880,
+    "file": "sample-1880.jpg",
+    "text": "06我们的实验·训练里碰到的·真机上看到的\n各家的坑\n模型\n训练量\n真机上\nr0.5\n关节5归一化放大100倍，loSS尖峰；三路相机只能塞三个固定槽\n8份0次：从不发合爪命令\nGROOT\n相对动作按每步min/max，一开始以为是分位数；骨干要先点许可\n冻结0次：奔苹果；全量1次，有干扰物时奔苹果\nWALL-OSS只见过末端位姿，关节角借槽位：补齐维填一1还是0，误差差4一5倍\n10步块时合爪落在被丢掉的尾步；改16步成1次\nLingBot\n关节动作要显式写relative_type，报错被重试吞掉：最慢，15.3小时\n15份4次：抓起偏晚，换位后反复重试\n因为linbot呢的本体确实很多"
+  },
+  {
+    "requested": 1930,
+    "second": 1932,
+    "file": "sample-1930.jpg",
+    "text": "06我们的实验经验\n这次学到的·下次采集前\n这次学到的\n下次采集前\n预训练动作空间对不对口，比参数量重要\n先修采集程序，录下主臂的命令\n离线误差只能证明装对了、背熟了\n当场标成功/失败，画面里不要有人\n格式转换和归一化的错误不体现在loss上\n重启后查空爪8cm\n部署参数和训练一样重要\n摆放更分散，留验证集\n固定摆放×每模型≥20次再比\n商重周字个有度管尺院，\n严聘江置\n然后还有一点就是这个部署的\n24.40\nLingBot-VLA..."
+  }
+]

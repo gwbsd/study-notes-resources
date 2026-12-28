@@ -1,0 +1,42 @@
+[
+  {
+    "second": 1190,
+    "file": "frame-1190s.jpg",
+    "text": "03路线一\nSpeaker-Follower：反过来训l一个模型，自己造数据\nNeurIPS2018·UCBerkeley等·人写的1.4万条+机器写的17.8万条\n(a) Speaker Training\n(b)Follower Training: Speaker-Driven Data Augnentation\nHumanInstruction:\nWalkpast\nHumanInstruction:\nContinue forward\nthe dining room\nContinue forward\nuntil you can climb\ntable and chairs\nuntil you can climb\nthe three steps to\nthe three steps to\nyourright\npu\nyourright\nSpeaker\nFollower\nSpeaker\nGround-truthroutes\nSampled routes\nGround-truth routes\n出的这个speakerfollower"
+  },
+  {
+    "second": 1200,
+    "file": "frame-1200s.jpg",
+    "text": "03路线—\nSpeaker-Follower:\n反过来训一个模型，自己造数据\nNeurIPS2018UCBerkeley等·人写的4万条+机器写的17.8万条\n(a) SpeakerTraining\n(b） Follower Training: Speaker-Driven Data Augmentation\nHlumanInstruction:\nWalkpast\nHumanInstruction:\nContinue forward\nthe dining room\nContinue forward\nuntil you can climb\ntable and chairs\nuntil you can climb\nthe three steps to\nthe three steps to\nyourright\npue\nyour right\nSpeaker\nFollower\nSpeaker\nGround-truth routes\nSampled routes\nGround-truth routes"
+  },
+  {
+    "second": 1210,
+    "file": "frame-1210s.jpg",
+    "text": "03路线\nSpeaker-Follower：反过来训一个模型，自己造数据\nNeurIPS2018UCBerkeley等·人写的1.4万条+机器写的17.8万条\n(a) Speaker Training\n(b)Follower Training: Speaker-Driven Data Augmentation\nHlumanInstruction:\nWalkpast\nHumanInstruction:\nContinue forward\nthe dining room\nContinue forward\nuntil you can climb\ntable and chairs\nuntil you can climb\nthe three steps to\n00\nthe three steps to\npul\nyourright\nyourright\nSpeaker\nFollower\nSpeaker\nGround-truthroutes\nSampled routes\nGround-truth routes\n也都用的Resnet等等"
+  },
+  {
+    "second": 1220,
+    "file": "frame-1220s.jpg",
+    "text": "03路线\nSpeaker-Follower：反过来训一个模型，自己造数据\nNeurIPS2018UCBerkeley等，人写的1.4万条+机器写的17.8万条\n(a) Speaker Training\n(b)FollowerTraining: Speaker-Driven Data Augmentation\nHumanInstruction:\nWalkpast\nHumanInstruction:\nContinue forward\nthe dining room\nContinue forward\nuntil you can climb\ntable and chairs\nuntil you can climb\nthe three steps to\n00\nthe three steps to\nyourright\npue\nyourright\nSpeaker\nFollower\nSpeaker\nGround-truth routes\nSampled routes\nGround-truth routes\n的模式扩展到更多"
+  },
+  {
+    "second": 3450,
+    "file": "frame-3450s.jpg",
+    "text": "06路线三\nMistral:\n在画面上指一个点，小模型画出轨迹\n2026-07·RobostralNavigate·8B，自家模型不用开源底座·只用一个普通摄像头·全在仿真里训\n\"Turn right after the wooden pillar and leave\nthe room through the doorway.\"\n0.5Hz\nGo to pioxel (48, 64),\nVLM\nmove 4.5m forward,\n0.7m right and\nturn 5°,\n10Hz\n100Hz\nDiffusion\nMotion\nPolicy\nTracking\nController\nContext frame +goal\nCurrent frame\n实际的商用都用这种画点的方式"
+  },
+  {
+    "second": 3630,
+    "file": "frame-3630s.jpg",
+    "text": "07合\nNavGPT-3：大模型当调度员，导航VLA当司机\n2026-10阿德莱德大学等·一作就是NavGPT的一作·R2R-CE81.5%·RxR-CE90.43%，人类90.4%\nInstruction\nRxR-CE Val-Unseen\nNavGPT-3 Runtime\n100\n“Wlall jost paot\nContext construction\nHuman\nNavGPT-390.43\nthe lable ond\nthee snop.\nContextin(S、H.Tk)\n+13.9\n80\nOketiNirr\nNavGPT Planner\nSuccess rate (%)\nFoM\naπP（·|C，T）\n60\nETPNn\nHINR\nObservations\nVialidated tool call\nGrBMM\nReterned state\n4)\nPUVT%\nVLN-BERT\nSe.1\nE\nNavGPTVLA\nSpatial tools\nNavGPT-2\nretm·pairSTOP\n20\nPUVEN\nCMG\nNavGPT\nCK LAW\nTraditional\nDiscnte m6 igatios\nVisited p\nLLM/VLM\nBet shows CE\nEnvironment\nS.E]=Esnone(S.a)\n20\n26\nYear\n然后训练好的这个"
+  },
+  {
+    "second": 3680,
+    "file": "frame-3680s.jpg",
+    "text": "07合源\nNavGPT-3：大模型当调度员，导航VLA当司机\n2026-10·阿德莱德大学等·一作就是NavGPT的一作·R2R-CE81.5%·RxR-CE90.43%，人类90.4%\nInstruction\nRxR-CE Val-Unseen\nNavGPT-3Runtime\n100\n“Wlall jer past\nHuman\nNavGPT-390.43\nthe lable ond\nContext construction\nthee stop.\nC=Contextn（S.H.T）\n+13.9\n80\nNavGPT Planner\nSuccess rate (%)\nP(|C，T）\n60\nETPNn\nHINR\nObscrvatioes\nValidated tool eall\nGrMM\nReturned state\n40\nPUVF%-\nSe.1\nE\nVLN-BERI\nNavGPTVLA\nSpatial tools\nNavGPT-2\nrelm·pairSTOP\n20.\nPIVEN\nCM3\nNavGPT\nCMKLAW\nTrnaditianal\nDKiscnetie savigation\nVirited p\nLLM /VLM\nBet shows CE\nEnvironment\n(S）=EeS.a）\n20\n26\nYear\n对吧一次从3-19秒"
+  },
+  {
+    "second": 3750,
+    "file": "frame-3750s.jpg",
+    "text": "07合源\n八年：两个考场、三条路线，最后合到一起\n考路\nR2R导航图上挑点\nVLN-CE连续环境里一步步走\n真机/物理仿真\nSpeaker-Follower\n路线一\nDUET B\n专门训导航模型\nScaleVLN 地数据\n路线二\nNavGPT\n大模型当大脑\nNavGPT-3\nNaVid\n2026-10合\n路线三\n导航VLA\nNaVILA\nDuaVLN\n2018\n2019\n2020\n2021\n2022\n2023\n2024\n2025\n2026\n听他去使用这些比较好的GPT"
+  }
+]

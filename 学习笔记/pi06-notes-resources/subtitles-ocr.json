@@ -1,0 +1,1706 @@
+[
+  {
+    "second": 1,
+    "text": "大家好我是可lip"
+  },
+  {
+    "second": 3,
+    "text": "我们书接上回啊"
+  },
+  {
+    "second": 5,
+    "text": "上回书咱们说到了这个派0.5"
+  },
+  {
+    "second": 7,
+    "text": "用了更细粒度的标注和更科学"
+  },
+  {
+    "second": 9,
+    "text": "的听两阶段训练分离的架构"
+  },
+  {
+    "second": 11,
+    "text": "的呢两阶段训练分离的架构"
+  },
+  {
+    "second": 13,
+    "text": "让VLA模型有了在没见过的陌生"
+  },
+  {
+    "second": 15,
+    "text": "场景执行高层次指令的能力"
+  },
+  {
+    "second": 17,
+    "text": "那么这一期我们来看一下它"
+  },
+  {
+    "second": 19,
+    "text": "的下一代派0.6又做了什么"
+  },
+  {
+    "second": 21,
+    "text": "那什么是强化学习"
+  },
+  {
+    "second": 23,
+    "text": "强化学习又如何用到VLA模型里面"
+  },
+  {
+    "second": 25,
+    "text": "相信看完这个视频你就全懂了"
+  },
+  {
+    "second": 27,
+    "text": "好 ec.I.Fig.2"
+  },
+  {
+    "second": 29,
+    "text": "我们先看一下这个派0.6它能做什么 C.I.Fig"
+  },
+  {
+    "second": 31,
+    "text": "呢论文其实报了三个结果 C.I.Fig.2"
+  },
+  {
+    "second": 33,
+    "text": "就是一台机器人连续13个小时 C.I.Fig.2"
+  },
+  {
+    "second": 35,
+    "text": "不间断的可以做这个浓缩咖啡 C.I.Fig.2"
+  },
+  {
+    "second": 39,
+    "text": "它还可以到一个从来没去过的家里 C.I.Fig.2"
+  },
+  {
+    "second": 41,
+    "text": "折从来没见过的衣服 C.I.Fig.2"
+  },
+  {
+    "second": 43,
+    "text": "可以做连续两个多小时 C.I.Fig.2"
+  },
+  {
+    "second": 45,
+    "text": "同时它还可以进工厂 C.I.Fig.2"
+  },
+  {
+    "second": 47,
+    "text": "对吧组装真实用的包装的纸箱 C.I.Fig.2"
+  },
+  {
+    "second": 51,
+    "text": "而且在最难的几个任务上 C.I.Fig.2"
+  },
+  {
+    "second": 53,
+    "text": "它的它的吞吐量比只用这个 C.I.Fig.2"
+  },
+  {
+    "second": 55,
+    "text": "大 示范训的版本翻了一倍以上 C.I.Fig.2"
+  },
+  {
+    "second": 57,
+    "text": "也就是拍0.5 C.I.Fig.2"
+  },
+  {
+    "second": 59,
+    "text": "然后失败率减少了一半左右 C.I.Fig.2"
+  },
+  {
+    "second": 61,
+    "text": "那做到这一点需要强大的纠错能力 ec.I:Fig"
+  },
+  {
+    "second": 63,
+    "text": "大开 对吧因为这些复杂的任务 C.I.Fig.2"
+  },
+  {
+    "second": 65,
+    "text": "那如何让它有自主的恢复能力呢 C.I.Fig.2"
+  },
+  {
+    "second": 67,
+    "text": "那其实答案就是 C.I·Fig.2"
+  },
+  {
+    "second": 69,
+    "text": "本期的主角强化学习 C.I.Fig.2"
+  },
+  {
+    "second": 71,
+    "text": "我们来看一下啊呢 ec.I·Sec.III·素材整理S2.1"
+  },
+  {
+    "second": 73,
+    "text": "我们先来看看现在的VOLA是怎么训的 eC.I"
+  },
+  {
+    "second": 75,
+    "text": "就是从派0到派0.5都是这条路 C.I.SeC.III"
+  },
+  {
+    "second": 79,
+    "text": "我们可以管它叫模仿学习 C.I·Sec.III·素材整理"
+  },
+  {
+    "second": 81,
+    "text": "就是什么叫模仿学习 C.I：SeC.III·素材整理 52.1"
+  },
+  {
+    "second": 83,
+    "text": "它就是数据来自人的遥操动作 C.I.SeC.III"
+  },
+  {
+    "second": 85,
+    "text": "然后遥操就是人拿着 C.I：SeC.III·素材整理 52.1"
+  },
+  {
+    "second": 87,
+    "text": "遥控器带着机器人做一遍 C.I·Sec.III·素材整"
+  },
+  {
+    "second": 89,
+    "text": "那我们的训练目标只有一一个 包话 C.I.SeC.III"
+  },
+  {
+    "second": 91,
+    "text": "输入人当时做的那个动作 C.I·SeC.III·素材整理"
+  },
+  {
+    "second": 93,
+    "text": "损失就是我要去模仿这个 ec.I·Sec.III·素材整"
+  },
+  {
+    "second": 97,
+    "text": "模仿这个动作 C.I·SeC.III·素材整理S2.1"
+  },
+  {
+    "second": 99,
+    "text": "那这里有一个很强的呵隐藏的假设 C.I.Sec"
+  },
+  {
+    "second": 101,
+    "text": "就是数据里出现的 C.I·SeC.III·素材整理S2.1"
+  },
+  {
+    "second": 103,
+    "text": "每一个动作都是对的 C.I：SeC.III素材整理 52.1"
+  },
+  {
+    "second": 105,
+    "text": "所有的样本一律平等 C.ISeC.III：素材整理 52."
+  },
+  {
+    "second": 107,
+    "text": "那这个假设其实有两两个问题 C.I:SeC.III"
+  },
+  {
+    "second": 109,
+    "text": "我们来看一下 1·T*0.6SeC.I·素材整理S2.2"
+  },
+  {
+    "second": 111,
+    "text": "第一个问题就叫这个复合误差 1 T*0.6 SeC.I 整理 52"
+  },
+  {
+    "second": 113,
+    "text": "假设这个蓝色的这个带子就是 1 T*0.6SeC.I"
+  },
+  {
+    "second": 115,
+    "text": "示范数据所以所能覆盖的状态 1 T*0.6SeC.I"
+  },
+  {
+    "second": 119,
+    "text": "那橙色的线就是 1:T*0.6Sec.I·素材整理S2.2"
+  },
+  {
+    "second": 121,
+    "text": "模型当前执行的轨迹 1：T*0.6Sec.I素材整理 §2"
+  },
+  {
+    "second": 123,
+    "text": "那当模型自己跑的时候 T*0.6Sec.I·素材整理"
+  },
+  {
+    "second": 125,
+    "text": "其实每一步都会有一点点小误差的 1 π*0.6"
+  },
+  {
+    "second": 127,
+    "text": "这个误差每偏离一点 1：T*0.6SeC.I素材整理 5"
+  },
+  {
+    "second": 129,
+    "text": "它可能还在我们涵盖 1：T*0.6SeC.I素材整理 52"
+  },
+  {
+    "second": 131,
+    "text": "的这个数据分布里面 1：T*0.6SeC.I素材整理 52"
+  },
+  {
+    "second": 133,
+    "text": "因为模型见过类似的画面 T*0.6Sec.I·素材"
+  },
+  {
+    "second": 135,
+    "text": "但是这个误差会累积 1T*0.6Sec.I素材整理 52"
+  },
+  {
+    "second": 137,
+    "text": "这个累积起来状态就 1T*0.6Sec.I素材整理"
+  },
+  {
+    "second": 139,
+    "text": "开始逐渐变得陌生 1:T*0.6Sec.I·素材整理S2.2"
+  },
+  {
+    "second": 141,
+    "text": "就像这个橙色的线一下 1T*0.6Sec.I素材整理"
+  },
+  {
+    "second": 143,
+    "text": "T*0.6Sec.I素材整理S2.2"
+  },
+  {
+    "second": 145,
+    "text": "画面已经是训练数据里 1：T*0.6Sec.I·素材整理"
+  },
+  {
+    "second": 147,
+    "text": "完全没出现过的状态 1：T*0.6Sec.I素材整理 52"
+  },
+  {
+    "second": 149,
+    "text": "模型就没有任何依据 1·T*0.6SeC.I素材整理 52"
+  },
+  {
+    "second": 151,
+    "text": "而这种瞎猜又会制造更大的偏离 1 T*0.6Sec"
+  },
+  {
+    "second": 153,
+    "text": "听那这个模型就走远了对吧 1 T*0.6Sec.I"
+  },
+  {
+    "second": 157,
+    "text": "ec.VI-C·Fig.9·Fig.10·素材整理52.3"
+  },
+  {
+    "second": 159,
+    "text": "那第二个问题其实也也很直接 ec.VI-C.Fig.9"
+  },
+  {
+    "second": 161,
+    "text": "就是因为模仿学习嘛 C.VI-C.Fig.9.Fig.10"
+  },
+  {
+    "second": 163,
+    "text": "永远在模仿groundtruth ec.VI-C.Fig.9·Fig"
+  },
+  {
+    "second": 165,
+    "text": "所以它的上限也就是跟人一样 ec.VI-C.Fig.9"
+  },
+  {
+    "second": 167,
+    "text": "它永远快不过操作员 C.VI-C·Fig.9.Fig.10· 素"
+  },
+  {
+    "second": 169,
+    "text": "这个其实并不是我们想看到的 ec.VI-C·Fig.9"
+  },
+  {
+    "second": 171,
+    "text": "ec.VI-C.Fig.9·Fig.10·素材整理s2.3"
+  },
+  {
+    "second": 173,
+    "text": "所以呢要想突破这两个天花板 ec.VI-C.Fig.9"
+  },
+  {
+    "second": 175,
+    "text": "其实就需要把从原来的模仿 C.VI-C.Fig.9"
+  },
+  {
+    "second": 177,
+    "text": "groundtruth这种模仿学习的范式 C.VI-C"
+  },
+  {
+    "second": 179,
+    "text": "转化到强化学习这种范式 eC.VI-C.Fig.9·Fig."
+  },
+  {
+    "second": 181,
+    "text": "强化学习也就是现在LM ec.VI-C·Fig.9·Fig.10"
+  },
+  {
+    "second": 183,
+    "text": "后训练用的大量的这种范式吧 eC.VI-C.Fig.9"
+  },
+  {
+    "second": 185,
+    "text": "后训练用的大量的这种范式吧 ec.VI-C.Fig.9"
+  },
+  {
+    "second": 187,
+    "text": "在进入派0.6的方法之前 C.III.Sutton &Barto"
+  },
+  {
+    "second": 189,
+    "text": "我们先把这个强化学习说清楚 C.III:Sutton"
+  },
+  {
+    "second": 191,
+    "text": "呢这个强化学习其实它的 C.III:Sutton&Barto"
+  },
+  {
+    "second": 193,
+    "text": "基本原理和LLM用的都差不多 C.III:Sutton"
+  },
+  {
+    "second": 195,
+    "text": "所以不管你是是不是搞机器人的 C.III:Sutt"
+  },
+  {
+    "second": 197,
+    "text": "一下强化学习的概念 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 199,
+    "text": "C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 201,
+    "text": "呢有一个策略叫做派 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 203,
+    "text": "它的输入是当前的观测OT C.III.Sutton&Bart"
+  },
+  {
+    "second": 205,
+    "text": "它的输入是当前的观测OT C.IIISutton&Bart"
+  },
+  {
+    "second": 207,
+    "text": "C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 209,
+    "text": "它的观测其实就是 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 211,
+    "text": "相机的画面加上关节角 C.III:Sutton&Barto20"
+  },
+  {
+    "second": 215,
+    "text": "然后我们会把这个策略 C.III:Sutton&Barto"
+  },
+  {
+    "second": 217,
+    "text": "发送给真实的环境 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 219,
+    "text": "那对应到机器人里面 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 221,
+    "text": "环境就是真实的世界 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 223,
+    "text": "加上桌子上的东西等等 C.III:Sutton&Barto"
+  },
+  {
+    "second": 225,
+    "text": "那这个时候世界会 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 227,
+    "text": "C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 229,
+    "text": "拿到新一期的观观测 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 231,
+    "text": "因为它的有变化了嘛 C.III:Sutton&Barto"
+  },
+  {
+    "second": 233,
+    "text": "它的夹角呀 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 235,
+    "text": "包括摄像机的画面都动了 C.III:Sutton&Barto"
+  },
+  {
+    "second": 237,
+    "text": "这个就OT加一就会再 C.III:Sutton&Barto201"
+  },
+  {
+    "second": 239,
+    "text": "然后呢 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 241,
+    "text": "同时这个环境还会给到一个奖励 C.III:Sutto"
+  },
+  {
+    "second": 243,
+    "text": "奖励就是一个数字 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 245,
+    "text": "告诉你这步做的好不好 ec.III:Sutton& Barto20"
+  },
+  {
+    "second": 247,
+    "text": "那么一条episode就是从这个oo开始 C.III rto"
+  },
+  {
+    "second": 249,
+    "text": "然后动作和观测交替 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 251,
+    "text": "一直到结束的OT C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 253,
+    "text": "这个就是强化学习的基础概念 eC.III:Sutton"
+  },
+  {
+    "second": 255,
+    "text": "C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 257,
+    "text": "然后另外还有4个重要的物理量 C.III:Sutton"
+  },
+  {
+    "second": 259,
+    "text": "对吧第一个就是回报reward C.III:Sutton"
+  },
+  {
+    "second": 261,
+    "text": "也就是这一条episode里 C.III:Sutton&Barto"
+  },
+  {
+    "second": 263,
+    "text": "所有的奖励加起来的总分 C.IIISutton&Bart"
+  },
+  {
+    "second": 265,
+    "text": "那第二点叫价值记作V C.III:Sutton&Barto20"
+  },
+  {
+    "second": 267,
+    "text": "那意思就是从当前这个画面出发 C.III:Suttc"
+  },
+  {
+    "second": 269,
+    "text": "那意思就是从当前这个画面出发 C.III:Sutto"
+  },
+  {
+    "second": 271,
+    "text": "照我现在的这个策略做下去 C.III.Sutton &Ba"
+  },
+  {
+    "second": 273,
+    "text": "预期还能拿多少回报 C.III:Sutton &Barto2018"
+  },
+  {
+    "second": 275,
+    "text": "相当于它是对未来的一个估计 C.III:Sutton"
+  },
+  {
+    "second": 277,
+    "text": "所以叫价值函数 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 279,
+    "text": "这个我们后面细讲 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 281,
+    "text": "还有第三点就是优势advantage C.III:Suttd"
+  },
+  {
+    "second": 283,
+    "text": "记作a也就是它它表示的 C.IIISutton&Barto"
+  },
+  {
+    "second": 285,
+    "text": "就是在这个画面下 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 287,
+    "text": "实际做了我当前这个动作之后 C.III:Sutton"
+  },
+  {
+    "second": 289,
+    "text": "拿到的回报减去 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 291,
+    "text": "价值函数预期的回报 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 293,
+    "text": "因为价值代表了一个平均水平 C.III:Sutton"
+  },
+  {
+    "second": 295,
+    "text": "所以优势表示的是我当前做 eC.IIISutton & B"
+  },
+  {
+    "second": 297,
+    "text": "这个动作会比平均水平好多少 eC.III·Sutton"
+  },
+  {
+    "second": 299,
+    "text": "如果它是正的话 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 301,
+    "text": "说明矣我做这个动作比平均好 C.III:Sutton"
+  },
+  {
+    "second": 303,
+    "text": "说明比平均差 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 305,
+    "text": "那第四个就是我们 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 307,
+    "text": "也就是说我们需要找一个策略派 C.III:Suttor"
+  },
+  {
+    "second": 309,
+    "text": "让回报的预期最大 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 313,
+    "text": "这个就是整个强化 C.III.Sutton& Barto2018"
+  },
+  {
+    "second": 315,
+    "text": "咆其实比较抽象 C.III:Sutton&Barto2018"
+  },
+  {
+    "second": 317,
+    "text": "我当时最最早学强化学习 对应 T*0.6 SeC.III"
+  },
+  {
+    "second": 319,
+    "text": "的时候也是搞的云里雾里 对应 T*0.6 SeC.III"
+  },
+  {
+    "second": 321,
+    "text": "我们举一个生活里的例子 对应 T*0.6SeC.III"
+  },
+  {
+    "second": 323,
+    "text": "然后把它串起来 对应π*0.6Sec.III·Sec.V-C"
+  },
+  {
+    "second": 325,
+    "text": "啊假设啊 对应T*0.6 Sec.III·Sec.V-C"
+  },
+  {
+    "second": 327,
+    "text": "我们就把这个策略换成是 对应 I*0.6 SeC.III"
+  },
+  {
+    "second": 329,
+    "text": "呢外卖骑手送外卖的例子 对应 T*0.6SeC.III"
+  },
+  {
+    "second": 331,
+    "text": "那么环境其实就是我们 对应 I*0.6 SeC.III. Sec"
+  },
+  {
+    "second": 333,
+    "text": "要送外卖的这个城市 对应π*0.6Sec.III·Sec.V"
+  },
+  {
+    "second": 335,
+    "text": "然后从餐厅取取餐开始 对应 T*0.6 Sec.III.SeC"
+  },
+  {
+    "second": 337,
+    "text": "到送到顾客手上结束 对应T*0.6 Sec.III·Sec.V"
+  },
+  {
+    "second": 339,
+    "text": "这是一条完整的episode对吧 对应 T*0.6SeC.I"
+  },
+  {
+    "second": 341,
+    "text": "然后骑手每到一个路口 对应 T*0.6 SeC.III.SeC"
+  },
+  {
+    "second": 343,
+    "text": "我该怎么走往哪拐 对应T*0.6Sec.III·Sec.V-C"
+  },
+  {
+    "second": 345,
+    "text": "这个就是骑手的action动作 对应 I*0.6 SeC.III"
+  },
+  {
+    "second": 347,
+    "text": "好我们一步一步说 对应π*0.6Sec.III·Sec.V-C"
+  },
+  {
+    "second": 349,
+    "text": "奖励就是每一步的分（时间） 对应 T*0.6Sec."
+  },
+  {
+    "second": 351,
+    "text": "每多花一分钟扣一分 对应π*0.6 Sec.III·Sec.V-"
+  },
+  {
+    "second": 353,
+    "text": "就是这个奖励它其实是扣分制的 对应 T*0.6Se"
+  },
+  {
+    "second": 357,
+    "text": "呢也就是理解成它是个负数 对应 I*0.6 SeC.III"
+  },
+  {
+    "second": 359,
+    "text": "它是时间的函数 对应T*0.6Sec.III·Sec.V-C"
+  },
+  {
+    "second": 361,
+    "text": "也就是如果你送到了就不再扣 对应 I*0.6SeC.I"
+  },
+  {
+    "second": 363,
+    "text": "然后如果餐酒了 对应T*0.6 Sec.III·Sec.V-C"
+  },
+  {
+    "second": 365,
+    "text": "或者你被投诉了 对应T*0.6 Sec.III·Sec.V-C"
+  },
+  {
+    "second": 367,
+    "text": "那会一次性扣一大笔 对应T*0.6 Sec.III·Sec.V"
+  },
+  {
+    "second": 369,
+    "text": "比如说一次减50或者减100等等 对应 π*0.6Se"
+  },
+  {
+    "second": 371,
+    "text": "把这一单的分数全部加起来 对应 I*0.6 SeC.III"
+  },
+  {
+    "second": 373,
+    "text": "把这一单的分数全部加起来 对应 n*0.6 SeC.III"
+  },
+  {
+    "second": 375,
+    "text": "也就是这一单的总分 对应n*0.6 Sec.III·Sec.V-"
+  },
+  {
+    "second": 377,
+    "text": "呢说自了就是是负的用达送时 对应 π*0.6SeC.I"
+  },
+  {
+    "second": 379,
+    "text": "加上这个呢你的惩罚 对应 T*0.6 SeC.III.SeC.V"
+  },
+  {
+    "second": 381,
+    "text": "加上这个呢你的惩罚 对应 T*0.6SeC.III.SeC.V"
+  },
+  {
+    "second": 383,
+    "text": "对吧然然后有了这个总分之后 对应 π*0.6Sec."
+  },
+  {
+    "second": 385,
+    "text": "我们就找一种跑法 对应 T*0.6 SeC.III:SeC.V-C"
+  },
+  {
+    "second": 387,
+    "text": "让平均每一单的这个总分最高 对应 I*0.6Sec."
+  },
+  {
+    "second": 389,
+    "text": "也就是平均用时最短呢 对应 I*0.6 Sec.III.SeC"
+  },
+  {
+    "second": 391,
+    "text": "那那问题在于啊 对应 T*0.6 SeC.III:SeC.V-C"
+  },
+  {
+    "second": 393,
+    "text": "你一单要做几百个路口 对应T*0.6 Sec.III·Sec"
+  },
+  {
+    "second": 395,
+    "text": "最后只拿到一个总分 对应n*0.6Sec.III·Sec.V"
+  },
+  {
+    "second": 397,
+    "text": "我是哪个路口拐对 对应 T*0.6SeC.III·SeC.V-C"
+  },
+  {
+    "second": 399,
+    "text": "所以我们需要这个value价值 对应 T*0.6SeC.I"
+  },
+  {
+    "second": 401,
+    "text": "对应"
+  },
+  {
+    "second": 403,
+    "text": "还有advan来解决这木问题这个细粒度 对应"
+  },
+  {
+    "second": 405,
+    "text": "那价值是什么意思 对应n*0.6Sec.III·Sec.V-C"
+  },
+  {
+    "second": 407,
+    "text": "就是你从当前这个路口出发 对应 n*0.6 SeC.III"
+  },
+  {
+    "second": 409,
+    "text": "平均还要多久才能送到 对应π*0.6 Sec.III·Sec."
+  },
+  {
+    "second": 411,
+    "text": "对应 n*0.6 SeC.III:SeC.V-C"
+  },
+  {
+    "second": 413,
+    "text": "就理解成是导航软件对吧 对应 π*0.6SeC.III"
+  },
+  {
+    "second": 415,
+    "text": "导航的比如你的 对应 T*0.6 SeC.III·SeC.V-C"
+  },
+  {
+    "second": 417,
+    "text": "高德地图就是一个价值函数 对应 n*0.6 SeC.III"
+  },
+  {
+    "second": 419,
+    "text": "它相当于把这一单的总 对应 T*0.6 SeC.III.SeC"
+  },
+  {
+    "second": 421,
+    "text": "对应 T*0.6 SeC.III:SeC.V-C"
+  },
+  {
+    "second": 423,
+    "text": "然后这样有了价值value之后 对应 T*0.6SeC.II"
+  },
+  {
+    "second": 425,
+    "text": "我们就可以给每一度单独打分 对应 T*0.6Sec."
+  },
+  {
+    "second": 427,
+    "text": "我们举一个例子啊 对应T*0.6 Sec.III·Sec.V-C"
+  },
+  {
+    "second": 429,
+    "text": "导航说矣 对应π*0.6Sec.III·Sec.V-C"
+  },
+  {
+    "second": 431,
+    "text": "我到目的地需要20分钟 对应 I*0.6 SeC.III.Sec"
+  },
+  {
+    "second": 433,
+    "text": "之后呢你跑了5分钟之后 对应T*0.6SeC.III S"
+  },
+  {
+    "second": 435,
+    "text": "对应 T*0.6 SeC.III:SeC"
+  },
+  {
+    "second": 437,
+    "text": "就可以达到目的地 对应 T*0.6 SeC.III:Sec.V-C"
+  },
+  {
+    "second": 439,
+    "text": "那这个时候我们就算一下吧 对应 I*0.6 SeC.III"
+  },
+  {
+    "second": 441,
+    "text": "就用20减去5 对应T*0.6 Sec.III·Sec.V-C"
+  },
+  {
+    "second": 443,
+    "text": "就说明你比预期多赚了这3分钟 对应 π*0.6Sec"
+  },
+  {
+    "second": 447,
+    "text": "因为预期我本来你跑了5分钟之后 对应 π*0.6"
+  },
+  {
+    "second": 449,
+    "text": "我可能需要15分钟才能到达 对应 n*0.6 SeC.III"
+  },
+  {
+    "second": 451,
+    "text": "但是此时你的导航却说我 对应 I*0.6 SeC.III"
+  },
+  {
+    "second": 453,
+    "text": "只需要12分钟就能到达 对应 I*0.6 SeC.III.Se"
+  },
+  {
+    "second": 455,
+    "text": "你比预期多赚了3分钟 对应 T*0.6SeC.III.SeC."
+  },
+  {
+    "second": 457,
+    "text": "对应 T*0.6SeC.II"
+  },
+  {
+    "second": 461,
+    "text": "比如说是18分钟 对应π*0.6 Sec.III·Sec.V-C"
+  },
+  {
+    "second": 463,
+    "text": "也就是你走的比平均 对应 T*0.6 SeC.III:Sec.V-"
+  },
+  {
+    "second": 465,
+    "text": "导航的报的时间还差了 对应 I*0.6 SeC.III:SeC."
+  },
+  {
+    "second": 467,
+    "text": "那那你这个说明你这一单跑的不对 对应 T*0.6"
+  },
+  {
+    "second": 469,
+    "text": "那那你这个说明你这一单跑的不对 对应 π*0.6"
+  },
+  {
+    "second": 471,
+    "text": "对应 T*0.6 SeC.III.Sec.V-C"
+  },
+  {
+    "second": 473,
+    "text": "就是负的优势 对应T*0.6 Sec.III·Sec.V-C"
+  },
+  {
+    "second": 475,
+    "text": "这个就是整个强化学习 对应T*0.6SeC.III· Sec"
+  },
+  {
+    "second": 477,
+    "text": "我们用一个呢走外卖的例子来解释 对应 T*0.6"
+  },
+  {
+    "second": 479,
+    "text": "我们其实就是让总的 对应 T*0.6 SeC.III.SeC.V"
+  },
+  {
+    "second": 481,
+    "text": "这个reward越来越少 对应π*0.6Sec.III·Sec."
+  },
+  {
+    "second": 483,
+    "text": "就是我们希望你到达顾客 对应 I*0.6 SeC.III"
+  },
+  {
+    "second": 485,
+    "text": "那个用时越来越少越好 对应 T*0.6 SeC.III. Sec"
+  },
+  {
+    "second": 487,
+    "text": "所以强化学习就是在 对应 T*0.6SeC.III.SeC.V"
+  },
+  {
+    "second": 489,
+    "text": "逐渐训练这个事情 对应T*0.6 Sec.III·Sec.V-C"
+  },
+  {
+    "second": 491,
+    "text": "所以所以整整条路线就是这样子 对应 π*0.6S"
+  },
+  {
+    "second": 493,
+    "text": "奖励定义定义目标 对应T*0.6Sec.III·Sec.V-C"
+  },
+  {
+    "second": 495,
+    "text": "然后呢价值会把目标分摊到每一步 对应 π*0.6"
+  },
+  {
+    "second": 497,
+    "text": "然后呢价值会把目标分摊到每一步 对应 *0.6"
+  },
+  {
+    "second": 499,
+    "text": "然后优势的作用就是给每一步打分 对应 T*0.6"
+  },
+  {
+    "second": 501,
+    "text": "然后最后 对应T*0.6Sec.III·Sec.V-C"
+  },
+  {
+    "second": 503,
+    "text": "我们期望你的总奖励越来越大 对应 T*0.6Sec."
+  },
+  {
+    "second": 507,
+    "text": "也就是你的用时越来越少 对应 I*0.6 SeC.III"
+  },
+  {
+    "second": 509,
+    "text": "把两种学法给分开吧 ec.III·AppendixE：素材整理"
+  },
+  {
+    "second": 511,
+    "text": "就是相比于强化学习和 ec.III·AppendixE·素材"
+  },
+  {
+    "second": 513,
+    "text": "这个模仿学习SFT来讲 ec.III·AppendixE·素材"
+  },
+  {
+    "second": 515,
+    "text": "比如说新骑手入职的话 ec.III·AppendixE· 素材"
+  },
+  {
+    "second": 517,
+    "text": "那第一种方法你是跟着 ec.III·AppendixE· 素材"
+  },
+  {
+    "second": 519,
+    "text": "老骑手把路线都走一遍 ec.III·AppendixE·素材"
+  },
+  {
+    "second": 521,
+    "text": "照着走这个就是模仿学习 ec.III·Appendix E"
+  },
+  {
+    "second": 523,
+    "text": "但是呢他就可能你就会形成记忆 C.III· Appen"
+  },
+  {
+    "second": 525,
+    "text": "只会走这个老骑手走过的路 ec.III·Appendix E"
+  },
+  {
+    "second": 527,
+    "text": "他最快也就和老骑手一样快对吧 ec.III·Appen"
+  },
+  {
+    "second": 529,
+    "text": "那第二种就是刚才那条链 ec.III·Appendix E"
+  },
+  {
+    "second": 531,
+    "text": "我自己去跑单 ec.III·AppendixE·素材整理53"
+  },
+  {
+    "second": 533,
+    "text": "按按照我的优势来改改我的跑法 C.III. Appen"
+  },
+  {
+    "second": 537,
+    "text": "自己去呢探索最短的路径是什么 ec.III·Appen"
+  },
+  {
+    "second": 539,
+    "text": "这个就是强化学习 ec.III·AppendixE·素材整理"
+  },
+  {
+    "second": 541,
+    "text": "正确的路线是什么 ec.III·AppendixE·素材整理"
+  },
+  {
+    "second": 543,
+    "text": "他只需要每单的用时跑 ec.III·AppendixE·素材"
+  },
+  {
+    "second": 545,
+    "text": "ec.III:Appendix E"
+  },
+  {
+    "second": 547,
+    "text": "正 完” 那有了这四个概念 照常监督学 版：跑一批单 →改跑法 eC.IVAlg.1Fig.1"
+  },
+  {
+    "second": 549,
+    "text": "正 完” 列 我们就可以呵说说派 照堂监督学 版：跑一批单 →改跑法 eC.IVAlg.1Fig.1"
+  },
+  {
+    "second": 551,
+    "text": "正 完” 0.6大概是怎么做的 列 照常监督学 版：跑一批单 →改跑法 eC.IVAlg.1Fig.1"
+  },
+  {
+    "second": 553,
+    "text": "正 呢派0.6主推的一个方法叫RECAP 99 照常监督学 版：跑一批单 法 C.IVAlg."
+  },
+  {
+    "second": 555,
+    "text": "正 完” 它是分了三步循环 列 照堂监督学 版：跑一批单 →改跑法 eC.IVAlg.1Fig.1"
+  },
+  {
+    "second": 557,
+    "text": "正 那第一步就是采数据呢 99 列 照堂监督学 版：跑一批单 →改跑法 eC.IVAlg.1Fig.1"
+  },
+  {
+    "second": 559,
+    "text": "正 把当前的策略部署到真机上跑任务 当 列 照堂监督学 跑一批单 eC.IVAlg"
+  },
+  {
+    "second": 561,
+    "text": "正 然后给每个episode标一个 22 列 照常监督学 版：跑一批单 →改跑法 eC.IVAlg.1Fig"
+  },
+  {
+    "second": 563,
+    "text": "正 完” 成功或者失败等等 列 照堂监督学 版：跑一批单 →改跑法 eC.IVAlg.1Fig.1"
+  },
+  {
+    "second": 565,
+    "text": "正 然后第二步就是我需要用 99 列 照堂监督学习 版：跑一批单 →改跑法 eC.IVAlg.1Fig.1"
+  },
+  {
+    "second": 567,
+    "text": "正 这些数据去训练价值函数 列 照常监督学 版：跑一批单 →改跑法 eC.IVAlg.1Fig.1"
+  },
+  {
+    "second": 569,
+    "text": "正 完” 理解成刚刚的导航 列 超党云督学 版：跑一批单 →改跑法 eC.IVAlg.1Fig.1"
+  },
+  {
+    "second": 571,
+    "text": "正 因为我机器人没有导航 2 招堂监督学 版：跑一批单 →改跑法 eC.IVAlg.1Fig.1"
+  },
+  {
+    "second": 573,
+    "text": "正 完” 一个这个导航函数来 列 照堂监督学 版：跑一批单 →改跑法 eC.IVAlg.1Fig.1"
+  },
+  {
+    "second": 575,
+    "text": "完” 列，照常监督学习 版：跑一批单 →改跑法 eC.IVAlg.1Fig.1"
+  },
+  {
+    "second": 577,
+    "text": "正 全部数据来训一个网络来预测 当 列 照掌监督学 版 跑一批单 改跑法 eC.IVAlg.1"
+  },
+  {
+    "second": 581,
+    "text": "正 照现在这样还能多久做完这个事 列。 版： 跑一批单 跑法 C.IVAlg.1 M"
+  },
+  {
+    "second": 583,
+    "text": "正 当 列 照常监督学习 版：跑一批单 那第三步就是我用这个value function C.IV"
+  },
+  {
+    "second": 585,
+    "text": "正 列， 照當监督学习 就是就这里的value 版 跑 批单 function来训 法 eC.IVAlg"
+  },
+  {
+    "second": 587,
+    "text": "正 我的主要的这个策略函数 列 照赏监督学 版：跑一批单 →改跑法 eC.IVAlg.1Fig.1"
+  },
+  {
+    "second": 589,
+    "text": "正 完” 就是VLAVLA参数 列 照常监督学 版：跑一批单 →改跑法 eC.IVAlg.1Fig.1"
+  },
+  {
+    "second": 591,
+    "text": "正 然后使用循环的这种方式来训练 列 照當监督学习 跑一批单 跑法 C.IVAlg.1"
+  },
+  {
+    "second": 595,
+    "text": "正 完” 列 照常！ 预训练用这个2和3 版：跑一批单 →改跑法 eC.IVAlg.1Fig.1"
+  },
+  {
+    "second": 597,
+    "text": "正 然后针对每个子任务的 99 列 照掌监督学 版：跑一批单 →改跑法 eC.IVAlg.1Fig.1"
+  },
+  {
+    "second": 599,
+    "text": "正 我们可以一二三轮再重复的做 列 照掌监督学 跑一批单 改跑法 C.IVAlg.1"
+  },
+  {
+    "second": 601,
+    "text": "正 我们可以一二三轮再重复的做 列 照堂监督学 跑一批单 改跑法 C.IVAlg.1"
+  },
+  {
+    "second": 607,
+    "text": "了的单，分数反而比刚出发的高 ec.V-C：素材整理S5设计一"
+  },
+  {
+    "second": 613,
+    "text": "论文定了一个对任何 了的单 分数反而比刚出发的高 ec.V-C：素材整理55设计一"
+  },
+  {
+    "second": 619,
+    "text": "然后如果最后一步失败的话 了的单 分数反而比刚出发的高 ec.V-C：素材整理 55"
+  },
+  {
+    "second": 625,
+    "text": "了的单 分数反而比刚出发的高 然后其余每一步奖励都是-1 ec.V-C：素材整理 55"
+  },
+  {
+    "second": 631,
+    "text": "了的单 分数反而比刚出发的高 只是单位换成了步而已 ec.V-C·素材整理55设计"
+  },
+  {
+    "second": 637,
+    "text": "了的单 分数反而比刚出发的高 我我我让这个 C.V-C·素材整理55设计一"
+  },
+  {
+    "second": 643,
+    "text": "了的单，分数反而比刚出发的高 ec.V-C：素材整理55设计一"
+  },
+  {
+    "second": 649,
+    "text": "了的单 分数后 出发的高 你在离结束500步的时候 ec.V-C·素材整理S5设计"
+  },
+  {
+    "second": 655,
+    "text": "的单 分数反而比刚 出发的高 比成功的那杯起点要高得多 C.V-C：素材整理 55"
+  },
+  {
+    "second": 661,
+    "text": "了的单， 分数反而比刚出发的高 所以那假设c负取一个很大的数 ec.V-C素材整理"
+  },
+  {
+    "second": 667,
+    "text": "咖啡洒的话就变成-100,500 了的单 分数反而比刚出发的高 ec.V-C：素材整理 55"
+  },
+  {
+    "second": 673,
+    "text": "了的单 分数反而比刚出发的高 对吧这这有点像你呢一单 ec.V-C·素材整理55设计"
+  },
+  {
+    "second": 679,
+    "text": "了的单 分数反面比刚出发的高 那如果没有那那笔大的扣分 C.V-C：素材整理 55"
+  },
+  {
+    "second": 685,
+    "text": "钟J：看多了就会看着路口猜ETA 那接接下来来说这个 C.IV-A:Eq.2.Sec.V-C"
+  },
+  {
+    "second": 691,
+    "text": "轴 看多了就会看着路口猜ETA C.IV-A:Eq.2·SeC.V-C"
+  },
+  {
+    "second": 697,
+    "text": "钟：看多了就会看着路口猜ETA 它就是一个倒计时器 C.IV-A·Eq.2·Sec.V-C.Fi"
+  },
+  {
+    "second": 703,
+    "text": "举个例子啊 钟 ：看多了就会看着路口猜ETA C.IV-A·Eq.2.Sec.V-C.Fig.3"
+  },
+  {
+    "second": 709,
+    "text": "钟： 看多了就会看着路口猜ETA 那第0帧的时候对吧 C.IV-A·Eq.2·Sec.V-C Fi"
+  },
+  {
+    "second": 715,
+    "text": "钟：看多了就会看着路口猜 那到第800帧的时候 ETA C.IV-A·Eq.2.Sec.V-C F"
+  },
+  {
+    "second": 721,
+    "text": "钟：看多了就会看着路口猜FTA 就是其实叽网络看到第0张 C.IV-AEq.2SeC"
+  },
+  {
+    "second": 727,
+    "text": "钟J：看多了就会看着路口猜ETA 听那看到第800帧的时候 C.IV-A·Eq.2.SeC.V-"
+  },
+  {
+    "second": 733,
+    "text": "还剩800帧 钟J：看多了就会看着路口猜ETA C.IV-A.Eq.2.Sec.V-C·Fig.3"
+  },
+  {
+    "second": 739,
+    "text": "钟；看多了就会看着路口猜FTA 所以他的这个训练其实非常简单 C.IV-A.Eq"
+  },
+  {
+    "second": 745,
+    "text": "然后每个路口标上这个从 钟 看多了就会看着路口猜ETA C.IV-A.Eq.2·SeC.V"
+  },
+  {
+    "second": 751,
+    "text": "钟：看多了就会看着路口猜FTA 然后就只看的这个路口猜 C.IV-A:Eq.2.SeC.V"
+  },
+  {
+    "second": 757,
+    "text": "钟！ 看多了就会看着路口猜ETA 能够规模化的根本原因 C.IV-A.Eq.2.SeC.V-C"
+  },
+  {
+    "second": 763,
+    "text": "钟J；看多了就会看着路口猜ETA eC.IV-A·Eq.2·Sec.V-C.Fig.3"
+  },
+  {
+    "second": 769,
+    "text": "钟：看多了就会看着路口猜ETA 用交叉熵训 C.IV-A.Eq.2·Sec.V-C.Fig.3"
+  },
+  {
+    "second": 775,
+    "text": "钟；看多了就会看着路口猜ETA 它可能就落在这个201个桶里面 C.IV-A:Eq.2"
+  },
+  {
+    "second": 781,
+    "text": "钟：看多了就会看着路口猜ETA 张画面分分到这个桶 C.IV-A·Eq.2·Sec.V-C"
+  },
+  {
+    "second": 787,
+    "text": "钟J 看多了就会看着路口猜ETA 就可以得到一个连续的值 C.IV-AEq.2.SeC.V"
+  },
+  {
+    "second": 793,
+    "text": "它的网络同样呢用了一个呢伽马 钟 看多了就会看着路口猜F eC.IV-A·Eq.2"
+  },
+  {
+    "second": 799,
+    "text": "输入同样也是当前的三个画面 钟：：看多了就会看着路口猜ETA C.IV-A:Eq.2"
+  },
+  {
+    "second": 805,
+    "text": "钟J；看多了就会看着路口猜ETA eC.IV-A·Eq.2·Sec.V-C.Fig.3"
+  },
+  {
+    "second": 811,
+    "text": "错，人没标 它有一个能力 骤降 是从别的骑手的 g.4·AppendixA·Fig.13·素材整理"
+  },
+  {
+    "second": 817,
+    "text": "主 当我去叠一个衣服的时候 人沿标 衣服皱成团 骋降 是从别的骑手的 g.4·AppendixA.Fid"
+  },
+  {
+    "second": 823,
+    "text": "主 那对应的画面其实就是啊 人沿标 充服皱成团： 骤隆 是从别的骑手的 g.4·AppendixA Fi"
+  },
+  {
+    "second": 829,
+    "text": "然后绿色回升的那段是 错 没标 是从别的骑手的 g.4·AppendixA·Fig.1"
+  },
+  {
+    "second": 835,
+    "text": "主 然后叽这个做咖啡的例子也是一样 错 没标 是 h的骑手的 g.4.Appe"
+  },
+  {
+    "second": 841,
+    "text": "主 它可以做这个机器人的这个监控器 错 衣器皱成用 骤降 骑手的 g.4.Appen"
+  },
+  {
+    "second": 847,
+    "text": "的比例 为正的比例 天，只追最 得到了 个很好的value之后 eC.III·Sec.IV-B 素材整理 55"
+  },
+  {
+    "second": 853,
+    "text": "也就是如何计算它的advantage呢 的比例 为正的比例 大，只追最 C.III Sec"
+  },
+  {
+    "second": 859,
+    "text": "的比例 为正的比例 天，只追最 它是从第t步先往前看n步 eC.III:SeC.IV-B. App"
+  },
+  {
+    "second": 865,
+    "text": "的比例 为止的比例 天，只追最 那这优势就等于这50步 eC.III:SeC.IV-B Appen"
+  },
+  {
+    "second": 871,
+    "text": "的比例 为正的比例 天，只追最 加上50步之后那一帧的价值 eC.III.SeC.IV-B"
+  },
+  {
+    "second": 877,
+    "text": "的比例 为正的比例 天，只追最 听我们举 个具体的例子啊 eC.III.SeC.IV-B 设计三"
+  },
+  {
+    "second": 883,
+    "text": "的比例 为止的比例 天，只追最 价值函数说我还需要84秒 eC.III.SeC.IV-B Ap"
+  },
+  {
+    "second": 889,
+    "text": "的比例 为止的比例 天，只追最 相当于时钟走了1秒 C.III:SeC.IV-B·Appendix"
+  },
+  {
+    "second": 895,
+    "text": "的比例 为正的比例 天，只追最 就是刚刚说reward其实就是它的时间 III'"
+  },
+  {
+    "second": 901,
+    "text": "的比例 为正的比例 天，只追最 说我还需要80秒就可以做完了 eC.III.Sec.IV-B"
+  },
+  {
+    "second": 907,
+    "text": "的比例 为正的比例 天，只追最 那我们可以算一下当前这个例子啊 C.III Se 十三"
+  },
+  {
+    "second": 913,
+    "text": "的比例 为正的比例 天，只追最 加上-80再减去-84 ec.III·Sec.IV-B·Appendix"
+  },
+  {
+    "second": 919,
+    "text": "的比例 为止的比例 天，只追最 ec.III·Sec.IV-B·Append"
+  },
+  {
+    "second": 925,
+    "text": "advantage就是正三 的比例 为止的比例 天，只追最 ec.III·Sec.IV-B·Appendix"
+  },
+  {
+    "second": 931,
+    "text": "的比例 为正的比例 天，只追最 只是单位从分钟换成了秒而已 eC.III.SeC.IV-B"
+  },
+  {
+    "second": 937,
+    "text": "的比例 为止的比例 天，只追最 而是他做了一个二值化 ec.III·Sec.IV-B·Appen"
+  },
+  {
+    "second": 943,
+    "text": "否则就是negative 比例 为止的比例 天，只追最 ec.III·Sec.IV-B·Appendix"
+  },
+  {
+    "second": 949,
+    "text": "的比例 为正的比例 天，只追最 只有调到示范数据履约前30% eC.III·Sec.IV-"
+  },
+  {
+    "second": 955,
+    "text": "它会放宽到呢40%左右才会记为positiv 的比例 为正的比例 天，只追最 C."
+  },
+  {
+    "second": 961,
+    "text": "的比例 为正的比例 天，只追最 给跑得最快的那三四三四 eC.III·SeC.IV-B· Ap"
+  },
+  {
+    "second": 967,
+    "text": "的比例 为止的比例 天，只追最 就是我先所有的呢 C.III.SeC.IV-B·Appendix E"
+  },
+  {
+    "second": 973,
+    "text": "的比例 为止的比例 天，只追最 然后卡闯值就卡到前30% eC.III·SeC.IV-B·Ap"
+  },
+  {
+    "second": 979,
+    "text": "的比例 为止的比例 天，只追最 啊说明这个判0.6他是想 eC.III.SeC.IV-B Apper"
+  },
+  {
+    "second": 985,
+    "text": "你才能够标记上这个positive标记 的比例 为正的比例 天，只追最 III Sed"
+  },
+  {
+    "second": 991,
+    "text": "logπ（a|o,)-αlogπ（a 像回看灵像时把慢的路段快进跳过 样本平权，只是标签不同 呢接下来我们说第四步啊 贴 「快/慢」，上路只 eC.IV-B:Eq.3·Sec.V-"
+  },
+  {
+    "second": 997,
+    "text": "logπ（ao,)-αlogπ（at O, 像回看录像时把慢的路段快进跳过 样本平权，只是标签不同 我们先看一下这个 都贴「快/慢」，上路只 ec.IV-B.Eq.3·Sec.V-B·Appe"
+  },
+  {
+    "second": 1003,
+    "text": "logπ（ao,)-αlogπ（at 像回看录像时把慢的路段快进跳过 样本平权，只是标签不同 就是我把这个标签的 都贴「快/慢」，上路只 eC.IV-B·Eq.3·Sec.V-B"
+  },
+  {
+    "second": 1009,
+    "text": "-logT（a|o) -alogπ（a 像回看录像时把慢的路段快进跳过 样本平权，只是标签不同 作为标签TOKEN输入到这个头头像里 eC.IV-B"
+  },
+  {
+    "second": 1015,
+    "text": "logπ（ao,)-αlogπ（a|I 像回看录像时把慢的路段快进跳过 样本平权，只是标签不同 相邻几帧的标签 都贴快/慢」，上路只 eC.IV-B·Eq.3·Sec.V-B·Appendi"
+  },
+  {
+    "second": 1021,
+    "text": "logπ（ao,)-αlogπa 像回看录像时把慢的路段快进跳过 样本平权，只是标签不同 它的优势可能还是正3秒 郑贴「快/慢」，上路只 eC.IV-B·Eq.3·SeC.V-B"
+  },
+  {
+    "second": 1027,
+    "text": "logπ（a|o,e)-αlogπ（at 像回看录像时把慢的路段快进跳过 样本平权，只是标签不同 它可能都做做错了 都贴「快/慢」，上路只 eC.IV-B·Eq.3·Sec.V-B·Appen"
+  },
+  {
+    "second": 1033,
+    "text": "logπ（a|o，)-αlogπ（at 然后所有的这些标签 像回看录像时把慢的路段快进跳过 样本平权，只是标签不同 都贴「快/慢」，上路只 C.IV-B.Eq.3·Sec.V-B"
+  },
+  {
+    "second": 1039,
+    "text": "-logπ（at 一αlogπ（a 像回看录像时把慢的路段快进跳过 样本平权，只是标签不同 学术界原来的做法叫AWR加权回归 上路只 C.IV-B E"
+  },
+  {
+    "second": 1045,
+    "text": "logπ（ao,)-αlog (a 像回看录像时把慢的路段快进跳过 样本平权，只是标签不同 坏样本就是叽直接扔掉了 贴「快/慢」，上路只 eC.IV-BEq.3·Sec.V"
+  },
+  {
+    "second": 1051,
+    "text": "logπ(aIo,) -αlogπ（a 像回看录像时把慢的路段快进跳过 样本平权，只是标签不同 机器人花了好多时间跑出来的 慢」，上路只 eC.IV-B·Eq.3"
+  },
+  {
+    "second": 1057,
+    "text": "logπ（a|o)-αlogπ（a|I,o，)] 像回看录像时把慢的路段快进跳过 样本平权，只是标签不同 所以说呢 都贴快/慢」，上路只 eC.IV-B·Eq.3·Sec.V-B·AppendixE"
+  },
+  {
+    "second": 1063,
+    "text": "logπ（ao,)-αlogπ（a|I 像回看录像时把慢的路段快进跳过 样本平权，只是标签不同 只是我给它输入的 都贴「快/慢」，上路只 eC.IV-B.Eq.3·Sec.V-B·Appe"
+  },
+  {
+    "second": 1069,
+    "text": "logπ（ao,)-αlogπ（a|I 像回看灵像时把慢的路段快进跳过 样本平权，只是标签不同 如果它是坏的话 都贴快/慢」，上路只 eC.IV-B·Eq.3·Sec.V-B·Append"
+  },
+  {
+    "second": 1075,
+    "text": "logπ（a|o,)-αlogπ（at 像回看录像时把慢的路段快进跳过 样本平权，只是标签不同 这样的一个好处就是模型 贴 「快/慢」，上路只 eC.IV-B·Eq.3·Sec.V"
+  },
+  {
+    "second": 1081,
+    "text": "logπ（a|o)-αlogπat 像回看录像时把慢的路段快进跳过 样本平权，只是标签不同 就是它错误的是长什么样 贴 「快/慢」，上路只 eC.IV-B·Eq.3·Sec.V"
+  },
+  {
+    "second": 1087,
+    "text": "-logπ（a|o，)-αlogπ（a 像回看录像时把慢的路段快进跳过 样本平权，只是标签不同 它有利于模型怎么给调回去 快/慢J，上路只 eC.IV-B.Eq.3·Sec"
+  },
+  {
+    "second": 1093,
+    "text": "这也是论文的原图 面，不管「下一站去哪」 ec.V-A:Sec.V-B·Fig.3"
+  },
+  {
+    "second": 1099,
+    "text": "然后另外主要是看看 不管「下一站去哪」 eC.V-A·Sec.V-B·Fig.3"
+  },
+  {
+    "second": 1105,
+    "text": "任务指令等等 面，不管「下一站去哪 eC.V-A·Sec.V-B·Fig.3"
+  },
+  {
+    "second": 1111,
+    "text": "先输出子任务的文本 不管「下一站去哪」 ec.V-A·Sec.V-B·Fig.3"
+  },
+  {
+    "second": 1117,
+    "text": "fast离散动作的TOKEN 不管 「下一站去哪」 eC.V-A·Sec.V-B·Fig.3"
+  },
+  {
+    "second": 1123,
+    "text": "这些都是跟派0.5一样 不管「下一站去哪」 eC.V-A·Sec.V-B.Fig.3"
+  },
+  {
+    "second": 1129,
+    "text": "它会插在子任务文本之后 下一站去哪 eC.V-A·Sec.V-B·Fig"
+  },
+  {
+    "second": 1135,
+    "text": "这个就是我们刚刚花大价非 站去哪 C.V-A:SeC.V-B"
+  },
+  {
+    "second": 1141,
+    "text": "因为它在子任务之后 不管「下一站去哪」 eC.V-A·Sec.V-B·Fig.3"
+  },
+  {
+    "second": 1147,
+    "text": "子任务的预测它并不受影响 下一站去哪 C.V-A:Sec.V-B"
+  },
+  {
+    "second": 1153,
+    "text": "然后再决定这一段怎么骑对吧 站去哪 C.V-A:SeC.V-B"
+  },
+  {
+    "second": 1159,
+    "text": "站去哪 C.V-A:SeC.V-B"
+  },
+  {
+    "second": 1165,
+    "text": "用这843条+示范，从Vpre 0.6它是怎么训练的 g.1·Sec.V-DAppendixE"
+  },
+  {
+    "second": 1171,
+    "text": "用这843条+示范，从Vpre 对吧数方个小时多 g.1·Sec.V-D.AppendixE"
+  },
+  {
+    "second": 1177,
+    "text": "用这843条+示范，从Vpre 训练这个我们的导航 g.1·Sec.V-D.Appendix"
+  },
+  {
+    "second": 1183,
+    "text": "用这843条+示范，从Vpre 学习的方式去训练 g.1·Sec.V-D·AppendixE"
+  },
+  {
+    "second": 1189,
+    "text": "然后标注上它的advantage 用这843条+示范 g.1·Sec.V-D.Ap"
+  },
+  {
+    "second": 1195,
+    "text": "用这843条+示范，从Vpre 训练我真正的基座 g.1·Sec.V-D·AppendixE"
+  },
+  {
+    "second": 1201,
+    "text": "用这843条+示范，从Vpre 加到这个标签里面 g.1·Sec.V-D·AppendixE"
+  },
+  {
+    "second": 1207,
+    "text": "用这843条+示范，从Vpre/TLpre 那第三阶段呢 重 g.1·Sec.V-D.AppendixE"
+  },
+  {
+    "second": 1213,
+    "text": "然后起点就是这个派pi 用这843条+示范，从 g.1·Sec.V-D.Appendix"
+  },
+  {
+    "second": 1219,
+    "text": "用这843条+ 然后监督就是普通的监督微调 示 g.1:Sec.V-D"
+  },
+  {
+    "second": 1225,
+    "text": "用这843条+示范，从Vpre/ Tpre 比说做咖啡啊 g.1·Sec.V-D.AppendixE"
+  },
+  {
+    "second": 1231,
+    "text": "用这843条+示范， 学习其实是一 连续做 样的就是啊 g.1·Sec.V-D·Append"
+  },
+  {
+    "second": 1237,
+    "text": "用这 云范 重训 g.1 Appeiidt"
+  },
+  {
+    "second": 1243,
+    "text": "把每条样本标签全部固定成positive 用这 843 g.1. Se"
+  },
+  {
+    "second": 1249,
+    "text": "用这843条+示范，从 所以说它肯定都是正的 g.1·Sec.V-D·Appendix"
+  },
+  {
+    "second": 1255,
+    "text": "用这843条+示范，从Vpre 能在真机上跑的策略 g.1·Sec.V-D.AppendixE"
+  },
+  {
+    "second": 1261,
+    "text": "用这843条+示范， 就是它是 一个模型级别的 段7连 g.1·Sec.V-D·Append"
+  },
+  {
+    "second": 1267,
+    "text": "用这843条 在使用刚刚训练出来的这个模型 g.1:Sec.V-D"
+  },
+  {
+    "second": 1273,
+    "text": "用这843条+示范，从Vpre/Tpr 或者人人工接管 g.1·Sec.V-D·AppendixE"
+  },
+  {
+    "second": 1279,
+    "text": "用这843条+ 示 在真实场景下微调的这个数据 g.1:Sec.V-D"
+  },
+  {
+    "second": 1285,
+    "text": "用这843条 重新去反寸我的这个价值函数vV g.1.Sec.V"
+  },
+  {
+    "second": 1291,
+    "text": "用这843条+ 之后呢用这个新的价值函数V1 g.1:Sec.V-D"
+  },
+  {
+    "second": 1297,
+    "text": "这个这个时候的大概就是40%是positiv 用 g"
+  },
+  {
+    "second": 1303,
+    "text": "干预阶段强制的positive 用这843条+示范， 从 g.1·Sec.V-D.Appendix"
+  },
+  {
+    "second": 1309,
+    "text": "然后之后派一上岗 用这843条+示范，从Vpre g.1·Sec.V-D·Appendix E"
+  },
+  {
+    "second": 1315,
+    "text": "那这个阶段4具体是干什么呢 C.V-D:SeC.VI-C"
+  },
+  {
+    "second": 1321,
+    "text": "第一种就是它纯自主跑完了 C.V-D.Sec.VI-C dix"
+  },
+  {
+    "second": 1327,
+    "text": "那整条就会吃cfour ec.V-D:Sec.VI-C·Appendix"
+  },
+  {
+    "second": 1333,
+    "text": "那这一段仍然可以标positive C.V-D.SeC.VI-C"
+  },
+  {
+    "second": 1339,
+    "text": "比如说它在手柄的时候卡住了 eC.V-D.Sec.VI-C"
+  },
+  {
+    "second": 1345,
+    "text": "那接管的过程就是第16页说的 C.V-D.SeC.VI"
+  },
+  {
+    "second": 1351,
+    "text": "有五个任务 C.VI-A·Sec.VI-C.Fig.6"
+  },
+  {
+    "second": 1357,
+    "text": "然后把它摊平折叠 C.VI-A·Sec.VI-C.Fig.6"
+  },
+  {
+    "second": 1363,
+    "text": "比如说毛巾呀衬衫呀 C.VI-A·Sec.VI-C.Fig.6"
+  },
+  {
+    "second": 1369,
+    "text": "做咖啡需要磨豆啊压粉啊锁手柄 C.VI-A:Sec."
+  },
+  {
+    "second": 1375,
+    "text": "需要不洒不洒不掉 C.VI-A.Sec.VI-C·Fig.6"
+  },
+  {
+    "second": 1381,
+    "text": "贴标呀再放进这个货箱里等等 C.VI-A:SeC.VI"
+  },
+  {
+    "second": 1387,
+    "text": "成功完成多少次任务 g.7·Sec.VI-C·柱状图估读"
+  },
+  {
+    "second": 1393,
+    "text": "每张图最右边的就是这个recap图 g.7.Sec.v1"
+  },
+  {
+    "second": 1399,
+    "text": "这个版本都比前面几版要好很多 g.7.Sec.VI"
+  },
+  {
+    "second": 1405,
+    "text": "迭代是非常有有用的 g.7·Sec.VI-C·柱状图估读"
+  },
+  {
+    "second": 1411,
+    "text": "总之就是派0.6其实是真正的一个 g.8.Sec.V"
+  },
+  {
+    "second": 1417,
+    "text": "好以上就是派0.6的介绍"
+  },
+  {
+    "second": 1423,
+    "text": "整个派0.6的复杂度相比派0派0和派0.5"
+  },
+  {
+    "second": 1429,
+    "text": "然后每个步骤都要去迭代"
+  },
+  {
+    "second": 1435,
+    "text": "最最关键的是派0.6其实并没有开源"
+  },
+  {
+    "second": 1441,
+    "text": "本期视频对大家有帮助的话"
+  }
+]

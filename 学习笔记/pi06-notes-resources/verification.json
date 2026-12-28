@@ -1,0 +1,18 @@
+{
+  "output": "π0.6学习笔记.html",
+  "html_bytes": 3525865,
+  "sections": 13,
+  "embedded_images": 9,
+  "image_dimensions": [1656, 1080],
+  "self_test_questions": 12,
+  "tables": 10,
+  "broken_internal_links": 0,
+  "local_series_links_verified": true,
+  "embedded_jpeg_decoding": "passed",
+  "inline_javascript_syntax": "passed",
+  "table_column_counts": "passed",
+  "external_runtime_dependencies": 0,
+  "static_validation": "passed",
+  "source_image_visual_review": "all nine included original video frames inspected",
+  "visual_browser_validation": "not performed: browser URL policy blocked local file URLs; no alternate browser route used"
+}

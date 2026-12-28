@@ -1,0 +1,72 @@
+[
+  {
+    "title": "VLA 入门学习笔记 · RT-2 → OpenVLA → π0",
+    "width": 1440,
+    "documentWidth": 1440,
+    "images": [
+      {
+        "alt": "视频中的三路相机、状态和动作表示",
+        "loaded": true
+      },
+      {
+        "alt": "RT-2 将互联网图文知识和机器人动作训练连接起来",
+        "loaded": true
+      },
+      {
+        "alt": "OpenVLA 的双视觉编码器与动作 token 输出",
+        "loaded": true
+      },
+      {
+        "alt": "π0 架构：预训练 VLM 与动作专家",
+        "loaded": true
+      },
+      {
+        "alt": "两条都正确的绕障路线，平均后可能穿过障碍物",
+        "loaded": true
+      },
+      {
+        "alt": "π0 的 KV cache、推理耗时与部分执行",
+        "loaded": true
+      }
+    ],
+    "brokenAnchors": 0,
+    "questions": 10,
+    "errors": [],
+    "disclosure": "passed"
+  },
+  {
+    "title": "VLA 入门学习笔记 · RT-2 → OpenVLA → π0",
+    "width": 390,
+    "documentWidth": 390,
+    "images": [
+      {
+        "alt": "视频中的三路相机、状态和动作表示",
+        "loaded": true
+      },
+      {
+        "alt": "RT-2 将互联网图文知识和机器人动作训练连接起来",
+        "loaded": true
+      },
+      {
+        "alt": "OpenVLA 的双视觉编码器与动作 token 输出",
+        "loaded": true
+      },
+      {
+        "alt": "π0 架构：预训练 VLM 与动作专家",
+        "loaded": true
+      },
+      {
+        "alt": "两条都正确的绕障路线，平均后可能穿过障碍物",
+        "loaded": true
+      },
+      {
+        "alt": "π0 的 KV cache、推理耗时与部分执行",
+        "loaded": true
+      }
+    ],
+    "brokenAnchors": 0,
+    "questions": 10,
+    "errors": [],
+    "disclosure": "passed"
+  }
+]

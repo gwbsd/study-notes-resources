@@ -1,0 +1,27 @@
+[
+  {
+    "second": 1350,
+    "file": "frame-1350s.jpg",
+    "text": "29\n40\n03π0.5·openpi官方权重pi05_libero·一张RTX3090\n模型和仿真分成两个进程，用websocket连起来\n客户端\n跑仿真\n服务端\nwebsocket·本机8000端口\n跑模型\nLIBERO + robosuite 1.4.0 + mujoco 3.2.3\n请求\nopenpi·rO.5（LIBERO微调版）\nPython 3.8\nPython 3.11 + JAX\n两张图224×224\n物理在CPU上算，出图用显卡（EGL）\n8个机器人状态数\n权重12.4GB，显存峰值约9GB\n最小例子_pi05.py\n一句指令\nscripts/serve_policy.py\n--env LIBERO\n每5步问一次模型\n回答\n一直开着，等客户端来问\n回答10步，只执行前5步\n10步×7个数\n第一次要编译，约11秒\n成功就停，最多220步\n来回约150毫秒\n之后每次约116毫秒\n然后再返回给客户端"
+  },
+  {
+    "second": 1365,
+    "file": "frame-1365s.jpg",
+    "text": "03r0.5·第1次请求的真实输入·已转180°，和训练时一致\n模型真正看到的：两张224像素的小图+一句指令\n第三人称\n手腕\n第三个图位：全黑\nbase_0_rgb\nleft_wrist_@_rgb\n模型当它不存在\n所以第三个位图就是全黑填充的"
+  },
+  {
+    "second": 1375,
+    "file": "frame-1375s.jpg",
+    "text": "03π0.5-libero_spatial第0题·高清回放·0.5倍速\n第47步抓空，第79步重抓，第109步成功\n第109步\n+\n问模型\n夹爪指令\n20次\n张\n第109步：碗在盘子上，done=True\n然后接下来成功"
+  },
+  {
+    "second": 1382,
+    "file": "frame-1382s.jpg",
+    "text": "2.1G\n03π0.5·libero_spatial第0题·高清回放·0.5倍速\n第47步抓空，第79步重抓，第109步成功\n第69步\n空转10步+最多220步—步0.05 s\n问模型\n夹爪指令\n12次\n张\n第68步：抓空了，张开重来\n官方微调的那个模型"
+  },
+  {
+    "second": 1705,
+    "file": "frame-1705s.jpg",
+    "text": "788\n40\n04新benchmark·n0.5和各榜第一·排行榜2026-09-28查·协议不同，数字不能横比\nπt0.5:LIBERO上97，新benchmark上12到46\n蓝条：n0.5黑竖线：这个榜的第一名\n各榜第一\nLIBERO\n96.85\n没有官方排行榜\n四组平均·在LIBERO自带的示范上微调\n各家自己报，早就剧满\nLIBERO-PRO\n=21\nn0.5自己\n只把物体换个位置·四组平均\n另外5个模型基本都是0\nRoboTwin 2.0\n46.0\nME-Dex-1.0 68.1\n随机场景（Hard）·官方复测\n理想汽车·9月24日上棚\nRoboLab\nFLUX 3 Action 42.9\n不在仿真里训练，用真实数据训的版本\n世界动作模型(WAM)\nRoboCasa365\n16.9\nPaimon-058.1\n50个目标任务·论文表1\nmotion·闭源\nBEHAVIOR2025\n12.4\nRobot Learning Collective\n完整做完的比例·这条是冠军，从n0.5改的\n冠军，从n0.5改的\nB%\n258\n50%\n75%\n108%\n然后在这个Benchmark上第一的"
+  }
+]

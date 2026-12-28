@@ -1,0 +1,47 @@
+[
+  {
+    "requested": 1680,
+    "second": 1682,
+    "file": "clean-1680.jpg"
+  },
+  {
+    "requested": 1753,
+    "second": 1753,
+    "file": "clean-1753.jpg"
+  },
+  {
+    "requested": 1758,
+    "second": 1753,
+    "file": "clean-1758.jpg"
+  },
+  {
+    "requested": 1763,
+    "second": 1764,
+    "file": "clean-1763.jpg"
+  },
+  {
+    "requested": 1768,
+    "second": 1771,
+    "file": "clean-1768.jpg"
+  },
+  {
+    "requested": 1773,
+    "second": 1775,
+    "file": "clean-1773.jpg"
+  },
+  {
+    "requested": 1778,
+    "second": 1780,
+    "file": "clean-1778.jpg"
+  },
+  {
+    "requested": 1880,
+    "second": 1881,
+    "file": "clean-1880.jpg"
+  },
+  {
+    "requested": 1930,
+    "second": 1933,
+    "file": "clean-1930.jpg"
+  }
+]

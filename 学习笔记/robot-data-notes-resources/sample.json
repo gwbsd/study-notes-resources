@@ -1,0 +1,402 @@
+[
+  {
+    "second": 15,
+    "file": "frame-0015s.jpg",
+    "text": "02/ 77\n本体、状态、动作：分别指什么?\n用“机械臂把胡萝卜放进盘子”理解机器人数据。\n本体\n机器人的硬件形态与配置。\n单臂、双臂、带移动底盘的机器人。\nEmbodiment\n自由度\n描述运动需要多少个独立变量。\n7个独立转动关节组成的机械臂，\nDegree of freedom · DoF\n关节是连接部件、允许相对运动的机构。\n通常称为7自由度机械臂。\n机器人状态\n机器人当前的身体状态，用数值记录。\n各关节转到什么角度，夹爪张开多宽。\nRobot state\n末端位姿\n机械臂末端的位置和朝向。\n夹爪在胡萝卜上方5厘米，\nEnd-effector pose\n末端常装着夹爪、吸盘等工具。\n夹取方向朝下。\n动作\n发给机器人的控制指令。\n让夹爪向下移动2厘米，或闭合夹爪。\nAction\n状态描述“现在怎样”；动作指定“接下来怎样动”。\n本体就是机器人的硬件形态和配置"
+  },
+  {
+    "second": 45,
+    "file": "frame-0045s.jpg",
+    "text": "02/77\n本体、状态、动作：分别指什么？\n用“机械臂把胡萝卜放进盘子”理解机器人数据。\n本体\n机器人的硬件形态与配置。\n单臂、双臂、带移动底盘的机器人。\nEmbodiment\n自由度\n描述运动需要多少个独立变量。\n7个独立转动关节组成的机械臂，\nDegree of freedom·DoF\n关节是连接部件、允许相对运动的机构。\n通常称为7自由度机械臂。\n机器人状态\n机器人当前的身体状态，用数值记录。\n各关节转到什么角度，夹爪张开多宽。\nRobot state\n末端位姿\n机械臂末端的位置和朝向。\n夹爪在胡萝卜上方5厘米，\nEnd-effector pose\n末端常装着夹爪、吸盘等工具。\n夹取方向朝下。\n动作\n发给机器人的控制指令。\n让夹爪向下移动2厘米，或闭合夹爪。\nAction\n状态描述“现在怎样”；动作指定“接下来怎样动”。\n末端就是手臂最前面装的那个工具"
+  },
+  {
+    "second": 75,
+    "file": "frame-0075s.jpg",
+    "text": "03/77\n观测与模态：模型接收什么？\n同一时刻，画面、距离和机器人状态可以一起作为输入。\n观测\n机器人用于判断当前情况的输入信息。\n相机画面，加上当前关节角和夹爪开度。\nObservation\n模态\n信息的类型。\n视觉、语言、声音、触觉等。\nModality\n彩色图像\n每个像素用红、绿、蓝三个通道表示颜色。\n看出胡萝卜在哪里、盘子是什么颜色。\nRGB ·Red, Green, Blue\n深度图\n每个像素对应一个深度值，\n读出物体表面相对于相机的距离信息。\nDepth image\n表示所见表面的远近。\n彩色与深度\n同时提供彩色图像与深度图。\n既能看到物体外观，也有空间距离信息。\nRGB-D · RGB + Depth\n数据可以记录多种模态；训练时再选择其中哪些作为模型输入。\n比如让它把这个苹果拿起来对吧"
+  },
+  {
+    "second": 105,
+    "file": "frame-0105s.jpg",
+    "text": "03/77\n观测与模态：模型接收什么？\n同一时刻，画面、距离和机器人状态可以一起作为输入。\n观测\n机器人用于判断当前情况的输入信息。\n相机画面，加上当前关节角和夹爪开度。\nObservation\n模态\n信息的类型。\n视觉、语言、声音、触觉等。\nModality\n彩色图像\n每个像素用红、绿、蓝三个通道表示颜色。\n看出胡萝卜在哪里、盘子是什么颜色。\nRGB·Red,Green,Blue\n深度图\n每个像素对应一个深度值，\n读出物体表面相对于相机的距离信息。\nDepthimage\n表示所见表面的远近。\n彩色与深度\n同时提供彩色图像与深度图。\n既能看到物体外观，也有空间距离信息。\nRGB-D · RGB + Depth\n数据可以记录多种模态；训练时再选择其中哪些作为模型输入。\n也就是它给每个像素"
+  },
+  {
+    "second": 135,
+    "file": "frame-0135s.jpg",
+    "text": "04/77\n一次操作，怎样组成一条数据？\nEpisode是一次运行；Trajectory是记录下来的时间序列。\n开始记录\n→继续记录\n→继续记\n→结束记录\n接近胡萝卜\n夹住并抬起\n移动到盘子上方\n放下胡萝卜\n一次运行\n从开始记录到结束记录的一次交互过程。\n上面这次拿放，是一个episode。\nEpisode\n轨迹\n按时间顺序保存的观测、状态、动作等记录。\n把接近、夹取、移动、放下的记录串起来。\nTrajectory\n时间步\n例如第20步：当时的图像、状态，\n序列中的一个离散记录单元。\nStep\n以及对应的控制动作。\n时间对齐：用时间戳匹配画面、状态和动作，明确先看到什么、再执行什么。\n这个这一段运行就叫一条episode对吧"
+  },
+  {
+    "second": 165,
+    "file": "frame-0165s.jpg",
+    "text": "04 / 77\n一次操作，怎样组成一条数据？\nEpisode是一次运行；Trajectory是记录下来的时间序列。\nASTA\n开始记录\n→继续记录\n→继续记\n→结束记录\n接近胡萝卜\n夹住并抬起\n移动到盘子上方\n放下胡萝卜\n一次运行\n从开始记录到结束记录的一次交互过程。\n上面这次拿放，是一个episode。\nEpisode\n轨迹\n按时间顺序保存的观测、状态、动作等记录。\n把接近、夹取、移动、放下的记录串起来。\nTrajectory\n时间步\n例如第20步：当时的图像、状态，\n序列中的一个离散记录单元。\nStep\n以及对应的控制动作。\n时间对齐：用时间戳匹配画面、状态和动作，明确先看到什么、再执行什么。\n一条episode里面第19步"
+  },
+  {
+    "second": 195,
+    "file": "frame-0195s.jpg",
+    "text": "05/77\n遥操作怎样采出一条示教？\n遥操作是控制方式；示教是供模型学习的操作过程。\n遥操作\n示教\nTeleoperation\nDemonstration\n人通过手柄、主控机械臂等设备，\n把演示者的操作过程记录下来，\n实时控制机器人运动。\n供模型学习在什么情况下采取什么动作。\n人移动手柄→机器人移动夹爪\n保存：相机画面、机器人状态、控制动作。\n人按下按钮→机器人闭合夹爪\n任务语言可在采集时提供，也可后续标注。\n给定任务\n→人控制机器人\n→记录过程\n把胡萝卜放进盘子\n接近→夹取→移动→放下\n得到一条任务示教\n任务导向示教：采集前先指定要完成的任务，再演示完成过程。\n然后呢另外还有一个概念叫示教"
+  },
+  {
+    "second": 225,
+    "file": "frame-0225s.jpg",
+    "text": "05/77\n遥操作怎样采出一条示教？\n遥操作是控制方式；示教是供模型学习的操作过程。\n遥操作\n示教\nTeleoperation\nDemonstration\n人通过手柄、主控机械臂等设备，\n把演示者的操作过程记录下来，\n实时控制机器人运动。\n供模型学习在什么情况下采取什么动作。\n人移动手柄→机器人移动夹爪\n保存：相机画面、机器人状态、控制动作。\n人按下按钮→机器人闭合夹爪\n任务语言可在采集时提供，也可后续标注。\n给定任务\n→人控制机器人\n→记录过程\n把胡萝卜放进盘子\n接近→夹取→移动→放下\n得到一条任务示教\n任务导向示教：采集前先指定要完成的任务，再演示完成过程。\n准确率也非常高对吧"
+  },
+  {
+    "second": 255,
+    "file": "frame-0255s.jpg",
+    "text": "05/77\n遥操作怎样采出一条示教？\n遥操作是控制方式；示教是供模型学习的操作过程。\nOSTA\n遥操作\n示教\nTeleoperation\nDemonstration\n人通过手柄、主控机械臂等设备，\n把演示者的操作过程记录下来，\n实时控制机器人运动。\n供模型学习在什么情况下采取什么动作。\n人移动手柄→机器人移动夹爪\n保存：相机画面、机器人状态、控制动作。\n人按下按钮→机器人闭合夹爪\n任务语言可在采集时提供，也可后续标注。\n给定任务\n→人控制机器人\n→记录过程\n把胡萝卜放进盘子\n接近→夹取→移动→放下\n得到一条任务示教\n任务导向示教：采集前先指定要完成的任务，再演示完成过程。\n让它能从一些实际的一些偏差中"
+  },
+  {
+    "second": 285,
+    "file": "frame-0285s.jpg",
+    "text": "06 / 77\nPlaydata：自由交互怎样成为数据？\n它是非结构化示教：采集者自行选择接下来的交互，连续记录。\nASTA\n采集时的安排\n任务导向示教\nPlay data（自由交互数据）\n目标从哪里来\n事先指定这次要完成的任务。\n采集者在操作中自行选择做什么。\n把胡萝卜放进盘子；\n拿起胡萝卜、放下，再打开抽屉；\n具体过程\n完成后结束这次示教。\n接着尝试其他交互。\n怎样记录\n按一次任务组织操作记录。\n连续记录多种行为，之后可切成片段。\n怎样加语言\n给示教配上对应任务描述。\n选出有意义的片段，再标注发生了什么。\n两种都可通过遥操作采集，也都能记录图像、状态和动作。CALVIN使用Playdata。"
+  },
+  {
+    "second": 315,
+    "file": "frame-0315s.jpg",
+    "text": "06 / 77\nPlaydata：自由交互怎样成为数据？\n它是非结构化示教：采集者自行选择接下来的交互，连续记录。\n采集时的安排\n任务导向示教\nPlaydata（自由交互数据）\n目标从哪里来\n事先指定这次要完成的任务。\n采集者在操作中自行选择做什么。\n把胡萝卜放进盘子；\n拿起胡萝卜、放下，再打开抽屉；\n具体过程\n完成后结束这次示教。\n接着尝试其他交互。\n怎样记录\n按一次任务组织操作记录。\n连续记录多种行为，之后可切成片段。\n怎样加语言\n给示教配上对应任务描述。\n选出有意义的片段，再标注发生了什么。\n两种都可通过遥操作采集，也都能记录图像、状态和动作。CALVIN使用Playdata。\n你如何安排这个目标"
+  },
+  {
+    "second": 345,
+    "file": "frame-0345s.jpg",
+    "text": "09/77\n读实验时，这四个词是什么意思？\n用同一个拿放任务，理解测试与控制方式。\n泛化\n换一个盘子、改变物体位置，\n把学到的能力用于训练时未见的情况。\nGeneralization\n仍然能完成拿放。\n零样本\n对指定的新任务或新环境，\n在已有模型上，直接测试新厨房的拿放。\nZero-shot\n不做针对性的额外训练，直接测试。\n闭环控制\n执行一段动作后获取新观测，\n胡萝卜发生移动→重新观测→调整抓取。\nClosed-loop control\n再根据反馈决定后续动作。\n域随机化\n训练时随机改变环境或物理参数，\n在仿真中改变灯光、物体位置、\nDomain randomization\n让模型接触更多变化。\n外观或摩擦参数。\n闭环的反馈过程：观测→决定动作→执行动作→新观测→再决定动作。\n比如说我已经训好了模型"
+  },
+  {
+    "second": 375,
+    "file": "frame-0375s.jpg",
+    "text": "09/77\n读实验时，这四个词是什么意思？\n用同一个拿放任务，理解测试与控制方式。\nOSTA\n泛化\n换一个盘子、改变物体位置，\n把学到的能力用于训练时未见的情况。\nGeneralization\n仍然能完成拿放。\n零样本\n对指定的新任务或新环境，\n在已有模型上，直接测试新厨房的拿放。\nZero-shot\n不做针对性的额外训练，直接测试。\n闭环控制\n执行一段动作后获取新观测，\n胡萝卜发生移动→重新观测→调整抓取。\nClosed-loop control\n再根据反馈决定后续动作。\n域随机化\n训练时随机改变环境或物理参数，\n在仿真中改变灯光、物体位置、\nDomain randomization\n让模型接触更多变化。\n外观或摩擦参数。\n闭环的反馈过程：观测→决定动作→执行动作→新观测→再决定动作。\n胡萝卜可能被碰动了"
+  },
+  {
+    "second": 405,
+    "file": "frame-0405s.jpg",
+    "text": "10/77\n数据来源与文件格式，各说明什么？\n来源回答“记录谁、在哪里记录”；格式回答“数据怎样保存”。\nASTA\n数据来源\n具体含义\n后面的例子\n真实机器人数据\n实体机器人在真实环境中操作的记录。\nDROID\n仿真机器人数据\n虚拟机器人在计算机模拟环境中的操作记录。\nLIBERO\n人类操作数据\n记录人的操作画面、手部运动等信息。\nEgoDex\nRLDS\nHDF5\nLeRobot数据格式\nReinforcement Learning Datasets\nHierarchical Data Format 5\nLeRobotDataset\n按episode和step\n分层保存数组等数据的文件格式。\n关联保存图像或视频、\n组织交互数据的规范与工具。\n例如分别保存图像、状态、动作。\n状态动作表格，以及任务等描述信息。\n合成数据描述产生方式：通过程序或模型生成。仿真数据可人工采集，也可自动生成。\n再说一下这个数据来源与格式"
+  },
+  {
+    "second": 435,
+    "file": "frame-0435s.jpg",
+    "text": "10/77\n数据来源与文件格式，各说明什么？\n来源回答“记录谁、在哪里记录”；格式回答“数据怎样保存”。\n数据来源\n具体含义\n后面的例子\n真实机器人数据\n实体机器人在真实环境中操作的记录。\nDROID\n仿真机器人数据\n虚拟机器人在计算机模拟环境中的操作记录。\nLIBERO\n人类操作数据\n记录人的操作画面、手部运动等信息。\nEgoDex\nRLDS\nHDF5\nLeRobot数据格式\nReinforcement Learning Datasets\nHierarchical Data Format 5\nLeRobotDataset\n按episode和step\n分层保存数组等数据的文件格式。\n关联保存图像或视频、\n组织交互数据的规范与工具。\n例如分别保存图像、状态、动作。\n状态动作表格，以及任务等描述信息。\n合成数据描述产生方式：通过程序或模型生成。仿真数据可人工采集，也可自动生成。\n说的就是通过程序啊"
+  },
+  {
+    "second": 465,
+    "file": "frame-0465s.jpg",
+    "text": "10 / 77\n数据来源与文件格式，各说明什么？\n来源回答“记录谁、在哪里记录”；格式回答“数据怎样保存”\n数据来源\n具体含义\n后面的例子\n真实机器人数据\n实体机器人在真实环境中操作的记录。\nDROID\n仿真机器人数据\n虚拟机器人在计算机模拟环境中的操作记录。\nLIBERO\n人类操作数据\n记录人的操作画面、手部运动等信息。\nEgoDex\nRLDS\nHDF5\nLeRobot数据格式\nReinforcement Learning Datasets\nHierarchical Data Format 5\nLeRobotDataset\n按episode和step\n分层保存数组等数据的文件格式。\n关联保存图像或视频、\n组织交互数据的规范与工具。\n例如分别保存图像、状态、动作。\n状态动作表格，以及任务等描述信息。\n合成数据描述产生方式：通过程序或模型生成。仿真数据可人工采集，也可自动生成。\n它按这个episode和step"
+  },
+  {
+    "second": 495,
+    "file": "frame-0495s.jpg",
+    "text": "10/77\n数据来源与文件格式，各说明什么？\n来源回答“记录谁、在哪里记录”；格式回答“数据怎样保存”。\n数据来源\n具体含义\n后面的例子\n真实机器人数据\n实体机器人在真实环境中操作的记录。\nDROID\n仿真机器人数据\n虚拟机器人在计算机模拟环境中的操作记录。\nLIBERO\n人类操作数据\n记录人的操作画面、手部运动等信息。\nEgoDex\nRLDS\nHDF5\nRobot数据格式\nReinforcement Learning Datasets\nHierarchical Data Format 5\nLeRobotDataset\n按episode和step\n分层保存数组等数据的文件格式。\n关联保存图像或视频、\n组织交互数据的规范与工具。\n例如分别保存图像、状态、动作。\n状态动作表格，以及任务等描述信息。\n合成数据描述产生方式：通过程序或模型生成。仿真数据可人工采集，也可自动生成。\n你把它类比成我们的Pytorch对吧"
+  },
+  {
+    "second": 525,
+    "file": "frame-0525s.jpg",
+    "text": "11/77 2023·CoRL2023|UCBerkeley、Stanford、GoogleDeepMind、CMU\nBridgeDataV2：从桌面操作入门\nASTA\n低成本WidowX单臂，让一条示教更容易看懂。\n60,096\n条轨迹\n24\nManySkills\n24Environments\n个环境\n50,365+ 9,731\n人工示教+自动采集\ncarrot\nand put it on topof the drawer\n适合学习动作表示、语言条件策略与跨\nOpenVocabulary\n100+Objects\n场景泛化。\n它都来自于听Berkeley器Stanford作、语言\n采集环境真机采集"
+  },
+  {
+    "second": 555,
+    "file": "frame-0555s.jpg",
+    "text": "11/772023·CoRL 2023|UC Berkeley、Stanford、GoogleDeepMind、CMU\nBridgeDataV2：从桌面操作入门\n低成本WidowX单臂，让一条示教更容易看懂。\n60,096\n条轨迹\n24\nMany\nSkills\nEnvironments\n个环境\n50,365 + 9,731\n人工示教+自动采集\nand put it on top of the drawer\n适合学习动作表示、语言条件策略与跨\nOpenVocabulary\n100+Objects\n场景泛化。\n然后覆盖了24个环境\n采集环境真机采集\nRGB、状态、动作、语言"
+  },
+  {
+    "second": 585,
+    "file": "frame-0585s.jpg",
+    "text": "12/77\nBridgeData：本体、场景与一条数据\n单臂真实示教，以桌面和厨房操作为主。\n本体\nWidowX250单臂\n平行夹爪\n数据形式\nRGB、机器人状态、动作、语言\n原始图像与数组/RLDS版本\n场景与任务\n玩具厨房、桌面、独立水槽等\n拿放、抽屉、擦拭、叠布\n开放情况\n数据、训练代码、策略权重公开\n官方数据示例·来源\n数据CCBY4.0\n60,096条是论文全量；OXE旧转换包的条数可能更少。视频为官方数据示例。\n采集环境真机采集\n权重全部都公开轨迹：RGB、状态、动作、语言"
+  },
+  {
+    "second": 615,
+    "file": "frame-0615s.jpg",
+    "text": "15/772024·RSS2024|Stanford、UCBerkeley等·规模采用论文修订版\nDROID：把同一套机器人搬进生活\n硬件尽量统一，采集环境足够多样。\nBathroom\nDROID\nKitchen\n76k\nDistributed Robot\nInteractionDataset\n条轨迹·350小时\n76k Episodes\n564\n口\n564 Scenes\n52 Buildings\n个场景\n13 Institutions\n86 Tasks /Verbs\n86\nDining Room\nBedroom\nLaboratory\ndry\nOffice\n类任务/动词\nFrankaPanda+多视角相机；真实厨\n房、办公室和住宅。\n采集环境真机采集\n搬到500多个场景里面去采采数据\n态、动作、语言"
+  },
+  {
+    "second": 645,
+    "file": "frame-0645s.jpg",
+    "text": "16/77\nDROID：一套硬件，多种真实环境\n本体统一，房间、物体和任务持续变化。\nDROIDDatasetVisualizer\n本体\nScene Types\nFrankaPanda单臂\nRobotiq夹爪，便携采集支架\n数据形式\nITypes\n两路外部相机+一路腕部相机\n图像、状态、动作、语言与元数据\n场景与任务\n厨房、办公室、住宅等564个场景\n开抽屉、拿放、擦拭\n开放情况\n数据与采集代码公开\n官方数据可视化·来源\nRLDS训练包/原始数据/调试小包\n多路相机与原始高分辨率记录，在不同预处理包中不一定全部保留。\n采集环境真机采集\n数据类型机器人轨迹：多视角图像、状态、动作、语言"
+  },
+  {
+    "second": 675,
+    "file": "frame-0675s.jpg",
+    "text": "17/77DROID·/Figure 2\nDROID:\n标准硬件，分散采集\n同一套便携平台，进入不同家庭、办公室和厨房。\nAdjustable Zed 2\nStereoCameras\nPanda\nZed Mini Wrist\nStereo Camera\n7自由度机械臂\n3个视角\nControl Laptop\n两台外部Zed2+腕部ZedMini\nQuest 2\nOculusQuest2\nHeadsetforTeleop\n控制器遥操作\nRobotiq 2F-85\nGripper\n采集员按流程布置、标定，再依据任务\nFranka Panda\nPortable\n列表采集；系统也会提示改变场景。\n7DoF Robot Arm\nStanding Desk\n然后这个就是它的呢采集角图像、状态、动作、语言\n采集环境真机采集"
+  },
+  {
+    "second": 705,
+    "file": "frame-0705s.jpg",
+    "text": "17/77DROID·/Figure 2\nDROID：标准硬件，分散采集\n同一套便携平台，进入不同家庭、办公室和厨房。\nAdjustable Zed 2\nStereoCameras\nPanda\nZed Mini Wrist\nStereoCamera\n7自由度机械臂\n3个视角\nControl Laptop\n两台外部Zed2+腕部ZedMini\nQuest 2\nOculusQuest 2\nHeadsetforTeleop\n控制器遥操作\nRobotiq 2F-85\nGripper\n采集员按流程布置、标定，再依据任务\nFranka Panda\nPortable\n列表采集；系统也会提示改变场景。\n7DoF Robot Arm\nStanding Desk\n然后再按流程去做标定\n采集环境真机采集\n多视角图像、状态、动作、语言"
+  },
+  {
+    "second": 735,
+    "file": "frame-0735s.jpg",
+    "text": "19/77DROID·Figure8·论文实验\nDROID：换了环境，还能做吗？\n同一种DiffusionPolicy，比较三种训练数据配方。\nIn Distribution Performance\n1.0\n0.8\n0.70.7\n0.6\n+17\n0.4\n个百分点·OOD平均成功率\n0.2\n0.1 0.1\n0.0\nClose Wafle\nPut Apple\nToasting\nCook Ler\n6个任务\nMaker\n in Plate\nin Pot\nDesk\nOut of Distribution Performance\n0.8\n4个评测地点\n0.6\n0.4\n相对次优配方；目标数据与预训练数据\n0.2\n按50/50混合。O0D包含物体、干\n扰物或视角变化。\n0.0\nClose Waffle\nPut Chips\nPut Chips\nPut Apple\nToasting\nCleanup\nMaker\nin Plate\nin Plate\nin Pot\n(Novel Objects)\nCook Lentils\n(Distractors)\n(Distractors)\n(Novel Chips)\n(Distractors)\n(Distractors)\n+ Camera Shift)\n(Distractors\n(No Co-training)\nOXE\nDROID (Ours)\n采集环境真机采集\n数据类型机器人轨迹：多视角图像、状态、动作、语言"
+  },
+  {
+    "second": 765,
+    "file": "frame-0765s.jpg",
+    "text": "20/77首发2023→ICRA2024|GoogleDeepMind与国际合作团队\nOXE：让不同机器人共享经验\nOpenX-Embodiment是多个已有数据集的集合。\nTOTO\n1MEpisodes\n311 Scenes\nRT-1\nQT-Opt\nfrom\n34 Research Labsacross\n s\n22Embodiments\n527Skills\nset the bov\npour\nstack\nroute\n60Datasets\nplace the black\no\nJaco Play\nALOHA\n统一记录方式后，还要处理相机、动作空间、坐标系和采样权重。\n1M+\n22\n按配方选\n真实机器人轨迹\n种embodiment\n训练混合全量集合\n采集环境多来源集合：真机为主，当前目录含仿真等\n就是前面两个数据集它与动作；RLDS组织轨迹"
+  },
+  {
+    "second": 795,
+    "file": "frame-0795s.jpg",
+    "text": "20/77首发2023→ICRA2024|GoogleDeepMind与国际合作团队\nOXE：让不同机器人共享经验\nOpenX-Embodiment是多个已有数据集的集合。\nTOTO\n1M Episodes\n311 Scenes\nRT-1\nQT-Opt\nfrom\n34 Research Labsacross\n s\n22Embodiments\n527Skills\nset the bowl to\npour\nstack\nroute\nhe!\n60Datasets\nplace the black\nJaco Play\nALOHA\n统一记录方式后，还要处理相机、动作空间、坐标系和采样权重。\n1M+\n22\n按配方选\n真实机器人轨迹\n种embodiment\n训练混合全量集合\n采集环境多来源集合：真机为主，当前目录含仿真等\n就处理它大量动作定模态与动作；RLDS组织轨迹"
+  },
+  {
+    "second": 825,
+    "file": "frame-0825s.jpg",
+    "text": "21 / 77\nOXE里面有哪些数据？\n先认识五个来源，任务和动作差异就很直观。\n子数据集\n机器人本体\n主要内容\nRT-1/Fractal\nGoogle Robot\n真实小厨房中的抓取、放置和物体移动\nQT-Opt /Kuka\nKuka iiwa\n料箱中的物体抓取\nBridge\nWidowx\n桌面、厨房和其他家居操作\nBC-Z\nGoogle Robot\n桌面拿放、擦拭等多任务示教\nLanguageTable\nxArm\n按语言在桌面上推动彩色积木\n来源：OXE官方目录。这里列代表子集；各自语言、动作和采集方式并不相同。\n可以选取它的某些子集：语言与传感模态因子集而异\n采集环境真机采集"
+  },
+  {
+    "second": 855,
+    "file": "frame-0855s.jpg",
+    "text": "26/77 ALOHA:RSS 2023·Stanford|UMI:RSS 2024·Stanford、Columbia、TRI\n采集方式：ALOHA与UMI\n一个操纵主从双臂，一个手持带相机的夹爪。\nHuman Demonstration Setup\nRobot Setup\n① Wrist-mounted\n② Wide-FoV\nFisheye Lens\nfor Implicit\nStereo\n Kinematic-based Data Filtering\nUMI\nALOHA\n手持夹爪+视频与SLAM\n人操纵主臂，机器人从臂跟随\n相对轨迹、时间同步与部署接口\n记录双臂示教；ACT是配套算法\n它们首先是采集系统/框架。FastUMI则报告了10k+条、22个任务的数据。\nALOHA采集环境真机采集\n数据类型双臂示教：图像、关节状态与动作\nUMI/FastUMI采集环境真实环境中的手持工具采集\n发表于RSS2024夹爪开合与重建的末端轨迹"
+  },
+  {
+    "second": 885,
+    "file": "frame-0885s.jpg",
+    "text": "26/77 ALOHA:RSS 2023·Stanford|UMI:RSS 2024·Stanford、Columbia、TRI\n采集方式：ALOHA与UMI\n一个操纵主从双臂，一个手持带相机的夹爪。\nHuman Demonstration Setup\nObservation Spac\nRobot Setup\n① Wrist-mounted\n② Wide-FoV\nFisheye Lens\nfor lmplicit\n Kinematic-based Data Filtring\nUMI\nALOHA\n人操纵主臂，机器人从臂跟随\n手持夹爪+视频与SLAM\n记录双臂示教；ACT是配套算法\n相对轨迹、时间同步与部署接口\n它们首先是采集系统/框架。FastUMI则报告了10k+条、22个任务的数据。\nALOHA采集环境真机采集\n数据类型双臂示教：图像、关节状态与动作\nUMI/FastUMI采集环境真实环境中的手持\n这5米数据就是采集者带了一个呢轨迹"
+  },
+  {
+    "second": 915,
+    "file": "frame-0915s.jpg",
+    "text": "27/77\nUMI:\n采集时拿的是手持夹爪\n手部操作记录，需要转换成机器人可执行的动作。\n采集工具\n手持夹爪+广角相机\n视觉SLAM恢复运动轨迹\n数据形式\n第一视角视频、夹爪开合\n重建的末端位姿轨迹\n场景与迁移\n杯子摆放、叠布、清洗等\n可部署到适配后的不同机器人\n0:00/0:08\n开放情况\n处理与学习代码、杯子实验数据公开\n官方采集数据可视化·来源\n采集工具本身没有固定数据量\n视频展示不同地点的采集数据。原始GoPro视频与处理后的训练数据属于不同处理阶段。\n采集环境真实环境中的手持工具采集\n它就是用这个手持夹爪来采集\n、末端轨迹"
+  },
+  {
+    "second": 945,
+    "file": "frame-0945s.jpg",
+    "text": "27/77\nUMI:\n采集时拿的是手持夹爪\n手部操作记录，需要转换成机器人可执行的动作。\n采集工具\n手持夹爪+广角相机\n视觉SLAM恢复运动轨迹\n数据形式\n第一视角视频、夹爪开合\n重建的末端位姿轨迹\n场景与迁移\n杯子摆放、叠布、清洗等\n可部署到适配后的不同机器人\n开放情况\n处理与学习代码、杯子实验数据公开\n官方采集数据可视化·来源\n采集工具本身没有固定数据量\n视频展示不同地点的采集数据。原始GoPro视频与处理后的训练数据属于不同处理阶段。\n每个关节角度是不同的\n采集环境真实环境中的手持工具采集\n夹爪开合、末端轨迹"
+  },
+  {
+    "second": 975,
+    "file": "frame-0975s.jpg",
+    "text": "29/772025·IROS2025|AgiBot/OpenDriveLab合作团队\nAgiBotWorld：规模化采集\n长任务、双臂操作与人工质量检查，一起进入采集流程。\nAgiBotWorldColosseo\n1M+\nA Universe of Robot Data\nHuman-in-the-loop\nVersatile Scenarios\nNo.Trajectories\n条轨迹\nAGIBOT WORLD\nTele-\nManual\n217\n500k\noperator\nReview\n1M+Trajectories\nBridgeDatav2\nDROID\n个任务\n3,000+Objects\n217Tasks\nRT-1\nAgiBot Word\nRobot\nRobot Platform:AgiBot G1\nFoundation Model Support:GO-1\nTraining Hub\n闭环检查\nPerformance\nAll-Purpose Sensor Setup\nRGBD Cameras\n采集→检查→训练→反馈\n32%\n00+Robots\nVisuo-tactile Sensor\n6-Dof Dextrous Hand\nFully Open-source\nDataset & Model\nGO-1\n这里采用Colosseo论文口径；\nGO-1 w/o Latent Planer\n?\nCodes\nCommunity\nAlpha、Beta和后续发布需区分。\n由AGIBOT和opendrivelab合作发布的听、语\n采集环境真机采集"
+  },
+  {
+    "second": 1005,
+    "file": "frame-1005s.jpg",
+    "text": "30/77\nAgiBotWorld：本体和任务范围\n同一采集平台，覆盖更长的双臂操作。\n本体\nEdge-side\nCloud-side\nAgiBotG1：双7自由度手臂\nTeleoperator\nAnnotation\nData\n移动底盘、可调肝部、模块化末端\nTraining\nDelivery\nT\nYes\nNo\n数据形式\nData\nFailure\nModel\n多视角图像、状态与动作\nCollection\nRecovery\nTraining\n任务语言及步骤信息\nNo:\nFeedback\nDiscard\nTaskSucceed\n场景与任务\nValidity\nQuality\nFailureReason\nVarification\n家居、餐饮、工业和零售等布景\nCheck\nFalled\nCategorization\nHuman-in-the-loop\n整理、包装、装配等多阶段操作\nData\nData\nData\n开放情况\nUpload\nProcessing\nDiscard\nAlpha/Beta、GO-1代码与权重公开\n项目CCBY-NC-SA4.0\n夹爪、灵巧手与触觉配置依任务而异；硬件传感器清单不代表每个公开包全量保留。\n它是一个双双臂作轨迹：多视角图像、状态、动作、语言\n采集环境真机采集"
+  },
+  {
+    "second": 1035,
+    "file": "frame-1035s.jpg",
+    "text": "31\n31/77AgiBot World·Figure 2/Data Collection/Failure recovery\nAgiBot：量产示教，也要量产质检\n把任务拆解、采集、检查和模型反馈串成流程。\nEdge-side\nCloud-side\n任务拆解\nTeleoperator\nAnnotation\nData\nTraining\nDelivery\n把长任务变成可检查的步骤\nYes\nNo\n人工质检\nData\nFailure\nModel\nCollection\nRecovery\nTraining\nFeedback\n规范、流畅性与完成质量\nNo:\nDiscard\nTask Succeed\n约1%\nValidity\nQuality\nFailureReason\nVarification\nCheck\nFailed\nCategorization\nHuman-in-the-loop\n含失败恢复过程的样本\nData\nData\nData\n失败恢复样本有时间戳与原因记录：不\nUpload\nProcessing\nDiscard\n等于用任意失败视频充当专家示教。\n采集环境真机采集\n数据类型双臂操作轨迹：多视角图像、状态、动作、语言"
+  },
+  {
+    "second": 1065,
+    "file": "frame-1065s.jpg",
+    "text": "31/77AgiBotWorld·Figure2/DataCollection/Failurerecovery\nAgiBot：量产示教，也要量产质检\n把任务拆解、采集、检查和模型反馈串成流程。\nEdge-side\nCloud-side\n任务拆解\nTeleoperator\nAnnotation\nData\nTraining\nDelivery\n把长任务变成可检查的步骤\nYes\nNo\n人工质检\nData\nFailure\nModel\nCollection\nRecovery\nTraining\nFeedback\n规范、流畅性与完成质量\nNo:\nDiscard\nTask\nceed\n约1%\nValidity\nQuality\nFailureReason\nVarification\nCheck\nFailed\nCategorization\nHuman-in-the-loop\n含失败恢复过程的样本\nData\nData\nData\n失败恢复样本有时间戳与原因记录；不\nUpload\nProcessing\nDiscard\n等于用任意失败视频充当专家示教。\n我们进行这个dataProcessing数据处理动作、语言\n采集环境真机采集"
+  },
+  {
+    "second": 1095,
+    "file": "frame-1095s.jpg",
+    "text": "31/77AgiBotWorld·Figure 2/Data Collection/Failurerecovery\nAgiBot：量产示教，也要量产质检\n把任务拆解、采集、检查和模型反馈串成流程。\nEdge-side\nCloud-side\n任务拆解\nTeleoperator\nData\nTraining\nAnnotation\nDelivery\n把长任务变成可检查的步骤\nYes\nNo\n人工质检\nData\nFailure\nModel\nCollection\nRecovery\nTraining\nFeedback\n规范、流畅性与完成质量\nNo:\nDiscard\nTask Succeed\n约1%\nValidity\nQuality\nFailureReason\nVarification\nCheck\nFailed\nCategorization\nHuman-in-the-loop\n含失败恢复过程的样本\nData\nData\nData\n失败恢复样本有时间戳与原因记录；不\nUpload\nProcessing\nDiscard\n等于用任意失败视频充当专家示教。\n采集环境真机采集\n有助于后面改进采集的这个听经验\n状态、动作、语言"
+  },
+  {
+    "second": 1125,
+    "file": "frame-1125s.jpg",
+    "text": "31/77AgiBotWorld·Figure 2/DataCollection/Failurerecovery\nAgiBot：量产示教，也要量产质检\n把任务拆解、采集、检查和模型反馈串成流程。\nEdge-side\nCloud-side\n任务拆解\nTeleoperator\nAnnotation\nData\nTraining\nDelivery\n把长任务变成可检查的步骤\nYes\nNo\n人工质检\nData\nFailure\nModel\nCollection\nRecovery\nTraining\nFeedback\n规范、流畅性与完成质量\nNo:\nDiscard\nTask\nceed\n约1%\nValidity\nQuality\nFailure Reason\nVarification\nCheck\nFailed\nCategorization\nHuman-in-the-loop\n含失败恢复过程的样本\nData\nData\nData\n失败恢复样本有时间戳与原因记录；不\nUpload\nProcessing\nDiscard\n等于用任意失败视频充当专家示教。\n采集环境真机采集\n那就走这个no分支\n轨迹：多视角图像、状态、动作、语言"
+  },
+  {
+    "second": 1155,
+    "file": "frame-1155s.jpg",
+    "text": "33/77首发2024→RSS2025|北京人形机器人创新中心、北大、智源\nRoboMIND：多本体，统一采集规范\n单臂、双臂、人形机器人与灵巧手，共用任务组织方式。\nSTA\nRoboMIND\n107k\n约77k真机+30k仿真\n另有约5k真实失败\n107k trajectories\n479 diverse tasks\n479/ 96\n96 various objects\nSingle-arm robot\nDual-arm robot\n任务/物体\nHumanoid robot\nDexterous hands\n4类平台\nDigital twins\nTrajeetories by different\nTrajettfTjtff\ntypes of robot\ntask categories\nscenarios\nPanda、UR5e、AgileX、Tien\n110620\nFranka\nKung\n采用2025修订版；早期版本55k\n(q)\n(p)\n条，不能把不同版本统计混用。\n采集环境真机+仿真（约77k+30k成功示教）\n北大还有智源研究院器人状态、动作与语言"
+  },
+  {
+    "second": 1185,
+    "file": "frame-1185s.jpg",
+    "text": "33/77首发2024→RSS2025|北京人形机器人创新中心、北大、\nRoboMIND：多本体，统一采集规范\n单臂、双臂、人形机器人与灵巧手，共用任务组织方式。\nRoboMIND\n107k\n约77k真机+30k仿真\n另有约5k真实失败\n107k trajectories\n479 diverse tasks\n479/96\n96 various objects\nSingle-arm robot\nDual-arm robot\n任务/物体\nHumanoid robot\nDexterous hands\n4类平台\nDigital twins\nTrajeetories by different\nTrajeetor ratioofdifferetTrajeetoryratioof different\ntypes of robot\ntask categories\nscenarios\nPanda、UR5e、AgileX、Tien\nFranka\nKung\n采用2025修订版；早期版本55k\n(b）\n(p)\n条，不能把不同版本统计混用。\n采集环境真机+仿真（约77k+30k成功示教）\n可以从这个数据集里拿人状态、动作与语言"
+  },
+  {
+    "second": 1215,
+    "file": "frame-1215s.jpg",
+    "text": "34 / 77\nRoboMIND：四类平台与真实/仿真组成\n约107k成功示教包含约30k仿真轨迹。\n本体\nPanda、UR5e单臂\nAgilX双臂、天工人形灵巧手\n数据形式\n多视角RGB-D、状态、末端与动作\n官方任务演示，非成绩统计·来源\n任务语言，部分轨迹有阶段标注\n场景与组成\n桌面、柜体、物体整理等\n77,482真机+30035仿真\n开放情况\nHF数据需登录接受条件\n官方任务演示，非成绩统计·来源\n数据人pache2.0，训练工具公开\n数值按论文修订版分项求和。视频展示两类本体的官方任务例子。\n采集环境真机+仿真（约77k+30k成功示教）\n就是需需要接受条件登录\n犬态、动作与语言"
+  },
+  {
+    "second": 1245,
+    "file": "frame-1245s.jpg",
+    "text": "35/77RoboMIND·Figure5/Data Annotation\nRoboMIND：把长任务标到每个阶段\n例子：打开抽屉，把苹果放进去，再关闭抽屉。\nLanguagedescriptionoftheentiretaskprocess\nStepl:open the drawer\nStep2: move towards the apple\nStep3: pick up the apple\nStep4:movetowardsthedrawerwithappleStep5:placetheappleinthedrawer\nStep6:closethe drawer\n10k\n条成功长任务轨迹做细粒度标注\nGemini初步分段与描述→人工修订\n采集环境真机+仿真（约77k+30k成功示教）\n就是这个数据还是很器人状态、动作与语言"
+  },
+  {
+    "second": 1275,
+    "file": "frame-1275s.jpg",
+    "text": "36/77首发2023→ICRA2024|上海交通大学\nRH20T：把操作画面与受力一起记录\n11万+真机操作序列·147个任务/42类技能·带力反馈的遥操作采集\n本体与配置\nRGBD\nFranka、UR5、Flexiv、KUKA\ncameras\n4种机械臂，搭配夹爪等组成7种配置\nrobot arm\n每条操作记录什么\n多视角RGB-D、状态与动作、声音\n另配同任务的人类示范视频\ngrippe\n“接触”怎样记录：六维力/力矩\nhaptic\n3轴力测推拉；3轴力矩测扭转\ndevice\npedal\n力／力矩100Hz，图像10Hz\n以插入零件为例\n指尖触觉是另一种信号\n画面看是否对齐；受力变化帮助判断\n记录指尖局部受力，200Hz\n是否顶住、卡住，或受到侧向扭转。\n仅配置7配有uSkin触觉传感器\n数据与API公开|RH20T-C:CCBY-SA4.0；RH20T-NC:CCBY-NC4.0（非商业）。\n采集环境真机采集\n比如说按照按照技能分类：、状态/动作、力/力矩、声音"
+  },
+  {
+    "second": 1305,
+    "file": "frame-1305s.jpg",
+    "text": "36/77首发2023→ICRA2024|上海交通大学\nRH20T：把操作画面与受力一起记录\n11万+真机操作序列·147个任务/42类技能·带力反馈的遥操作采集\n本体与配置\nRGBD\nFranka、UR5、Flexiv、KUKA\ncameras\n4种机械臂，搭配夹爪等组成7种配置\nrobot arm\n每条操作记录什么\n多视角RGB-D、状态与动作、声音\n另配同任务的人类示范视频\ngrippe\n“接触”怎样记录：六维力/力矩\nhaptic\n3轴力测推拉；3轴力矩测扭转\ndevice\npedal\n力／力矩100Hz，图像10Hz\n以插入零件为例\n指尖触觉是另一种信号\n画面看是否对齐；受力变化帮助判断\n记录指尖局部受力，200Hz\n是否顶住、卡住，或受到侧向扭转。\n仅配置7配有uSkin触觉传感器\n数据与API公开|RH20T-C:CCBY-SA4.0；RH20T-NC：CCBY-NC4.0（非商业）。\n采集环境真机采集\n角度末端位姿和夹爪状态等等态/动作、力/力矩、声音"
+  },
+  {
+    "second": 1335,
+    "file": "frame-1335s.jpg",
+    "text": "36/77首发2023→ICRA2024|上海交通大学\nRH20T：把操作画面与受力一起记录\n11万+真机操作序列·147个任务/42类技能·带力反馈的遥操作采集\n本体与配置\nRGBD\nFranka、UR5、Flexiv、KUKA\ncameras\n4种机械臂，搭配夹爪等组成7种配置\nrobot arm\n每条操作记录什么\n多视角RGB-D、状态与动作、声音\n另配同任务的人类示范视频\ngrippe\n“接触”怎样记录：六维力/力矩\nhaptic\n3轴力测推拉；3轴力矩测扭转\ndevice\npedal\n力／力矩100Hz，图像10Hz\n以插入零件为例\n指尖触觉是另一种信号\n画面看是否对齐；受力变化帮助判断\n记录指尖局部受力，200Hz\n是否顶住、卡住，或受到侧向扭转。\n仅配置7配有uSkin触觉传感器\n数据与API公开|RH20T-C:CCBY-SA4.0；RH20T-NC：CCBY-NC4.0（非商业）。\n采集环境真机采集\n相机单独来判断的时候3-D、状态/动作、力/力矩、声音"
+  },
+  {
+    "second": 1365,
+    "file": "frame-1365s.jpg",
+    "text": "38/772026.05·arXiv|Ai2、UW等\nMolmoAct2:\n新的双臂YAM数据\nMolmoAct2-BimanualYAM·面向日常双手操作。\n本体与场景\nIntel RealSenseD435\n两台6自由度YAM+平行夹爪\n家务、桌面、咖啡店等任务\n规模\nAmazonExtendableCameraDeskMount\n论文：720+小时、28类任务\nYAMArms\n当前合并包：32,246条episode\nIntel RealsenseD405\n每一步记录什么\n顶视+左右腕RGB，30Hz\n14维状态/动作，配语言指令\nIKEA table\n格式与开放\nLeRobotv3:Parquet+MP4\nApache2.0，数据可直接下载\n论文Figure3：统一采集硬件；论文的完整采集规模与当前合并包统计口径不同。\n采集环境真机采集\n然后另外最新的凡个三路RGB、关节状态、动作、语言"
+  },
+  {
+    "second": 1395,
+    "file": "frame-1395s.jpg",
+    "text": "38/772026.05·arXiv|Ai2、UW等\nMolmoAct2:亲\n新的双臂YAM数据\nMolmoAct2-BimanualYAM·面向日常双手操作。\n本体与场景\nIntel RealSenseD435\n两台6自由度YAM+平行夹爪\n家务、桌面、咖啡店等任务\n规模\nAmazonExtendableCameraDeskMount\n论文：720+小时、28类任务\nYAMArms\n当前合并包：32,246条episode\nIntel RealsenseD405\n每一步记录什么\n顶视+左右腕RGB，30Hz\n14维状态/动作，配语言指令\nIKEA table\n格式与开放\nLeRobotv3:Parquet+MP4\nApache2.0，数据可直接下载\n论文Figure3：统一采集硬件；论文的完整采集规模与当前合并包统计口径不同。\n采集环境真机采集\n数据类型双臂示教：三路RGB、关节状态、动作、语言"
+  },
+  {
+    "second": 1425,
+    "file": "frame-1425s.jpg",
+    "text": "39/772026·论文53.1、53.4官方数据卡\nMolmoAct2：一条示教怎么用\n先把视频、状态、动作和语言按时间对齐。\n采集与质量控制\n遥操作示我\n改变物体与布局\n控制失败重试和无动作片段\n动作监督\n三路图像+当前状态+指令\n学习接下来的一段双臂动作\n语言在哪里\n逐episode语言另有标注文件\n读取tasks_annotated.parquet\n使用与评测\n用于MolmoAct2的训练配方\n官方数据相机流·顶视RGB·官方来源\n真机部署与仿真评测分开看\n视频文件可连续存放多个episode；按元数据切分。它只是MolmoAct2整体训练混合中的一部分。\n它也是遥操示教教：三路RGB、关节状态、动作、语言\n采集环境真机采集"
+  },
+  {
+    "second": 1455,
+    "file": "frame-1455s.jpg",
+    "text": "40/772026.04·官方数据发布|智元AGIBOT\nAgiBotWorld 2026：G2 真机数据\n与前面的2025版分开理解：本体、目录和发布批次都变了。\n本体与场景\n工业级数据质量\nAGIBOTG2双臂移动机器人\n全流程数据采集与质检体系\n商业空间、家居等真实场景\n采集方式\n自由式遥操作，变化物体与顺序\n保留任务中的纠正行为\n数据与规模口径\nLeRobotv2.1，按主题和任务发布\n规模按子包统计，不沿用旧版总量\n开放情况\n真机数据公开下载\nCCBY-NC-SA4.0:非商业条款\n官网采集质检流程。配套GenieSim仿真资源单列，不计入这里的真机数据。\n采集环境真机采集\n动作顺序和处理方式迹：\n：多视角RGB、状态、动作、分层标注"
+  },
+  {
+    "second": 1485,
+    "file": "frame-1485s.jpg",
+    "text": "41/772026·官方数据卡|任务示例\nAgiBot2026：把任务拆到步骤\n厨房取放示例：同一个任务目标，内部有多个连续动作。\n任务层\n整条轨迹的目标与任务描述\n例如从冰箱取出物品并放到台面\n步骤层\n子任务、时间区间与操作描述\n让语言对应具体动作片段\n训练能用什么\n模仿学习与长任务分段\n结合纠正片段研究失败恢复\n评测怎么看\n主题、任务、机器人配置分别比较\n官网任务示例·厨房取放·官方来源\n演示视频不等于统一成功率\n不同子包字段不同；边界框、干预和成功标记等附加字段，以各包schema为准。\n然后AG型 真实操作轨迹：多视角RGB、状态、动作、分层标注\n采集环境真机采集"
+  },
+  {
+    "second": 1515,
+    "file": "frame-1515s.jpg",
+    "text": "42/772026.03起·官方数据发布|UnitreeRobotics\nUnitreeWBT：从双臂到全身\nUnifoLM-WBT数据集合·以公开的洗碗机任务包为例。\n本体\nUnitreeG1人形机器人\n300条\n本例配BrainCo灵巧手\n洗碗机任务子集·426,897帧\n场景\n厨房：把盘子收进洗碗机\n头部双目+双腕相机\n数据集合还持续增加其他任务\n↑\n数据形式\n手臂·手指·双腿·腰部\n四路RGB，30Hz；全身状态与动作\n↑\nLeRobotv3/Parquet/MP4\n关节动作+末端位姿+底座指令\n开放情况\n本页任务包采用Apache2.0\n数据和元数据可直接下载\n300条只指本页洗碗机子集，不是整个UnifoLM-WBT集合的总规模。\n采集环境真机采集\n数据类型全身遥操作轨迹：RGB、手臂/手/腿/腰状态与动作"
+  },
+  {
+    "second": 1545,
+    "file": "frame-1545s.jpg",
+    "text": "42/772026.03起·官方数据发布|UnitreeRobotics\nUnitreeWBT：从双臂到全身\nUnifoLM-WBT数据集合·以公开的洗碗机任务包为例。\n本体\nUnitreeG1人形机器人\n300条\n本例配BrainCo灵巧手\n洗碗机任务子集·426,897帧\n场景\n厨房：把盘子收进洗碗机\n头部双目+双腕相机\n数据集合还持续增加其他任务\n↑\n数据形式\n手臂·手指·双腿·腰部\n四路RGB，30Hz；全身状态与动作\n↑\nLeRobotv3/Parquet/MP4\n关节动作+末端位姿+底座指令\n开放情况\n本页任务包采用Apache2.0\n数据和元数据可直接下载\n300条只指本页洗碗机子集，不是整个UnifoLM-WBT集合的总规模。\n采集环境真机采集\n然后加上右手腕两个相机RGB、手臂/手/腿/腰状态与动作"
+  },
+  {
+    "second": 1575,
+    "file": "frame-1575s.jpg",
+    "text": "44/772026.06·arXiv首发|Config、KAIST\nHABIT：人就在机器人旁边\n数据多样性还包括：人与机器人如何互相配合。\n本体与规模\nCollaborator\nCoworker\nSupervisor\n双FrankaResearch3+Robotiq夹爪\n10,563条/164小时/60任务\n三类人机关系\n协作：一起完成任务\n共事：共享空间；监督：给出指示\n数据形式\n五路RGB，10Hz；状态与动作\n人和机器人各自的子任务边界\n开放情况\n20 tasks/3.2K episodes\n20 tasks /3.9K episodes\n20 tasks/3.4K episodes\nLeRobotv2.0；全量与sample包\nCCBY4.0，可直接下载\n论文Figure1：三种角色各20个任务；这是真机交互示教，不是只有人类动作的视频。\n采集环境真机采集\nCaSt研究人员做的真机轨迹：五路RGB、状态、动作、子任务"
+  },
+  {
+    "second": 1605,
+    "file": "frame-1605s.jpg",
+    "text": "44/772026.06·arXiv首发|Config、KAIST\nHABIT：人就在机器人旁边\n数据多样性还包括：人与机器人如何互相配合。\n本体与规模\nCollaborator\nCoworker\nSupervisor\n双FrankaResearch3+Robotiq夹爪\n10,563条/164小时/60任务\n三类人机关系\n协作：一起完成任务\n共事：共享空间；监督：给出指示\n数据形式\n五路RGB，10Hz；状态与动作\n人和机器人各自的子任务边界\n开放情况\n20 tasks/3.2K episodes\n20 tasks/3.9K episodes\n20 tasks /3.4K episodes\nLeRobotv2.0；全量与sample包\nCCBY4.0，可直接下载\n论文Figure1：三种角色各20个任务；这是真机交互示教，不是只有人类动作的视频。\n采集环境真机采集\n有人与机器人共享工作空间对吧GB、状态、动作、子任务"
+  },
+  {
+    "second": 1635,
+    "file": "frame-1635s.jpg",
+    "text": "44/772026.06·arXiv首发|Config、KAIST\nHABIT：人就在机器人旁边\nOST\n数据多样性还包括：人与机器人如何互相配合。\n本体与规模\nCollaborator\nCoworker\nSupervisor\n双FrankaResearch3+Robotiq夹爪\n10,563条/164小时/60任务\n三类人机关系\n协作：一起完成任务\n共事：共享空间；监督：给出指示\n数据形式\n五路RGB，10Hz；状态与动作\n人和机器人各自的子任务边界\n开放情况\n20 tasks/3.2K episodes\n20 tasks/3.9K episodes\n20 tasks/ 3.4K episodes\nLeRobotv2.0；全量与sample包\nCCBY4.0，可直接下载\n论文Figure1：三种角色各20个任务；这是真机交互示教，不是只有人类动作的视频。\n就是人站在旁边\n采集环境真机采集\n互真机轨迹：五路RGB、状态、动作、子任务"
+  },
+  {
+    "second": 1665,
+    "file": "frame-1665s.jpg",
+    "text": "44/772026.06·arXiv首发|Config、KAIST\nHABIT：人就在机器人旁边\n数据多样性还包括：人与机器人如何互相配合。\n本体与规模\nCollaborator\nCoworker\nSupervisor\n双FrankaResearch3+Robotiq夹爪\n10,563条/164小时/60任务\n三类人机关系\n协作：一起完成任务\n事：共享空间；监督：给出指示\n数据形式\n五路RGB，10Hz；状态与动作\n人和机器人各自的子任务边界\n开放情况\n20 tasks/3.2K episodes\n20 tasks/3.9K episodes\n20 tasks/3.4K episodes\nLeRobotv2.0；全量与sample包\nCCBY4.0，可直接下载\n论文Figure1：三种角色各20个任务；这是真机交互示教，不是只有人类动作的视频。\n采集环境真机采集\n不太能力那么强的情况下：\n：五路RGB、状态、动作、子任务"
+  },
+  {
+    "second": 1695,
+    "file": "frame-1695s.jpg",
+    "text": "45/772026·论文实验|人机协作与对照\nHABIT：为什么要把“等人”采进去\n动作正确还不够，出手的时机也要正确。\nSTA\n如何采集\n遥操机器人+现场人类共同参与\n用脚踏标记双方子任务边界\n如何制造交互变化\n改变人的速度、加入手势前等待\n采集避让与协作时机\n已经怎么用\n微调πO.5、GROOTN1.6\n与没有现场人类的示教比较\n110:23/0:28\n实验范围\n论文选6个任务进行对照\n官方任务流程示例·协作场景·官方来源\n不能外推为全部60任务已解决\n五路相机是采集配置；论文策略微调使用机器人侧三路图像，不等于策略看到了全部视角。\n采集环境真机采集\n把这个盖子盖到这\n真机轨迹：五路RGB、状态、动作、子任务"
+  },
+  {
+    "second": 1725,
+    "file": "frame-1725s.jpg",
+    "text": "46\n46/772026.06·arXiv|Berkeley、MIT、AmazonFAR、XDOF等\nABC-130K：13万级双臂示教\n统一YAM本体，扩大任务、物体和背景覆盖。\n本体与规模\n双6自由度YAM+平行夹爪\n论文：134,806条/3,553小时\n任务与观测\n195任务：折叠、插入、交接、装配等\n顶部+双腕RGB，状态与动作\n文件与标注\nMCAP记录视频和机器人信号\n部分数据含子目标/子任务标注\n开放条件\nApache2.0；全量需登录接受条件\n另有可直接下载的真机示例包\n论文Figure3。数据卡的130,703条/3,590.7小时属于另一发布快照；400小时仿真数据另计。\n然后论文里写的是134806条episode端动作、部分子任务标注\n采集环境真机采集"
+  },
+  {
+    "second": 1755,
+    "file": "frame-1755s.jpg",
+    "text": "47/772026·ABC论文|数据、训练与评测\nABC：数据之外，还有训练和评测\n从遥操作示教，到训练策略，再回到真实机器人。\n训练链路\n双臂遥操作→对齐多模态记录\n采样动作片段→行为克隆\n两类基线\nABC-DiT：扩散Transformer\nABC-VLA：视觉语言模型+动作头\n仿真怎么参与\n单独提供仿真示教与共同训练方案\n比较仿真和真机评测的对应关系\n开放与评测边界\n110:05/2:51\n数据、代码和评测流程共同开放\n官方项目视频·硬件与策略执行展示·官方来源\n示例成功不代表195任务已刷满\n视频是项目展示，不是随机抽样成功率；公开真机示例包和仿真示例包是不同下载项。\n采集环境真机采集\n这个就是他在遥操过程对吧B、关节/末端动作、部分子任务标注"
+  },
+  {
+    "second": 1785,
+    "file": "frame-1785s.jpg",
+    "text": "47/772026·ABC论文|数据、训练与评测\nABC：数据之外，还有训练和评测\n从遥操作示教，到训练策略，再回到真实机器人。\n训练链路\n双臂遥操作→对齐多模态记录\n采样动作片段→行为克隆\n两类基线\nABC-DiT：扩散Transformer\nABC-VLA：视觉语言模型+动作头\n仿真怎么参与\n单独提供仿真示教与共同训练方案\n比较仿真和真机评测的对应关系\nInsertAirpods\n开放与评测边界\nAutonomous1x\n数据、代码和评测流程共同开放\n官方项目视频·硬件与策略执行展示·官方来源\n示例成功不代表195任务已刷满\n视频是项目展示，不是随机抽样成功率；公开真机示例包和仿真示例包是不同下载项。\n采集环境真机采集\n就是MorOaCttWO和ABCRGB、关节/末端动作、部分子任务标注"
+  },
+  {
+    "second": 1815,
+    "file": "frame-1815s.jpg",
+    "text": "47/772026·ABC论文|数据、训练与评测\nABC：数据之外，还有训练和评测\n从遥操作示教，到训练策略，再回到真实机器人。\n训练链路\n双臂遥操作→对齐多模态记录\n采样动作片段→行为克隆\n两类基线\nABC-DiT：扩散Transformer\nABC-VLA：视觉语言模型+动作头\n仿真怎么参与\n单独提供仿真示教与共同训练方案\n比较仿真和真机评测的对应关系\nPackBackpack\n开放与评测边界\nAutonomous1x\n数据、代码和评测流程共同开放\n官方项目视频·硬件与策略执行展示·官方来源\n示例成功不代表195任务已刷满\n视频是项目展示，不是随机抽样成功率；公开真机示例包和仿真示例包是不同下载项。\n采集环境真机采集\n不同的数据集\n遥操作轨迹：RGB、关节/末端动作、部分子任务标注"
+  },
+  {
+    "second": 1845,
+    "file": "frame-1845s.jpg",
+    "text": "51/772023·NeurIPS 2023 Datasets&Benchmarks|UT Austin、清华、Sony Al\nLIBERO：示教与评测一起提供\n先用示教训练，再进入环境真正执行任务。\nLIGERO\nProcedural\n130\nGeneration\nLIBERO-Goal\n个原始任务\nLIBERO-Object\nDifferent goals, same objects &layout\nDifferent layoutssame objects\n50\nLIBERO-Spatial\nLIBERO-100\n条人工示教/任务\nDifferentobjectssamelayout\nDiverse objects,layoutsba\n6,500\n条原始示教\n3B\nSpatial、Object、Goal与LIBERO-\n100；VLA常用四套10-task协议属于\nDistribution Shifts\nAlgorithmic Designs\nNeural Architectures\nTaskOrderings\nPretraining Effects\n子集设置。\n总之Libra是一个很重要的这个基于语言\n采集环境仿真；人工遥操作采示教"
+  },
+  {
+    "second": 1875,
+    "file": "frame-1875s.jpg",
+    "text": "58/772023·CoRL2023|NVIDIA、UTAustin\nMimicGen：从少量示教生成新轨迹\n按物体拆解子任务，在新的初始状态里变换、执行、筛选。\nParsesourcedemonstrationsintosegments\nPipeline for generating new trajectories\nSubtask 1\nSubtask 2\nSubtask M\nGenerate segment\nTransform segment\n左：把原始示教分段；右：选择片段、按物体位置变换，并检查执行是否成功。\n约200\n50k+\n18\n条人工种子示教\n条生成示教\n个论文任务\n德克萨斯奥斯丁分校得出的增的机器人轨迹\n采集环境仿真（本期介绍的生成数据包）"
+  },
+  {
+    "second": 1905,
+    "file": "frame-1905s.jpg",
+    "text": "58/772023·CoRL2023|NVIDIA、UTAustin\nMimicGen：从少量示教生成新轨迹\n按物体拆解子任务，在新的初始状态里变换、执行、筛选。\nParsesource demonstrationsintosegments\nPipelineforgeneratingnewtrajectories\nSubtask 1\nSubtask 2\nSubtask M\nGenerate segment\nTransform segment\n左：把原始示教分段；右：选择片段、按物体位置变换，并检查执行是否成功。\n约200\n50k+\n18\n条人工种子示教\n条生成示教\n个论文任务\n采集环境仿真（本期介绍的生成数据包）\n那这样执行成功的就保留下来\n的机器人轨迹"
+  },
+  {
+    "second": 1935,
+    "file": "frame-1935s.jpg",
+    "text": "60/\n60/772026·ICLR2026|UTAustin、NVIDIA\nRoboCasa365：厨房操作的大规模数据\n接上一期仿真：同一个环境库，也可以提供训练示教。\nDiverse Scenes\nRich Object Libraxy\nInteractive Fixtures\n365\n个任务·2,500个场景\n600+ h\n365 Everyday Tasks\n2200+ Hours of Data\n(600+ Human, 1600+ Synthet:ic)\n人工示教\n2500 Kitchen Scenes\nROBCASA365\n500K+ Trajectories\n3200+0bjects\nil Systematic Benchmarking\n1,600+ h\nWide-Ranging Skills\nLong-Horizon Mobile Manipulation\nSemantic Reasoning\n合成示教\n包含短技能和多阶段任务；人工示教与\nMimicGen生成数据共同构成训练资\n源。\n采集环境仿真；人工遥操作+合成示教\n它就是把仿真放到迹：图像、状态、动作、语言"
+  },
+  {
+    "second": 1965,
+    "file": "frame-1965s.jpg",
+    "text": "60/\n60/772026·ICLR2026|UTAustin、NVIDIA\nRoboCasa365：厨房操作的大规模数据\n接上一期仿真：同一个环境库，也可以提供训练示教。\nDiverse Scenes\nRich Object Libraxy\nInteractive Fixtures\n365\n个任务·2,500个场景\n600+ h\n365 Everyday Tasks\n2200+ Hours of Data\n(600+ Human, 1600+ Synthet:ic)\n人工示教\n2500 Kitchen Scenes\nROBCASA365\n50oK+ Trajectories\n3200+0bjects\nil Systematic Benchmarking\n1,600+ h\nwide-Ranging Skills\nLong-Horizon Mobile Manipulation\nSemantic Reasoning\n合成示教\n包含短技能和多阶段任务；人工示教与\nMimicGen生成数据共同构成训练资\n源。\n采集环境仿真；人工遥操作+合成示教\n这个仿真环境里产生迹：图像、状态、动作、语言"
+  },
+  {
+    "second": 1995,
+    "file": "frame-1995s.jpg",
+    "text": "64/\n64/77首发2025→ICML2026|上海交大、香港大学、上海AI实验室等\nRoboTwin2.0：生成双臂操作数据\n用任务代码、仿真反馈与域随机化，扩展训练变化。\n50 Dual-arm Tasks\nRich Diversity\n50\n731Diverse Objects\nBenchmark\n个任务\n5Embodiments\nLarge Dataset Seale\n5\n种机器人本体\nPerformance\nDomain Randomization\nUnseen Real-World\nOpenSource\n多维随机化\nSim2Real\n杂物、光照、背景、桌高、语言\nAuto Code Generation\nLeaderBoard\nGenerateAnyDual-Arm RobotManipData\nPre-Collected 100k+ Traj.\n数据生成框架+benchmark；使用时\nFriendly Codes & Tutorial\n仍要写清训练条数与随机化协议。\n采集环境仿真；程序与运动规划生成\n数据类型双臂轨迹：视觉、状态、动作、语言等"
+  },
+  {
+    "second": 2025,
+    "file": "frame-2025s.jpg",
+    "text": "66/77RoboTwin2.0·Figure2/Method\nRoboTwin：任务代码怎样变成示教？\n大模型生成程序，仿真执行提供反馈，再生成训练轨迹。\nExpertData Collection\nLanguageDescription\nPlacethetoy-carinbasketandmovebasket\nAutoExpertDataCollectionCodeGen\nRandomization\nAPILibrary\nw/Domain\nRoboTwin-OD\nCode\n→Exec\nImages and\nErrorFeedback\nClutteredTable,Background,Light,TabletopHeight,Instruction\nTraining\nObservationRetrieval\nGeneralize to UnseenScene\nMLLM\nRobust Robot Manipulation Policy Training\n自然语言任务→skillAPI/任务代码→仿真反馈与修正→随机化采样→示教数据。\n把这个玩具车轨迹：视觉、状态、动作、语言等\n采集环境仿真；程序与运动规划生成"
+  },
+  {
+    "second": 2055,
+    "file": "frame-2055s.jpg",
+    "text": "66/77\n66/77RoboTwin2.0·Figure2/Method\nRoboTwin：任务代码怎样变成示教？\n大模型生成程序，仿真执行提供反馈，再生成训练轨迹。\nExpertData Collection\nLanguageDescription\nPlacethetoy-carinbasketandmovebasket\nAutoExpertDataCollectionCodeGen\nRandomization\nAPILibrary\nw/Domain\nRoboTwin-OD\n→Exec\nImages and\nCode\nErrorFeedback\nClutteredTableackground,Light,TabletopHeightInstruction\nTraining\nObservationRetrieval\nGeneralize to UnseenScene\nMLLM\nRobust Robot Manipulation Policy Training\n自然语言任务→skillAPI/任务代码→仿真反馈与修正→随机化采样→示教数据。\n采集环境仿真；程序与运动规划生成\n首先是先生成能够执行任务的程序、\n语言等"
+  },
+  {
+    "second": 2085,
+    "file": "frame-2085s.jpg",
+    "text": "66/77RoboTwin2.0·Figure2/Method\nRoboTwin：任务代码怎样变成示教？\n大模型生成程序，仿真执行提供反馈，再生成训练轨迹。\nExpertDataCollection\nLanguageDescription\nPlacethetoy-carinbasketandmovebasket\nAutoExpertDataCollectionCodeGen\nRandomization\nAPILibrary\nw/Domain\nRoboTwin-OD\nCode\n→Exec\nImages and\nErrorFeedback\nClutteredTable,Background,Light,TabletopHeight,Instruction\nTraining\nObservationRetrieval\nGeneralize to UnseenScene\nMLLM\nRobust Robot Manipulation Policy Training\n自然语言任务→skillAPI/任务代码→仿真反馈与修正→随机化采样→示教数据。\n采集环境仿真；程序与运动规划生成\n大家也可以看一看这篇文章态、动作、语言等"
+  },
+  {
+    "second": 2115,
+    "file": "frame-2115s.jpg",
+    "text": "70/77首发2021→CVPR2022|Meta/FacebookAI与高校联盟\nEgo4D：大量第一视角生活视频\n先学人看见什么、物体发生什么变化。\n3,670 h\npre-condition\nPNR\npost-condition\n第一视角视频\nState-change:Plant removedfromground\n931\n名参与者\n状态变化\n拔出植物·打磨木材\npre-condition\nNR\npost-condition\n适合视频理解与预测：不提供统一的机\nState-change:Wood smoothed\n器人控制action。\n然后呢上面说的是\n采集环境人类真实活动采集\n视频与任务标注，无统一机器人动作"
+  },
+  {
+    "second": 2145,
+    "file": "frame-2145s.jpg",
+    "text": "70/77首发2021→CVPR2022|Meta/FacebookAI与高校联盟\nEgo4D：大量第一视角生活视频\n先学人看见什么、物体发生什么变化。\n3,670 h\npre-condition\nPNR\npost-condition\n第一视角视频\nState-change:Plantremovedfromground\n931\n名参与者\n状态变化\n拔出植物·打磨木材\npre-condition\npost-condition\n适合视频理解与预测；不提供统一的机\nState-change:Wood smoothed\n器人控制action。\n采集环境人类真实活动采集\n就是第一视角的意思频与任务标注，无统一机器人动作"
+  },
+  {
+    "second": 2175,
+    "file": "frame-2175s.jpg",
+    "text": "70/77首发2021→CVPR2022|Meta/FacebookAl与高校联盟\nEgo4D：大量第一视角生活视频\n先学人看见什么、物体发生什么变化。\n3,670 h\npre-condition\nPNR\npost-condition\n第一视角视频\nState-change:Plant removedfromground\n931\n名参与者\n状态变化\n拔出植物·打磨木材\npre-condition\nNR\npost-condition\n适合视频理解与预测；不提供统一的机\nState-change:Wood smoothed\n器人控制action。\n采集环境人类真实活动采集\n但是状态的变化\n角视频与任务标注，无统一机器人动作"
+  },
+  {
+    "second": 2205,
+    "file": "frame-2205s.jpg",
+    "text": "71/77首发2025→ICLR2026|Apple\nEgoDex：视频之外，还有手的轨迹\n同步记录3D手与手指运动，聚焦精细操作。\nhouider\n论文中的例子：拉开密封袋、拧螺丝、叠衣服、拧瓶盖、系鞋带。\n829 h\n194\n3D\n第一视角操作数据\n个桌面任务\n手与手指运动\n然后后面呢\n采集环境人类真实操作采集\n一视角RGB+三维头部/手部追踪+语言"
+  },
+  {
+    "second": 2235,
+    "file": "frame-2235s.jpg",
+    "text": "71/77首发2025→ICLR2026|Apple\nEgoDex：视频之外，还有手的轨迹\n同步记录3D手与手指运动，聚焦精细操作。\nhouider\nghtFore\n论文中的例子：拉开密封袋、拧螺丝、叠衣服、拧瓶盖、系鞋带。\n829 h\n194\n3D\n第一视角操作数据\n个桌面任务\n手与手指运动\n采集环境人类真实操作采集\n拧螺丝叠衣服等等：\nRGB+三维头部/手部追踪+语言"
+  },
+  {
+    "second": 2265,
+    "file": "frame-2265s.jpg",
+    "text": "71/77首发2025→ICLR2026|Apple\nEgoDex：视频之外，还有手的轨迹\n同步记录3D手与手指运动，聚焦精细操作。\n论文中的例子：拉开密封袋、拧螺丝、叠衣服、拧瓶盖、系鞋带。\n829 h\n194\n3D\n第一视角操作数据\n个桌面任务\n手与手指运动\n然后当时这个采集因为是apple出嘛追踪+语言\n采集环境人类真实操作采集"
+  },
+  {
+    "second": 2295,
+    "file": "frame-2295s.jpg",
+    "text": "74/772026·arXiv预印本|NVIDIA、UCBerkeley、UniversityofMaryland等\nEgoScale：人类动作如何迁移到机器人？\n人类预训练→人机对齐→机器人后训练。\nPre-training\nMid-training\ntraining\n20,854HoursHumanVideos\nHuman-robot Aligned Play data\nEfficient Learning on Highly Dexterous Tasks\n50 Hours Human +4Hours Robot\nInject\nSyringe\nTong\nOne-shoton Unseen DexterousTasks\nUnscrew\nBottle\nFold\nShirt\n论文使用20，854小时人类动作数据；训练语料规模不代表全量公开数据规模。\n最后我再在机器人多学习研究；不作为独立标准数据集\n采集环境人类动作数据+机器人训练数据"
+  },
+  {
+    "second": 2325,
+    "file": "frame-2325s.jpg",
+    "text": "74\n74/772026·arXiv预印本|NVIDIA、UCBerkeley、UniversityofMaryland等\nEgoScale：人类动作如何迁移到机器人？\n人类预训练→人机对齐→机器人后训练。\nPre-training\nMid-training\nPost-training\n20,854Hours HumanVideos\nHuman-robotAlignedPlay data\nEfficient Learning on Highly DexterousTasks\n50 Hours Human +4 Hours Robot\nInject\nSyringe\nTong\nOne-shot on Unseen Dexterous Tasks\nUnscrew\nBottle\nFold\nShirt\n论文使用20，854小时人类动作数据；训练语料规模不代表全量公开数据规模。\n然后egO:deX机迁移学习研究；不作为独立标准数据集\n采集环境人类动作数据+机器人训练数据"
+  },
+  {
+    "second": 2355,
+    "file": "frame-2355s.jpg",
+    "text": "76/77学习顺序建议·不是数据集排行榜\n先选学习目标，再选数据\n从你想让模型学到的能力出发。\nOSTA\n现在要做什么\n优先看哪些资源\n看懂真实VLA示教\nBridgeData V2 → DROID → OXE\n先做模仿学习与VLA评测\nrobomimic→LIBERO→CALVIN\n研究双臂采集与多本体\nALOHA/UMI→RoboMIND/ AgiBot\n研究仿真生成与厨房任务\nMimicGen→RoboCasa365/RoboTwin\n研究人类动作监督\nEgo4D→EgoDex→EgoScale"
+  },
+  {
+    "second": 2385,
+    "file": "frame-2385s.jpg",
+    "text": "76/77学习顺序建议·不是数据集排行榜\n先选学习目标，再选数据\n从你想让模型学到的能力出发。\nRSTA\n现在要做什么\n优先看哪些资源\n看懂真实VLA示教\nBridgeDataV2→DROID→OXE\n先做模仿学习与VLA评测\nrobomimic→LIBERO→CALVIN\n研究双臂采集与多本体\nALOHA / UMI → RoboMIND / AgiBot\n研究仿真生成与厨房任务\nMimicGen→RoboCasa365/RoboTwin\n研究人类动作监督\nEgo4D→EgoDex→EgoScale\n还有eaglesskill这条路线去看"
+  }
+]

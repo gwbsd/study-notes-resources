@@ -1,0 +1,92 @@
+[
+  {
+    "second": 330,
+    "file": "frame-0330s.jpg",
+    "text": "09/77\n读实验时，这四个词是什么意思？\n用同一个拿放任务，理解测试与控制方式。\n泛化\n换一个盘子、改变物体位置，\n把学到的能力用于训练时未见的情况。\nGeneralization\n仍然能完成拿放。\n零样本\n对指定的新任务或新环境，\n在已有模型上，直接测试新厨房的拿放。\nZero-shot\n不做针对性的额外训练，直接测试。\n闭环控制\n执行一段动作后获取新观测，\n胡萝卜发生移动→重新观测→调整抓取。\nClosed-loop control\n再根据反馈决定后续动作。\n域随机化\n训练时随机改变环境或物理参数，\n在仿真中改变灯光、物体位置、\nDomain randomization\n让模型接触更多变化。\n外观或摩擦参数。\n闭环的反馈过程：观测→决定动作→执行动作→新观测→再决定动作。\n这也是具身智能最重要的一个能力"
+  },
+  {
+    "second": 335,
+    "file": "frame-0335s.jpg",
+    "text": "09/77\n读实验时，这四个词是什么意思？\n用同一个拿放任务，理解测试与控制方式。\n泛化\n换一个盘子、改变物体位置，\n把学到的能力用于训练时未见的情况。\nGeneralization\n仍然能完成拿放。\n零样本\n对指定的新任务或新环境，\n在已有模型上，直接测试新厨房的拿放。\nZero-shot\n不做针对性的额外训练，直接测试。\n闭环控制\n执行一段动作后获取新观测，\n胡萝卜发生移动→重新观测→调整抓取。\nClosed-loop control\n再根据反馈决定后续动作。\n域随机化\n训练时随机改变环境或物理参数，\n在仿真中改变灯光、物体位置、\nDomain randomization\n让模型接触更多变化。\n外观或摩擦参数。\n闭环的反馈过程：观测→决定动作→执行动作→新观测→再决定动作。\n英文叫Zero shot"
+  },
+  {
+    "second": 833,
+    "file": "frame-0833s.jpg",
+    "text": "23 / 77\nOXE：格式统一以后，差异仍然存在\n同样按episode读取，机器人与动作空间仍由子集决定。\n本体\n论文覆盖22种本体\n单臂、双臂、移动平台等\n数据形式\nRLDS/TFRecord，按episode存储\n子集保留自己的观测与动作字段\n场景\n桌面、厨房、家居等\n当前目录的类别更广\n开放情况\n目录、读取代码与数据入口公开\n官方项目概览，含模型演示·来源\n逐个子集核对版本、许可和访问条件\n视频为官方OXE/RT-X项目概览，包含模型执行画面，不用于推算成功率。\n采集环境多来源集合：真机为主，当前目录含仿真等\n它的存储形式是刚刚说与动作；RLDS组织轨迹"
+  },
+  {
+    "second": 840,
+    "file": "frame-0840s.jpg",
+    "text": "23 / 77\nOXE：格式统一以后，差异仍然存在\n同样按episode读取，机器人与动作空间仍由子集决定。\n本体\n论文覆盖22种本体\n单臂、双臂、移动平台等\n数据形式\nRLDS/TFRecord，按episode存储\n各子集保留自己的观测与动作字段\n场景\n桌面、厨家居等\n当前目录的类别更广\n开放情况\n目录、读取代码与数据入口公开\n官方项目概览，含模型演示·来源\n逐个子集核对版本、许可和访问条件\n视频为官方OXE/RT-X项目概览，包含模型执行画面，不用于推算成功率。\n采集环境多来源集合：真机为主，当前目录含仿\n目录读取代码与数据入国公开\nRLDS组织轨迹"
+  },
+  {
+    "second": 1818,
+    "file": "frame-1818s.jpg",
+    "text": "48/772021·CoRL2021|Stanford、UTAustin\nrobomimic：先把模仿学习做明白\n经典离线示教数据+算法实现+可重复的任务评测。\n5+3\n仿真任务+真机任务\nSquare\n拿起方形螺母，套到杆上\n(a)Lift\n(b)Can\n(c) Tool Hang\n(d)Square\nTransport\n双臂协作，交接并转移工具\n它既是学习框架，也发布对应数据；\nDiffusionPolicy使用了其中的经典操\n(e)Lift (Real)\n(f) Can (Real)\n(g)Tool Hang (Real)\n(h) Transport\n作任务。\n采集环境仿真+真机（原论文5项仿真、\n接下来再讲一些这个仿真的数据集\n机器人动作"
+  },
+  {
+    "second": 1823,
+    "file": "frame-1823s.jpg",
+    "text": "48/772021·CoRL2021|Stanford、UTAustin\nrobomimic：先把模仿学习做明白\n经典离线示教数据+算法实现+可重复的任务评测。\n5+3\n仿真任务+真机任务\nSquare\n拿起方形螺母，套到杆上\n(a)Lift\n(b)Can\n(c) Tool Hang\n(d) Square\nTransport\n双臂协作，交接并转移工具\n它既是学习框架，也发布对应数据；\nDiffusionPolicy使用了其中的经典操\n(e) Lift (Real)\n(f) Can (Real)\n(g) Tool Hang (Real)\n(h) Transport\n作任务。\n采集环境仿真+真机（原论文5项仿真、\n呢比如说像这个经典的robotminich器人动作"
+  },
+  {
+    "second": 1828,
+    "file": "frame-1828s.jpg",
+    "text": "48/772021·CoRL2021|Stanford、UTAustin\nrobomimic：先把模仿学习做明白\n经典离线示教数据+算法实现+可重复的任务评测。\n5+3\n仿真任务+真机任务\nSquare\n拿起方形螺母，套到杆上\n(a)Lift\n(b)Can\n(c) Tool Hang\n(d) Square\nTransport\n双臂协作，交接并转移工具\n它既是学习框架，也发布对应数据；\nDiffusionPolicy使用了其中的经典操\n(e) Lift (Real)\n(f) Can (Real)\n(g) Tool Hang (Real)\n(h) Transport\n作任务。\n采集环境仿真+真机（原论文5项仿真、3项真机任务）\n德克萨斯奥斯丁分校\n像或低维观测、机器人动作"
+  },
+  {
+    "second": 1833,
+    "file": "frame-1833s.jpg",
+    "text": "48\n48/772021·CoRL2021|Stanford、UTAustin\nrobomimic：先把模仿学习做明白\n经典离线示教数据+算法实现+可重复的任务评测。\n5+3\n仿真任务+真机任务\nSquare\n拿起方形螺母，套到杆上\n(a)Lift\n(b)Can\n(c) Tool Hang\n(d) Square\nTransport\n双臂协作，交接并转移工具\n它既是学习框架，也发布对应数据；\nDiffusionPolicy使用了其中的经典操\n(e) Lift(Real)\n(f) Can (Real)\n(g)Tool Hang (Real)\n(h) Transport\n作任务。\n后来的diffusionpolicy或低维观测、机器人动作\n采集环境仿真+真机（原论文5项仿真、3项真机任务）"
+  },
+  {
+    "second": 1838,
+    "file": "frame-1838s.jpg",
+    "text": "51\n51/772023·NeurlPS 2023 Datasets&Benchmarks|UT Austin、清华、Sony Al\nLIBERO：示教与评测一起提供\n先用示教训练，再进入环境真正执行任务。\nASTA\nLIGERO\nProcedural\n130\n8\nGeneration\nLIBERO-Goal\n个原始任务\nLIBERO-Object\nDifferentgoals,same objects&layout\nDifferent layouts,same objects\n50\nLIBERO-Spatial\nLIBERO-100\n条人工示教／任务\nDifferentobjects,same layout\nDiverse objects,layouts,back\nkgrounds\n6,500\n条原始示教\n3B\nSpatial、Object、Goal与LIBERO-\n100；VLA常用四套10-task协议属于\nDistribution Shifts\nAlgorithmicDesigns\nNeural Architectures\nTask Orderings\nPretraining Effects\n子集设置。\n然后呢就是Libra这个仿真\n采集环境仿真；人工遥操作采示教\n动作与任务语言"
+  },
+  {
+    "second": 1848,
+    "file": "frame-1848s.jpg",
+    "text": "51\n51/772023·NeurIPS 2023 Datasets&Benchmarks|UT Austin、清华、Sony Al\nLIBERO：示教与评测一起提供\n先用示教训练，再进入环境真正执行任务。\nLIGERO\nProcedural\n130\nGeneration\nLIBERO-Goal\n个原始任务\nLIBERO-Object\nDifferent goals, same objects &layout\nDifferentlayoutssamebjects\n50\nLIBERO-Spatial\nLIBERO-100\n条人工示教/任务\nDifferentobjects,samelayout\nDiverse objects,layouts,bacl\n6,500\n中\n条原始示教\n3B\nSpatial、Object、Goal与LIBERO-\n100；VLA常用四套10-task协议属于\nDistribution Shifts\nAlgorithmic Designs\nNeural Architectures\nTaskOrderings\nPretraining Effects\n子集设置。\n采集环境仿真；人工遥操作采ogical和ROPsuit的仿真数据集Benchmark"
+  },
+  {
+    "second": 1853,
+    "file": "frame-1853s.jpg",
+    "text": "55\n55/77 首发2021→IEEERA-L 2022|University of Freiburg\nCALVIN：把连续玩耍变成学习数据\n先自由操作，再给其中的短片段标注语言。\nTraining\nTest\nEnvA\nEnvB\nEnvC\nEnvD\n\"movetheswitchto\n\"place the red block\n\"push thebutton\"\n\"push theblue\nturnonthelightbulb\"\ninthe slider”\nblockto the left\"\n24 h\n5条\nplay data\n个操作环境\n连续语言指令评测\n他是在2021年公开的呢\n采集环境仿真；人工遥操作采playdata\n部分片段附语言标注"
+  },
+  {
+    "second": 1858,
+    "file": "frame-1858s.jpg",
+    "text": "55/77首发2021→IEEERA-L 2022|Universiof Freiburg\nCALVIN：把连续玩耍变成学习数据\n先自由操作，再给其中的短片段标注语言。\nTraining\nTest\nEnvA\nEnvB\nEnvC\nEnvD\n\"move the switchto\n\"place thered block\n\"push thebutton\"\n\"push theblue\nturnonthelightbulb\"\ninthe slider”\nblockto the left\"\n24 h\n5条\nplay data\n个操作环境\n连续语言指令评测\n采集环境仿真；人工遥操作采playdata\n可以理解成人在环境\n部分片段附语言标注"
+  },
+  {
+    "second": 1863,
+    "file": "frame-1863s.jpg",
+    "text": "55\n55/77 首发2021→IEEERA-L 2022|University of Freiburg\nCALVIN：把连续玩耍变成学习数据\n先自由操作，再给其中的短片段标注语言。\nTraining\nTest\nEnvA\nEnvB\nEnvC\nEnvD\n\"movetheswitchto\n\"place the red block\n\"push thebutton\"\n\"push theblue\nturnonthelightbulb\"\ninthe slider”\nblockto the left\"\n24 h\n5条\nplay data\n个操作环境\n连续语言指令评测\n然后呢它会再从这个连续环境\n采集环境仿真；人工遥操作采playdata\n设附语言标注"
+  },
+  {
+    "second": 1868,
+    "file": "frame-1868s.jpg",
+    "text": "55/77 首发2021→IEEERA-L 2022|University of Freiburg\nCALVIN：把连续玩耍变成学习数据\n先自由操作，再给其中的短片段标注语言。\nTraining\nTest\nEnvA\nEnvB\nEnvC\nEnvD\n\"move the switchto\n\"place thered block\n\"push thebutton\"\n\"push theblue\nturn on the light bulb\"\ninthe slider”\nblocktotheleft\"\n24 h\n5条\nplaydata\n个操作环境\n连续语言指令评测\n然后给一些部分加上语言的描述语言标注\n采集环境仿真；人工遥操作采playdata"
+  },
+  {
+    "second": 2100,
+    "file": "frame-2100s.jpg",
+    "text": "68/77首发2025→CVPR2026|上海AI实验室、北京大学\nInternData-A1：让仿真贡献预训练\n把任务、轨迹生成与染分开，扩大合成数据生产。\n630k+\n条轨迹·7，433小时\n70\n个任务\nInternData-Ai\n4\n种本体\n覆盖刚体、关节物体以及部分柔性与流\n体操作。\n论文π。对照：RoboTwin49任务Easy55.0→60.0%，Hard20.0→26.5%；预训练预算未完全控制。\n采集环境仿真；物理仿真与渲染生成\n听它是报告有63万条合成的轨迹\neRobot格式组织"
+  },
+  {
+    "second": 2275,
+    "file": "frame-2275s.jpg",
+    "text": "71/77首发2025→ICLR2026|Apple\nEgoDex：视频之外，还有手的轨迹\n同步记录3D手与手指运动，聚焦精细操作。\n论文中的例子：拉开密封袋、拧螺丝、叠衣服、拧瓶盖、系鞋带。\n829 h\n194\n3D\n第一视角操作数据\n个桌面任务\n手与手指运动\n采集环境人类真实操作采集\n大家有对这个这方面：B+三维头部/手部追踪+语言"
+  },
+  {
+    "second": 2338,
+    "file": "frame-2338s.jpg",
+    "text": "4/\n74/772026·arXiv预印本|NVIDIA、UCBerkeley、UniversityofMaryland等\nEgoScale：人类动作如何迁移到机器人?\n人类预训练→人机对齐→机器人后训练。\nPre-training\nMid-training\nPost-training\n20,854Hours HumanVideos\nHuman-robotAligned Play data\nEfficient Learning on Highly DexterousTasks\n50 Hours Human + 4 Hours Robot\nInject\nSyringe\nTong\nOne-shotonUnseenDexterousTasks\nUnscrew\nBottle\nFold\nShirt\n论文使用20，854小时人类动作数据；训练语料规模不代表全量公开数据规模。\n采集环境人类动作数据+机器人训练数据\n入口包括论文和项目的展示\n不作为独立标准数据集"
+  },
+  {
+    "second": 2395,
+    "file": "frame-2395s.jpg",
+    "text": "77/77第31期·具身智能的数据集\n读数据，也要读它的实验\n记录了什么，怎么采集，用什么协议验证。\n轨迹数量\n场景与任务\n动作与标注\n训练与评测\n可lip\n然后我后面也会总结所有"
+  }
+]

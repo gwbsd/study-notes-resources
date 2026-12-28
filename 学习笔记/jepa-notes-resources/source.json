@@ -1,0 +1,22 @@
+{
+  "title": "世界模型02·JEPA：在表征空间预测未来",
+  "author": "可lip",
+  "url": "https://www.douyin.com/video/7686179461586259234",
+  "share_url": "https://v.douyin.com/URo3cZrtiRA/",
+  "duration_seconds": 1432.044,
+  "page_publish_time": "2026-09-17 01:02",
+  "review_date": "2026-11-25",
+  "evidence": "原视频课件抽帧、课件OCR和视频页面章节；不是逐字转录。",
+  "chapters": [
+    {"time": "00:00", "title": "引言"},
+    {"time": "00:11", "title": "背景"},
+    {"time": "01:30", "title": "JEPA的本质"},
+    {"time": "02:14", "title": "与生成式的区别"},
+    {"time": "06:24", "title": "I-JEPA"},
+    {"time": "07:47", "title": "V-JEPA"},
+    {"time": "09:13", "title": "DINO-WM"},
+    {"time": "11:36", "title": "V-JEPA 2"},
+    {"time": "20:50", "title": "局限"},
+    {"time": "21:54", "title": "总结"}
+  ]
+}

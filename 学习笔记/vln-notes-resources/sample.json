@@ -1,0 +1,427 @@
+[
+  {
+    "second": 15,
+    "file": "frame-0015s.jpg",
+    "text": "VLN视觉语言导航·第39期\n如果杯子在另一个房间呢？\n客厅\n卧室\n厨房\n那如果杯子在另外一个房间呢"
+  },
+  {
+    "second": 60,
+    "file": "frame-0060s.jpg",
+    "text": "01VLN是什么\n听一句话，自己走到地方\n2x\nTurnleftimmediately.Go straightforward.Stepon themat.\nKeepgoingforward.Stopwhenyou areveryclose to the trash can.\n的指令直接走过去"
+  },
+  {
+    "second": 105,
+    "file": "frame-0105s.jpg",
+    "text": "01VLN是什么\n听一句话，自己走到地方\n2X\nTurnJeftimmediately.Go straightforward.Stepon themat.\nKeep goingforward.Stopwhen you areveryclose to the trash can."
+  },
+  {
+    "second": 150,
+    "file": "frame-0150s.jpg",
+    "text": "01VLN是什么\n同一个范式，动作不一样\n周一个览式\n看画面\n听指令\n↓\nTurn leftimmediately.Cpstraight forward.Step on the mat.\naepooi\ning forward.Stopwhenyou are very close to the trashcan.\n出动作\nVLA操作\nVLN导航\n输入\n相机画面+一句任务+关节状态\n输入一路的画面+一句指路的话\n输出手臂和夹爪怎么动，一秒十次\n输出往哪走、走多远、停，走一步想一次\n那输出呢"
+  },
+  {
+    "second": 195,
+    "file": "frame-0195s.jpg",
+    "text": "01VLN是什么\n每走一步，就问模型一次\n长贯在你左边，沿着走摩往前走，右转进厨房，再左转进卫生间，然后右转进健身房，停在右手边的门前，\n第1次问\n2.@\n还没有，用局\n①拍一强面\n②和指、之的需供或示词\n握出动作，机器人照着值到开局：这是机器人第一限看到的，期月始，之前看到的还是空的\n我们用这个呢那VLA在仿真"
+  },
+  {
+    "second": 240,
+    "file": "frame-0240s.jpg",
+    "text": "01VLN是什么\n每走一步，就问模型一次\n长凳在你左边，沿着走摩往前走，右转进厨房，再左转进卫生间，然后右转进健身房，停在右手边的门前。\n取量所都界上用限-理史W血 e 0\n第1次问\n第1次的完整输入：三样东西拼成一段提示调\n2看的\n你是一个导航机器人。\n还没布，常开局\n2这是你之前看到的视频：（还没有）\n在要目的\n这是你现在看到的画面：\n你的任务是：长凳在你左边，沿着走意往前走..停在右手边的门前。\n分析这些画面，决定下一步：左转或右转几度、往前走多远，或者完成了就停。\nNaVILA论文星的提示洋模板（原文英文）考保图变减196个1ken,相文字一起选进VLA-B始-模型R量一句语\n①拍强面图\n②和指令、之精的函面拼或提示词\n③楼型一句话\n出动作，机器人题着值别\n三样东西拼进一段雪定的提示词，送进模型\n因为当前是第一帧"
+  },
+  {
+    "second": 285,
+    "file": "frame-0285s.jpg",
+    "text": "01VLN是什么\n每走一步，就问模型一次\n长其在你左边，沿着走摩往前走，右转进厨房，再左转进卫生间，然后右转进健身房，停在右手边的门前，\n第1次问\n第2次问\n2@\n还流有，附开期\n在费的的\nThe sext action is tere left\nThe mext action is torn left\n45 degree.\n15 degree.\n左转45度\n左转15度\n①拍一强画图\n②和指令、之的通需洲或提示词\n③楼型一句话\n痘出动作，机器人期着值\n则才那强道了「之标看到的]，现在：换或新拍的，到令不变\n是当前机器人新拍的这张"
+  },
+  {
+    "second": 330,
+    "file": "frame-0330s.jpg",
+    "text": "01VLN是什么\n每走一步，就问模型一次\n长其在你左边，沿着走摩往前走，右转进厨房，再左转进卫生间，然后右转进健身房，停在右手边的门前，\n所有VLN都是这个循环\n输入：指令+之前看到的现在着到的\n→输出：下一步怎么走，或者停\n单入会有驱变化：一个摄像头，或者全景/好几个相机：老方法还加深度，里程计\n变化最大的，是「下一步：长什么样：\n2018 - R2R\n在旁边几个点里选一个\n2020 -VUN-CE\n前进25厘米/左转右转15度/停\n2024 ·NaVid,NaVILA\n一句话，带距离和角度（刚才这个例子）\n2825 · StreanVUN\n一次出4个动作\n2026·平间、高德\n前方一小段路：8个/5个路点，每个是（y.朝向）\n282526 - Dua1VLN, RIstral\n在画面上点一个像素，小模型画出轨迹\n①拍强画面\n一②和指令、之的通需码或提示词\n3模盟一句话\n握出动作，机器人整着值\n总需每条路线，就看它改了这个福环的哪一块\n那其实不同的VLN方法"
+  },
+  {
+    "second": 375,
+    "file": "frame-0375s.jpg",
+    "text": "01VLN是什么\n每走一步，就问模型一次\n长贯在你左边，沿着走摩往前走，右转进厨房，再左转进卫生间，然后右转进健身房，停在右手边的门前。\n所有VLN都是这个循环\n输入：指令+之前看到的+现在看到的→输出：下一步怎么走，或者停\n输入会有整变化：一个摄像头，或者全景/好几个相机：老方法还加深度，里程计\n变化最大的，是「下一多长什么样：\n2818 · R2R\n在旁边几个点里选一个\n2020 - VUN-CE\n前进25厘米/左转右转15度/停\n2024 ·NaVid,NaVILA\n一句话，距离和角度（刚才这个例子）\n2825 · StreaeVUN\n一次出4个动作\n2026·手间、高德\n前方一小段路：8个/5个路点，每个是（xy.朝向）\n282526 - Dua1VLN, Mistral,\n在面面上点一个像素，小模型画出轨迹\n①拍强画\n②和指令、之附的通需拼或提示词\n3横盟一句话\n握出动作，机器人照着值到总面每条路线，就看它改了这个铺环的哪一块\n然后像后面还有这种streamVLA"
+  },
+  {
+    "second": 420,
+    "file": "frame-0420s.jpg",
+    "text": "01VLN是什么\n从一句话到电机：中间隔了好几层\n例子：NsVLA开字碱机都剪（论文写得是细）\n别的模型从累一层接进来\n视觉语言大模型\n通用\nrThe next action is move forward 75 c.J\nNaVid·轮式小车\n换机题人不用动\nVLA-闻\n一次要一色儿\n输出航一号话\n一句话一解析一底盘按命令走\n解析\n动作=前进距离=75厘米\n高德ABot-NO·机基构\n把运量的动作和数字柜出泉\n直接出5个调点控制\n一秒10次以上.合累元达通\n速重指→奥自已的健动控基\n换算成速度\n以0.5米/秒往前走1.5秒\n定速量×时\n转可是每秒3045度此转15秒\nDualVLN.Mistral\n边造边时：\n关节，MU、光震达\n在面面上点维素一小模型出轮适\n运动策略\n知自己电了多话\n一每自机是人自己的踪拉期器\n12个关节该转到的角度\n大租型2/0.5H.联星200/700H\n精入：请度用·吴节状态+满元需达到的地哥\n网一案大视型权置能开不用机题人，\n只换路下面几盘\n电机\n按目标角度出力，随迈出去\n跟身体挑定\n目标角度用取度：耶定换其成力期\n每种机每人一套\n那机器人身上的电机到底"
+  },
+  {
+    "second": 465,
+    "file": "frame-0465s.jpg",
+    "text": "01VLN是什么\n从一句话到电机：中间隔了好几层\n例子：NaVELA开字研机都购（论文写得意细)\n别的模型从黑一层接进来\n视觉语言大模型\nThe mext action is move forward 75 c.J\n通用\nNaVid·轮式小车\n输出积量一号话\n独机题人不用动\nVLA-\n一次要一盘\n一句话一解析一底盘按命令走\n解析\n动作=前进距离=75厘米\n高德ABot-NO·机基期\n正对我达式\n肥运量的动作和数字指出束\n直接出5个期点控制格\n一秒10次以上、合激光量达通障\n速度指奥自已价证动控基\n换算成速度\n以0.5米/秒往前走1.5秒\n定速量×时间\n转可是每秒30度W45度此1.5秒\nDualVLN.Mistral\n边造边时：\n关节，MU、光震达\n在面面上点维素一小模型出轮适\n运动策略\n12个关节设转到的角度\n知自己电了多话\n每自机是人自己的靠控制\n大租型2/0.5H.8翼200/00Hz\n强名学习师小限场·买时\n精入、度用+买节状态+黑元需达题的地盈哥\n网一客大提型权重越开不特机题人，\n只换晶下要几\n电机\n按目标角度出力，随迈出去\n跟身体挑定\n目标角度用取度，取尼换其成力期\n每种机且人一#\n它会转化成固定的速度"
+  },
+  {
+    "second": 510,
+    "file": "frame-0510s.jpg",
+    "text": "01VLN是什么\n从一句话到电机：中间隔了好几层\n例子：NoVLA开字矿机都购（论文写得最细）\n别的模型从黑一层接进来\n视觉语言大模型\n通用\nrThe next action is move forward 75 cm.)\nNaVid·轮式小车\n换机题人不用动\nVLA-面\n一次要一盘儿\n-\n一句话一解析一底盘按命令\n解析\n动作=前进距离=75厘米\n高德ABot-NO·机基构\n正期我达式\n肥述量的边作和数字其出泉\n直接出5个面点控制器\n一秒10次上。合置光达通\n→速度脂令→其自己的这动控基\n换算成速度\n以0.5米/秒往前走1.5秒\n定速量×时\n转可是每秒30，价45度此转1.5秒\nDualVLN,Mistral\n造走边时：\n关节，MU、光震达\n在面面上点维素一小模型出软\n运动策略\n每台机人自已的控制器\n12个关节该转到的角度\n大租2/0.5H.8里209/200Hz\n输入：进度用专·买节状态+离元需达别的高\n周一案大调型欧重能开不降机题人，\n电机\n按目标角度出力，腿迈出去\n跟身体挑定\n目标角度用期度，取定换期成力年\n每种机且人一官\n就是这个呢VLM模型到底是怎么训的"
+  },
+  {
+    "second": 555,
+    "file": "frame-0555s.jpg",
+    "text": "01VLN是什么\n和VLA最大的不同：目标不在眼前\n要边走边找\n要有记忆\n将一个模，只换5更多么理\n要动的东西都在眼前\n大多只看当前这一帧\n写成文字\n|0\nVLN\nVLN\n文字+地围\n9%\n终点在别的房间，\n记住走过哪，\n走错了要能回头\n指令走到第几句\n+文\n24%\n374\n要会停\n动作和身体分开\n周一个模型，降一冠路线\nV1.A\nVL.R\n路过过终点\n49\n7维以上、一秒50次，\n做没做成，看结果\n和手臂娜死\nVLN\n停对了\n37v\n自己喊停，\nVLN\n只说走多远、转多少，\n停在终点3米内\n最强的大模型来导机：\n人形、四足一个模型\n25次失数，22次自格期了\n它需要有一个自主的纠错的能力"
+  },
+  {
+    "second": 600,
+    "file": "frame-0600s.jpg",
+    "text": "01VLN是什么\n和VLA最大的不同：目标不在眼前\n要边走边找\n要有记忆\n月一个模数，只换历处多么限\n要动的东西都在限前\n大多只看当前这一帧\n写成文字\n|0\nVLN\nVLN\n文字+地围\n9%\n终点在别的房间，\n记住走过哪，\n走错了要能回头\n指令走到第几句\n+文\n24%\n374\n要会停\n动作和身体分开\n周一个模型，周一社路续\nV1.A\n路过过终点\n494\n7维以上、一秒50次，\n做没做成，看结果\n和手臂娜死\nVLN\n停对了\n37\n自己喊停，\nVLN\n只说走多远、转多少，\n停在终点3米内\n最强的大模型来导航：\n人形、四足一个模型\n25次失数，22次自称對了\n就是他的动作和身体一般是分开的"
+  },
+  {
+    "second": 645,
+    "file": "frame-0645s.jpg",
+    "text": "01VLN是什么\n2025年一年154篇\nAnnual Publication Trend\nCumulative Publication Count\n140\n120\n112\n201#2019202020212022202320242025\n20#2019202020212022202320242025\nYear\nYear\n*Statistics are complled from IEE Xplore, ACM Digital Lbrary, SpringerLink, DBUP, and Semantic Scholar,\nwith additional coverage from arXiv.\n这个我们后面会讲到"
+  },
+  {
+    "second": 690,
+    "file": "frame-0690s.jpg",
+    "text": "01VLN是什么\n有什么用：一句话，让它替你走过去\nAnswer: yes!\n带路导言·导\n跟着走持东西·隐人\n去看一眼家量·巡检\n带我去门口那家星巴克]\n「着那个穿黑衣服的人\n门口有没有快递？]→有\n找东西办公室·合理\n跑腿商场-国区\n无人机检·股效\n（拍张可乐）「我想再来点这个]\n去Coti啡看看我的伞还在不在]\n「朝红星填的楼飞看到整座桥就停」\n呢然后第三个就是他"
+  },
+  {
+    "second": 735,
+    "file": "frame-0735s.jpg",
+    "text": "01VLN是什么\n有什么用：一句话，让它替你走过去\nAnswer: yes!\n带路导官·导\n跟着走持东西·隐人\n去看一眼家堂·巡检\n「带我去门口那家星巴克]\n「家着那个穿黑衣服的人」\n门口有没有快递？]一有\n找东西办公室·合库\n跑腿商场-国区\n无人机巡检·效\n（拍张可乐）「我想再来点这个]\n「去Coti啡看看我的伞还在不在」\n「朝红屋填的模飞，看到整座桥就停」\n去控制这个无人机"
+  },
+  {
+    "second": 780,
+    "file": "frame-0780s.jpg",
+    "text": "02R2R\n第一个VLN考场：R2R\nCVPR2018·澳大利亚国立大学·Room-to-Room\nInstruction: Head upstairs and walk past the piano through an\narchway directly in front. Turn right when the halway ends at\npictures and table. Wait by the moose antlers hanging on the wall.\n然后rtor的意思就是roomtoroom"
+  },
+  {
+    "second": 825,
+    "file": "frame-0825s.jpg",
+    "text": "02R2R\n90栋真实房子，一万多个拍摄点\n大概有1万多个全景"
+  },
+  {
+    "second": 870,
+    "file": "frame-0870s.jpg",
+    "text": "02R2R\n点连成图，每一步跳到相邻的点\n平均每栋117个点·点之间约2.25米，超过5米的边不连\n这个机器人每走一步"
+  },
+  {
+    "second": 915,
+    "file": "frame-0915s.jpg",
+    "text": "02 R2R\n同一条路，三个人写了三种说法\n服1\n走出衣帽间，右转出房间。左转朝客厅走，停在天井门旁边、\n沙发前的地毯边上。\n居点\n衣间\nWalk out of ehe cioset\nt and tiskop a right out of Bhe roons. Takit a left snd wal\n走出衣帽间，往右出卧室。往左经过厨房，进到客厅，停在灰\n色地稿左边一点。\nDit he ds\nand wdik 5o your right out of the bedroom. Wa. to your left pxiit. her\n just to the left of the grey area fug\n转身走出衣帽间，右转出卧室，左转一直往前走，停在沙发前\n面。\n终点：客厅沙发前\nTiuam srpund ond wrk cuf -of the cliope/t and takoe a right \n(8YO)\nI sltisuligh. Wslt in frpot off the couch.\n然后呢并且呢终止的条件就是"
+  },
+  {
+    "second": 960,
+    "file": "frame-0960s.jpg",
+    "text": "02 R2R\n众包写了2万多条指令\n7,189条路线，每条3个人各写一条·平均29个词、10米·400多人写了约1.600小时\n0.04\n0.10\n0.02\n0.05\n0.00\n00'0\n20\n40\n60\n80\nWords\n最后囊括了7，000多条路线"
+  },
+  {
+    "second": 1005,
+    "file": "frame-1005s.jpg",
+    "text": "02R2R\n停在终点3米内，才算成功\nSR\n成功事：自己喊停，离终点≤3米\nOSR\n路上经过过终点就算\nC也期和 SR一比.就如通会不会停\nSPL\n成功了，再按路程打折\nA接近调分。B倾了语路分数低\nNE\n停的位置高终点差几米\n起点\n越小魅好"
+  },
+  {
+    "second": 1050,
+    "file": "frame-1050s.jpg",
+    "text": "02 R2R\n停在终点3米内，才算成功\nSR\n成功事：自己喊停，离终点≤3米\nAVBC\nOSR\n路上经过过终点就算\nC也算和SR一比.就如道会不会停\nSPL\n成功了，再按路程打折\nA接近调分。B了迅路分数低\nNE\n停的位置高终点差几米\n越小魅好\n虽然b也到了"
+  },
+  {
+    "second": 1095,
+    "file": "frame-1095s.jpg",
+    "text": "02 R2R\n换到没见过的楼，只剩两成\n1004\n86.4%\n754\n38.6%\n21.8%\n20.4%\n25%\n13.2%\n随机乱走\n见过的楼\n没见过的楼\n测试\n人类\n测试集\n验证·见过\n验证·没见过\n没见过的模\n资试案1/3\n它的成功率有38.6"
+  },
+  {
+    "second": 1140,
+    "file": "frame-1140s.jpg",
+    "text": "02 R2R\n后来的考场：换语言、换目标、换场地\nR2R·2018·按路线走\nRxR·2020·三种语言、路更长\nREVERIE·2020·只说找什么\nCVDN·209·走一半可以间路\nTouchdown2019：约街景\nAerlaVLN-2023·无人机\n所以相当于这个任务是更难了"
+  },
+  {
+    "second": 1185,
+    "file": "frame-1185s.jpg",
+    "text": "路线一\n专门训导航模型\n有非常多扩展的方向"
+  },
+  {
+    "second": 1230,
+    "file": "frame-1230s.jpg",
+    "text": "04换号场\n换考场：去掉导航图，一步25厘米\nVLN-CE·ECCV2020·一条路从4-6步变成平均56步\nKnown Topology\n3D Simulation\nOracle Navigation\nLow-LevelActions\n？\nPerfect Location\nNoPositionGiven\n（a)Vision-and-Language Navigation (VLN)（b)VLN in Continuous Environments (VLN-CE)\n工作就是这个VLNCE这个工作"
+  },
+  {
+    "second": 1275,
+    "file": "frame-1275s.jpg",
+    "text": "04换号场\n换考场：去掉导航图，一步25厘米\nVLN-CE·ECCV2020·一条路从4-6步变成平均56步\nKnown Topology\n3D Simulation\nOracle Navigation\nLow-LevelActions\n？\nPertect Location\nNoPosition Given\n(a)Vision-and-Language Navigation (VLN)\n(b)VLN in Continuous Environments (VLN-CE)\n这三样其实我们都没法拿到"
+  },
+  {
+    "second": 1320,
+    "file": "frame-1320s.jpg",
+    "text": "04换号场\n换考场：去掉导航图，一步25厘米\nVLN-CE·ECCV2020·一条路从4-6步变成平均56步\nKnown Topology\n3D Simulation\nOracle Navigation\nLow-LevelActions\nPertect Location\nNo Position Given\n(a)Vision-and-Language Navigation (VLN)\n(b)VLN in Continuous Environments (VLN-CE)\n问题全都要自己看出来"
+  },
+  {
+    "second": 1365,
+    "file": "frame-1365s.jpg",
+    "text": "05路线二\nNavGPT：画面先写成文字，GPT-4边想边走\nAAA2024·阿德莱德大学，一条导航数据都不训\n问综入·每一步发给GPT-4的\n答出-GPT-图的\nhave exited the sewing room. Now,I need to\nthe dolls in it.I see a roon vith a glass\ncabinet filled with figurines to my right.I will\n智到的面\nsove to the navigable vievpoint in that\ndirection,\n想法出了缝纫间，该右转去玻璃柜了：右边正好看\n到，往那走\n：视觉模型吧8个方向各写或一勿话，歇上物停、背商，能理的点\n指令出的间，右转，韩放着姓娃的玻璃柜走.在济手池边等\n选右边那个点\n前方一间洗衣房，有洗衣机和烘干机，能走的点：右6，17米\n点的编号ca3abR9..。只推在费边几个点量速限者你\n右边木地板的房间，有个据满小像的玻璃柜，能走的点：右92，2.4米\n对比NaVILA：直授看测，的是f附进75量采j\n没见过的模\nGPT-4不调34%\n专门训的DUET72%\n差在哪：看不请（画需变文字丢信息）·记不住（历史压成一段换要）\n呢当时在这个2023年的时候出了NAVGPT"
+  },
+  {
+    "second": 1410,
+    "file": "frame-1410s.jpg",
+    "text": "05路线二\nNavGPT：画面先写成文字，GPT-4边想边走\nAAAI2024·阿德莱德大学一条导航数据都不训\n问继入·每一步发给GPT-4的\n答输出-GPT-4图的\nI havgexited the sewing room. Nou,I need to\nturn\nht and go toward the glass cabinet with\nthe dolls in it.I see a roon with a glass\ncabinet filled with figurines to my right.I will\n看别的面面\nmove to the navigable vievpoint in that\ndirection,\n想法出了缝纫间，该右转去玻璃柜了：右边正好看\n到，往那走\n视觉模型肥8个方商各写成一句话，标上转体、商、能走的点\n指令出缝细间，右转，朝放着姓娃的玻柜走..在洗手池边等。\n选右边那个点\n前方一间洗衣房，有洗衣机和烘干机，能走的点：右6，17米\n点的编号 da3aba... ·只载在身边凡个点里选,或者师\n右边木地板的房间，有个满小像的玻璃柜。能走的点：右92”，2.4米\n对比NaMILA：直接看函到，田的是前进75厘采\n没见过的模\nGPT-4不训34%\n专门训的DUET72%\n差在哪：看不清（函需变文字丢信息）-记不佳（历史压成一段搞要）\n然后这个时候GPT4回答的可能就是"
+  },
+  {
+    "second": 1455,
+    "file": "frame-1455s.jpg",
+    "text": "路线三\n导航VLA\n然后让这个VLM直接出动作"
+  },
+  {
+    "second": 1500,
+    "file": "frame-1500s.jpg",
+    "text": "06路线三\nNaVid：第一个让VLM看视频来导航\nRSS2024·北京大学王鹤组+银河通用·只给一个摄像头的视频，直接说下一步怎么走\nGo straight to the wall,then turn leftand walk to the door,then stop.\n然后同时他还放了这个真机的视频"
+  },
+  {
+    "second": 1545,
+    "file": "frame-1545s.jpg",
+    "text": "06路线三\n架构：一帧画面变成几个 token，交给Vicuna-7B\n①一帧画面怎么变成token（下面雪花框的放大）·②历史帧+当前帧·③指令·④大模型出动作\nWalferwardaial\ntntrwtion!\nqried Trite\nRGB\nVhloe\nGrkl\nInvtractioaZ\npxil apd\nl3top\nBERT\nVicuna-7B\nThr mctf artlen is\nFied Tsbete\nTrt\nTen if olegiw\nTern nlgle Gegwe\n它会先通过一个querygenerator"
+  },
+  {
+    "second": 1590,
+    "file": "frame-1590s.jpg",
+    "text": "06路线三\n架构：一帧画面变成几个token，交给Vicuna-7B\n①一帧画面怎么变成token（下面雪花框的放大）·②历史帧+当前帧·③指令·④大模型出动作\ntntrwtion!\n电A\nqried Trire\nRGB\nVhiea\nInstractionZ\npaill aed tlp\nBERT\nVicuna-7B\nThr ectf actie\nYd Tittte\nTm\nFevand4om\nTerm lf f\nTerwelglrCadgwe\n一个这个pool的操作"
+  },
+  {
+    "second": 1635,
+    "file": "frame-1635s.jpg",
+    "text": "06路线三\n架构：一帧画面变成几个token，交给Vicuna-7B\n①一帧画面怎么变成token（下面雪花框的放大）·②历史帧+当前帧·③指令·④大模型出动作\nWali feand \nqrind Trire\nRGB\nVhlea\nGrRF\nInstractioeZ\nputi and\nRERT\nVicuna-7B\nTihr ectf ectiee\nTfim\nForvanddom\nTene igf (leg\nTara elglirGaegwe\n得到了一堆语言TOKEN"
+  },
+  {
+    "second": 1680,
+    "file": "frame-1680s.jpg",
+    "text": "06路线三\n当前帧看清楚，之前的帧只记个大概\n当前这一帧\n之前的每一帧\n之前每给几个tokon（表V）\n37.4%\n38.0%\n23.9%\n64个雷面token+1个按指令挑的\n邮额只给4个+1个\n视觉编标基本来每频出256个，先压再交结大模型\n走到第60顿：\n65+59x5=360个token\n1个\n4个\n16个\n不压的话：60×256=15,360个\n480 4\n步 1.22 \n步 2.72 秒\n所以Navie的方法就是这个区别对待"
+  },
+  {
+    "second": 1725,
+    "file": "frame-1725s.jpg",
+    "text": "06路线三\n数据：51万条导航样本+76万条网上视频\n32万\n专家走的路，按步切开\nR2R叫练集61栋房子·历史+当前面一正确的下一步\n18\nDAgger：让它自己走，走偏了再纠正\n万\n先用32万条调一版，放进仿真里自己走，每一步标上正确动作\n指令推理：看一段路，写出指令\n反过来的任务，和 Speaker-Foliower 的 speaker 一个思路\n76万\n网上的视频问答\nsa sew pe pdan\nLLaMA-VID原来的调练数据-防止判完度策\nGnaper lused on tis image stguaercr, plese desor\nAastai Ws lonwief intoand down Pe midfeof tle\nwoipoe W forwind ntiyoemhwhtepalo\nthufoor.etesekwthckcheredng\n的总共有51万条数据"
+  },
+  {
+    "second": 1770,
+    "file": "frame-1770s.jpg",
+    "text": "06路线三\n数据：51万条导航样本+76万条网上视频\n32万\n专家走的路，按步切开\nR2R调练集61栋病子·历史+当前面一正确的下一步\n18\nDAgger：让它自己走，走偏了再纠正\n先用32万条调一版，放进伤真里自己走，每一步标上正确动作\n指令推理：看一段路，写出指令\n反过来的任务，和 Speaker-Foliower的speaker -个思路\n76万\n网上的视频问答\nLLaMA-VID原来的证练数据-防止W完实笨\nGnape. usnd on. this imape segerce, please denot\nAastai ws fonwiel ntoand down Pe midfeof te\nwopoewfonwinfntiyoaawhpao\nthy.foor.ette.i.dsk wthack.cheiednog\n它就不知道怎么回来了"
+  },
+  {
+    "second": 1815,
+    "file": "frame-1815s.jpg",
+    "text": "06路线三\n数据：51万条导航样本+76万条网上视频\n32万\n专家走的路，按步切开\nR2R训练集61栋房子·历史+当前高题一正确的下一\n18\nDAgger：让它自己走，走偏了再纠正\n先用32万条调一版，放进你真里自己走，每一步标上正确动作\n令推理：看一段路，写出指令\n反过来的任务，和 Speaker-Foliower 的 speaker -个思路\n76万\n网上的视频问答\nYeu are peovided with capfured imaps ewetces\nLLaMA-VID原来的证练数据-防正完交策\nGnapt asnd on this imapr stguere, please deor\nAastan Wsh fonwief inteand down Pe miefeof the\nthyogrntkwhkedg\n然后就是左下面这一条"
+  },
+  {
+    "second": 1860,
+    "file": "frame-1860s.jpg",
+    "text": "06路线三\n训练：少一种数据就掉分，到33万条才开窍\n24张A100·28小时·只训1个epoch\n少一种数据会怎样（R2R-CE成功率，表VI)\n导航数据越多→成功率（图8）\nDAgger 前DAgger B\n三种都有\n37.4%\n35.8\n37.4\n33.1\n不用DAgger数据\n34.2%\n不加指令推理样本\n31.1%\n14.4\n不混网上视频数据\n24.7%\n14 7万\n28万33万\n51万\n导能样本数\n然后呢如果去掉Dagger数据"
+  },
+  {
+    "second": 1905,
+    "file": "frame-1905s.jpg",
+    "text": "06路线三\n训练：少一种数据就掉分，到33万条才开窍\n24张A100·28小时·只训1个epoch\n少一种数据会怎样（R2R-CE成功率，表VI）\n导航数据越多→成功率（图8）\nDAgger 前DAgger B\n三种都有\n37.4%\n35.8\n37.4\n33.1\n不用DAgger数据\n34.2%\n不加指令推理样本\n31.1%\n14.4\n不混网上视频数据\n24.7%\n14 万\n28万33万\n51万\n导能样本数\n所以很其实很多知识"
+  },
+  {
+    "second": 1950,
+    "file": "frame-1950s.jpg",
+    "text": "06路线三\n真机：简单指令85%，复杂指令47%\nTurtleBot4+一个普通摄像头·会议室、办公室、实验室、休息区·200条指令\n四个场服各50条·停在1.5米内降或功\nWalk towards the door then stop.\nWalk towards the white box then stop.\n小\n458\n47%\n51%\n22V\n2%0\nNaVid\n地图方法\n老方法\n只头\n深星汁地\nq / CA\n实验室休息区四个地方"
+  },
+  {
+    "second": 1995,
+    "file": "frame-1995s.jpg",
+    "text": "06路线三\nNaVid之后，这一年在改这四件事\nNaVid 的网趣\n来接着改\n慢：一步要1.2-1.5秒\nStreamVLN\n作者自已写的是期\nKVcache复用，0.27秒出4个动作\n路一长，视频太长塞不下\nStreamVLN\n作自己写的月用\n近的全记，远的压度\n动作一格一格，走起来一卡一卡\nDualVLN\n感来的论文推出的\n大模型点目标，小模型连续轨造\n一个模型只会跟指令走\nUni-NaVid→千问、高德\n后来的论文指出的\n个楼型值多件事、开多种机基人\n一步因为他过这个维库纳7币"
+  },
+  {
+    "second": 2040,
+    "file": "frame-2040s.jpg",
+    "text": "06路线三\nUni-NaVid：一个模型做四件事\noapTA\nVide\nVideo:\nVideo:\nTask: watk towards the dining\nTask: Search for a chair and\nTask: hat is the roon of the\nreon,walt insLdethedouble\nTask: Fotlow the person.\ndoors on the left.\nstop by 1t.\nbed tecates In？\nNext Actions:<Forward...\nMext Actions：ieft>...\nNext Actions: <Right>...\nNext Actions:<Stop>...\n3.6\n）Language Instruction\n-NaVid\nMillion\nEgocentric Video\nero-shot deployment\nRove to the man on the right side. Then fottow that man until you see a sofa. Turn right and search for\naTV,stop by the TV.Finally.hat is the color of the sofa? Uni-NaVid: Beige\n同一个组在2024年底的"
+  },
+  {
+    "second": 2085,
+    "file": "frame-2085s.jpg",
+    "text": "06路线三\nUni-NaVid比NaVid：底座没换，数据涨到7倍\nNaVid • 202402\nUniNaVid - 202412\nEVACLIP 看图+ BERT 读指令+VIcuna-7B\nEVA-CLIP看图\nVicuna-7B，去掉BERT即一路\n每械几个token\n当前64·之前每帧4+1\n当前帧64最近64每4·更早每帧1,像的合井\n一次轴出\n1个动作，带距离角度（前进75厘米）\n4个动作（前进25厘米/转30度/停）\n速度\n步1.21.5 秒\n0.2秒出4个，约5Hz\n会的任务\n旅指令走\n指令·找物体：边速边答题·银看人走\n说练数据\n51万导航+76万视频问答\n360万导航+230万视频问答\n怎么司\n24张A100·28小时·1轮\n先训连接层，再一起训Vicuna·40张H800·35小时·1轮\nR2R-CE 成功率\n37.4%\n47.0%\n就是看它到底多了什么"
+  },
+  {
+    "second": 2130,
+    "file": "frame-2130s.jpg",
+    "text": "06路线三\nUni-NaVid比NaVid：底座没换，数据涨到7倍\nNaVid - 202402\nUnlNaVid - 202412\n预训练底座\nEVA-CLIP看图+BERT读指令+Vicuna=7B\nEVA-CLIP看图+Vicuna-7B，去掉BERT那一路\n每顿几个 token\n当前帧64·之前每帧4+1\n当前帧64·最近64每帧4·更早每1，像的合井\n一次输出\n1个动作，带距离角度（前进75厘米）\n4个动作（前进25厘米/转30度/停）\n速度\n步1.21.5 秒\n0.2秒出4个，约5Hz\n会的任务\n跟指令走\n跟指令·找物体·边走边答题·跟着人走\n训练数据\n51万导航+76万视频问答\n360万导航+230万视频问答\n怎么调\n24张A100-28小时·1轮\n先训连接层，再一起训Vicuna·40张H800·35小时·1轮\nR2R-CE成功率\n37.4%\n47.0%\n从这个37.4一下就进化到了47%"
+  },
+  {
+    "second": 2175,
+    "file": "frame-2175s.jpg",
+    "text": "06路线三\nStreamVLN：近的全记，远的压缩\n①多轮对话·②每轮回4个动作，KVcache接着用·③最近8轮完整留·④更早的：抽帧+去重\nLarge Language Model\n田\n田\nTmperal\nVauel-baned\nSpatiat Prei\ndive / Krrm\n就会越来越慢那"
+  },
+  {
+    "second": 2220,
+    "file": "frame-2220s.jpg",
+    "text": "06路线三\nStreamVLN：近的全记，远的压缩\n①多轮对话·②每轮回4个动作，KVcache接着用·③最近8轮完整留·④更早的：抽帧+去重\nLarge LanguageModel\n田\npras\nVouel-baned\nSpatial Presi\n所以新的一轮只要看新进来的画面"
+  },
+  {
+    "second": 2265,
+    "file": "frame-2265s.jpg",
+    "text": "06路线三\nStreamVLN：近的全记，远的压缩\n①多轮对话·②每轮回4个动作，KVcache接着用-③最近8轮完整留-④更早的：抽帧+去重\nLarge LaniguageModel\n田\n田\nVael-based\nSpatiat Prei\n000\n还有包括对话的那些东西都丢掉"
+  },
+  {
+    "second": 2310,
+    "file": "frame-2310s.jpg",
+    "text": "06路线三\nStreamVLN：近的全记，远的压缩\n①多轮对话·②每轮回4个动作，KVcache接着用-③最近8轮完整留·④更早的：抽帧+去重\nPrejerir\nLargeLaniguageModel\n田\n田\nVauel-based\nSpatiat Prui\ndlvr / Earrm\n然后不同帧的小方块会"
+  },
+  {
+    "second": 2355,
+    "file": "frame-2355s.jpg",
+    "text": "06路线三\nDuaIVLN：大模型点目标，小模型画轨迹\n2025·上海人工智能实验室：IntermVLA-N1的双系统版·慢2Hz，快30Hz\nGroundSlow\nMove Fast\nTrajectory\nRG8 Obs\nRGB Obs.\nSystem2\n園\nSystem 1\n200 Hz\nHistory Obs\nReasoning&Planning\nLatent Gc\nAction\nLow-Level\nDiffusionPolicy\nController\n口\n7BPretrainedVLM\nInstruction\nPixel Goa\n2 Hz\n30Hz\nAsynchronous\nSlow\nFast\n上海人工智能实验室又出了这个"
+  },
+  {
+    "second": 2400,
+    "file": "frame-2400s.jpg",
+    "text": "06路线三\nDuaIVLN：大模型点目标，小模型画轨迹\n2025·上海人工智能实验室·IntemVLA-N1的双系统版·慢2Hz，快30Hz\nGroundSlow\nMove Fast\nTrajectory\nRG8 Obs.\nRGB Obs\nSystem2\n園\nSystem 1\n200 Hz\nHistory Obs\nReasoning&Planning\nLatent G\nAction\nLow-Level\nDiffusionPolicy\nController\n口\n7BPretrainedVLM\nFnstruction\nPoN Go\n2 Hz\n30Hz\nAsynchronous\nSlow\nFast\n就是下一步要去这个点"
+  },
+  {
+    "second": 2445,
+    "file": "frame-2445s.jpg",
+    "text": "06路线三\nDuaIVLN：大模型点目标，小模型画轨迹\n2025·上海人工智能实验室·IntermVLA-N1的双系统版·慢2Hz，快30Hz\nGroundSlow\nMove Fast\nTrajectory\nRG8 Obs\nRGB Obs\nSystem2\n園\nSystem 1\n200 Hz\nHistory Obs\nReasoning&Planning\nLatent Gc\nAction\nLow-Level\nDiffusionPolicy\nController\n口\n7BPretrainedVLM\nInstruction\nPoel Go\n2 Hz\n30Hz\nAsynchronous\nSlow\nFast\n让它学会我怎么去点这个go"
+  },
+  {
+    "second": 2490,
+    "file": "frame-2490s.jpg",
+    "text": "06路线三\n人形、四足、轮式都能跑，还全开源\nR2R-CE64.3%·加了物理的仿真里51.6%（NaVid22.4%）·代码、权重、83万条数据都放出来了\n上海人工得能实验室\nIntern Rebotics\nVLN-CE\n64.3\nSpeed1x\nDynamieDbstacleAvoidance\n56.9\n37.4\nFrstPersonView\nNaWidNaViLA UhiNaVid Stream/iVLN DualVUN\nVLN-PE\n51.6.\n22.4\n16.5\n16.9\nLong-horizonComplex Instructions\nGrounded Waypoiat Pli\nCothegreen plantand turnright.Thengo straight to theendand turnrighttoenter theyelowrroom.\nSeql5eg\nCMA\nNaVd\nDuaVUN\nWalkin thedirection of thehumanold robot,andfinally stopnearthe shelf withbananas.\n但是它可以在这个"
+  },
+  {
+    "second": 2535,
+    "file": "frame-2535s.jpg",
+    "text": "06路线三\n人形、四足、轮式都能跑，还全开源\n上海人工得能实验室\nInternRebotics\nheueloidl Land\npokoe Ladoo\nVLN-CE\n64.3\nSpeed1x\nDynamicObstacle Avoidance\n56.9\n37.4\nFirst Person View\nNaVidNaVILA UhiNaVid Stream/VLN DuaVUN\nVLN-PE\n51.6.\n22.4\n16.5\n16.9\nGrounded Waypolat Plan\nLong-horizon Complex Instructions\nGo the green plant and turn right.Then go straight to the end and turnright to enter the yellow room.\nSeq25ee\nCMA\nNaVid\nDualVLN\nWalk inthedirecton of the humunoldrobotandfinallystopmeartheshelf withbananas.\n论文里面包括了轮式四足"
+  },
+  {
+    "second": 2580,
+    "file": "frame-2580s.jpg",
+    "text": "06路线三\n千问：怎么看历史，交给上层大模型来调\n①输入·②按权重分token·③标出第几步、哪个相机·④Qwen3-VL·5出8个路点·上层大模型\ngentic Navigation System\nUpperPlanner LLM\nQwen-RobotNav\n(e.g. Qwen3L6-Plus)\nReactive Executioe\n Wtights\n号\nQwen3-VL\nUightweight MLP\nHead\nlo:d\nLaO\nmera w, × Token Bwdipet B\n + Vi\nFER1 PN\nPredkted wrypoints\nTokems s #\n(x.x.fjx8\nQwen3-VL\nNormalire during training.\nTank-Adaptive Contirols\napo  o  \ndenomalie during inlenence\nand viewpoint identity\n口\nDeetuaf Hidlen Steoes\n(with scaling factor aec)\nInputs\nTask-Adaptive\nViewpoint and\nObservation Encoding\nTemporal Identification\nModel Architecture\nAction Planning Head\n以前可能20多到去年还是60多"
+  },
+  {
+    "second": 2625,
+    "file": "frame-2625s.jpg",
+    "text": "06路线三\n千问：怎么看历史，交给上层大模型来调\n①输入·②按权重分token·③标出第几步、哪个相机·④Qwen3-VL·5出8个路点·上层大模型\nAgentic Navigatioa System\nUpper Planner LLM\narreot stdte\nQwen-RobotNav\n(e.g. QweniL6-Plus)\nReactive Executoe\nwit-\n100\nQwen3-VL\nLightweight MLP\nHead\nlord\nmera/w, × Token Bodipet B\n + Vis\n口\nhredited wrpointe\nTokrts s #\n(x.x.fjx8\nQwen3-VL\nNormalite during tvaining.\nTask-Adaptive Controls\napo  po  \ndenormalie during inderence\nand viewpoint identity\nTextuaf Hidien Stetes\n(with scaling factor a)\nInputs\nTask-Adaptive\nViewpoint and\nObservation Encoding\nTemporal Identification\nModel Architecture\nAction Planning Head\nfollow这个humanhum-humanfollower"
+  },
+  {
+    "second": 2670,
+    "file": "frame-2670s.jpg",
+    "text": "06路线三\n千问：怎么看历史，交给上层大模型来调\n①输入·②按权重分token·③标出第几步、哪个相机·④Qwen3-VL·5出8个路点·上层大模型\nAgentic Navigatiom System\nUpperPlanner LLM\nsnptriere\nQwen-RobotNav\n(e.g.Owen3L6-Ples)\nBL00\nReactive Executoe\nfwih-\nbe W4ights\nBts\nQwen3-VL\nUightweight MLP\nHead\nCameriaw, × Token Biodpet B\nRLS+\nPredkted wrypoints\nTokrms s 8\n[x,x.jx8\nTime stap ]\nQwen3-VL\nNormaline duringMaining.\nTask-Adaptive Contirols\napo ag apoua dn 1\ndenormalie during indenence\nnol interflaof\nand viewpoint identity\n口\nDextual Hidlen Stetes\n[with scaling factor ee)\nInputs\nTask-Adaptive\nViewpoint and\nObservation Encoding\nTemporal Identification\nModel Architecture\nAction Planning Head\n呵首先我们先看这个6号"
+  },
+  {
+    "second": 2715,
+    "file": "frame-2715s.jpg",
+    "text": "06路线三\n千问：怎么看历史，交给上层大模型来调\n①输入·②按权重分token·③标出第几步、哪个相机·④Qwen3-VL·出8个路点-上层大模型\nAgentic Navigation System\nUpper Planner LLM\nCurrent tfatt\nQwen-RobotNav\n(e.g.QwenJL6-Pias)\nReactive Executoe\nwb-\ny.\n W4ights\n000\nQwen3-VL\nUightweight MLP\nHead\nCameri w × Tokes Bopet \n + Vs\n口\nPredkted wrpoints\nToke S B\n(x.x.fjx8\nTime shap I\nQwen3-VL\nNormalie during taining.\nTanik-Adaptive Controls\napo  o  \ndenomafie during indenence\nand viewpoint identity\nTeual Hn es\n[with scaling factor eet)\nInputs\nTask-Adaptive\nViewpoint and\nObservation Encoding\nTemporal Identification\nModel Architecture\nAction Planning Head\n因为我有不同的相机嘛"
+  },
+  {
+    "second": 2760,
+    "file": "frame-2760s.jpg",
+    "text": "06路线三\n千问：怎么看历史，交给上层大模型来调\n①输入·②按权重分token·③标出第几步、哪个相机·④Qwen3-VL·5出8个路点·上层大模型\nAgentic Navigatiom System\nUpper Planner LLM\nCurreot stado\nQwen-RobotNav\n(e.g. Qwen3L6-Plos)\nReactive Executoe\nfwh-\nte Wtights\nQwen3-VL\nUightweight MLP\nHead\nSerf.eed\nCamtriw, × Token Bnigpet \n + Vis\n口\nPredkted wrypoints\n∑Tokess ≤ 8\n[x,x.jx8\nQwen3-VL\nNormalire during taining.\nTank-Adaptive Controls\nJapo aug apua  \ndenormalie during indenence\no intedor\nand viewpoint identity\n口\nTextual Hidlien Steoes\n[with scaling factor t)\nInputs\nTask-Adaptive\nViewpoint and\nObservation.Erding\nTemporal Identification\nModel Architecture\nAction Planning Head\n我会根据呢这这些参数就给"
+  },
+  {
+    "second": 2805,
+    "file": "frame-2805s.jpg",
+    "text": "06路线三\n千问：怎么看历史，交给上层大模型来调\n①输入·②按权重分token·③标出第几步、哪个相机·④Qwen3-VL·5出8个路点·上层大模型\nAgentic Navigatioa System\nUpper Planner LLM\nCurrent tfatt\nnponiereat\nQwen-RobotNav\n(e.g.Qwen3.6-Phus)\nReactive Executoe\nfwh-\nte Wtights\n000\nQwen3-VL\nUightweight MLP\nHead\nLaO\nmeria w, × Token Bidigpt B\nPredkted wrypoints\nTokes ≤B\nDme shap T\n[xx.8]8\nTA-EuR\nNormaie during Maining.\nTask-Adaptive Controls\nTet tags encode time onder\ndenormalie during indenence\n \nand viewpoint identity\n口\nTestual Hodien Steoes\n[with scaling factor ee)\nInputs\nTask-Adaptive\nViewpoint and\nObservation Encoding\nTemporal Identification\nModel Architecture\nAction Planning Head\n它可以干两种不同的活"
+  },
+  {
+    "second": 2850,
+    "file": "frame-2850s.jpg",
+    "text": "06路线三\n千问：怎么看历史，交给上层大模型来调\n①输入·②按权重分token·③标出第几步、哪个相机·④Qwen3-VL·5出8个路点·上层大模型\nAgenticNavigatioa Sysiem\nUpper Planner LLM\nQwen-RobotNav\n[e.g.Owen3.6-Plos)\nReactive Executoe\nfwh-\nbe Wtights\n000\nQwen3-VL\nUightweight MLP\nHead\n营\nCameriaw, × Token Bioigpet B\n + Vi\n口\nFredicedmrypoints\nTokess S B\n[x.x.#jx8\nTme epI\nQwen3-VL\nfine during vaining.\nTank-Adaptive Controls\napo  apooua  \ndenormlieduring inenence\nB,FE\nand viewpoint identity\nTextuat Hiddien Staoes\n[with scaling factor aet)\nInputs\nTask-Adaptive\nViewpoint and\nObservation Encoding\nTemporal Identification\nModel Architecture\nAction Planning Head\n然后一共就是三八24个数"
+  },
+  {
+    "second": 2895,
+    "file": "frame-2895s.jpg",
+    "text": "06路线三\n千问：怎么看历史，交给上层大模型来调\n①输入·②按权重分token·③标出第几步、哪个相机·④Qwen3-VL·出8个路点·上层大模型\nAgentic Navigatioa System\nUpper Planner LLM\nCurrsst tatt\nQwen-RobotNav\n(e.g. Qwen]L6-Plus)\nReactive Executoe\nbe Wtights\nQwen3-VL\nLightweight MLP\nHead\nntra/w, × Token Budpt B\n + Vis\n口\nPredited wrpoints\n∑Tokens S B\n(x,x.fjx\nQwen3-VL\nNormaie during Maining.\nTask-Adaptive Contirols\nTet tigs encode time onder\ndenormalipe during indenence\nand viewpoint identity\nTeetuael Hidlien States\n[with scaling factoe at)\nTask-Adaptive\nViewpoint and\nInputs\nObservation Encoding\nTemporal Identification\nModel Architecture\nAction Planning Head\n下面这个taxAdaptivecontrol的这个方式"
+  },
+  {
+    "second": 2940,
+    "file": "frame-2940s.jpg",
+    "text": "06路线三\n千问：机器狗在没去过的展厅里走21.78米\nR2R-CE72.1%、RxR-CE76.5%（全景）·1,560万条样本一步约0.2秒·权重不开源2倍速\nYou are cutreritly in the living room. Tum around and walk straight ahead. Keep\nwalking untilyousee a supenmarket.Jast before entering the supenmarket tum\nrighYouwiseea large glass signthat sayTraining zoneContinue waking\nstraight fonwandOnyourlettyou will see a black deskAfter youreach the black\ndesk, tum right. You willsee a hospital room. Wialk staight into the room and stop\nnext Io thebed\n比如说这个就是宇树的机器狗狗兔"
+  },
+  {
+    "second": 2985,
+    "file": "frame-2985s.jpg",
+    "text": "06路线三\n高德ABot-NO：五个任务一个模型，接上高德地图\n2026-02·大脑Qwen3-4B+flowmatching动作专家·1,690万条轨迹·R2R-CE66.4%\nUser:Take me to the bubble tea shop togetthe伯牙地弦,and save me a seat.\nPoint-Goal Move toO>(coordinabes cf\nPOI-Goal:Move to the door of Chagee\nInstruction-FollowingEnter the shop\nobject-GoalFind an empty sofa and stop\nahead and then stop at the counter.\nnext to it.\nPoint-Goal\nPOI-Goal\nInstruction-Following\nobject-Goal\n比如说按坐标走"
+  },
+  {
+    "second": 3030,
+    "file": "frame-3030s.jpg",
+    "text": "06路线三\n高德ABot-NO：五个任务一个模型，接上高德地图\n2026-02·大脑Qwen3-4B+flowmatching动作专家·1,690万条轨迹·R2R-CE66.4%\nUser:Take me to the bubble tea shop togetthe的牙地运，and sove me a seat.\nPoint-GoalMove toO>(coordinanes cf\nPOI-GoalMove to the door of Chagee\nInstruction-Following Enter the shop\nObject-GoatFind an empty sofa andstop\nthe Chapee)\nahead and then stop at. the counter.\nnext to it.\nPoint-Goal\nPOI-Goal\nInstruction-Following\nobject-Goal\n已经能够真实的从家里面出发"
+  },
+  {
+    "second": 3075,
+    "file": "frame-3075s.jpg",
+    "text": "06路线三\nABot-N0：1,690万条轨迹，三步训练\n大脑Qwen3-4B·后面接flowmatching动作专家，出5个路点·文字目标直接读，坐标目标用MLP变成token\n1,690万条轨迹+500万条推理样本\n人400万\n束源：7,802个30场累-网上第一视角视频200万·真机通控\n34万·视限生或250万\n训练分三步\nBrain Model\n只用推理数据训大脑，动作专家冻住\n五个任务的能造一起润20%推理数\n冻住大糖，强化学习只到动作专家：走草异，上车道，理人都\n0分\nT\n字树Go2X·三个相机+激光雷达+RTK构身上的OrinNX\n一秒想2次，成绩只排3%\n或者是等等这些实际"
+  },
+  {
+    "second": 3120,
+    "file": "frame-3120s.jpg",
+    "text": "06路线三\nABot-N0：1,690万条轨迹，三步训练\n大脑Qwen3-4B·后面接flowmatching动作专家，出5个路点·文字目标直接读，坐标目标用MLP变成token\n1,690万条轨迹+500万条推理样本\n人400万\n来源：7,802个30场景·网上第一视角视频200万·真机通控\n34万·限生或250万\n训练分三步\nBrain Model\n只用推理数据训大题，动作专家冻住\n五个任务的就迹一起润20%推理数\n冻住大熟，强化学习只到动作专家：凌草异，上车道，人都\n扣分\nT\n字树Go2X·三个相机+激光雷达+RTK·狗身上购OrinNX\n一秒想2次，成绩只掉3%\n从左绕和从右绕它可能是都对的"
+  },
+  {
+    "second": 3165,
+    "file": "frame-3165s.jpg",
+    "text": "06路线三\nABot-N0：1,690万条轨迹，三步训练\n大脑Qwen3-4B·后面接flowmatching动作专家，出5个路点·文字目标直接读，坐标目标用MLP变成token\n1,690万条轨迹+500万条推理\n坐标400万·指令280万-找物体360万·找店门250万\n人400万\n束源：7,802个30场累-网上第视角视频200万-真机通控\n34万·现限生或250万\n训练分三步\nBrain Model\n只用推理数据训大航，动作专家冻住\n0\n五个任务的能进一起润：混20%推理数据\nG\n冻住大基，强化学习只到动作专家：草师、上车道、理人都\n扣分\nT\n字树Go2X·三个相机+激光雷达+RTK·构身上的OrinNX\n一秒想2次，或绩只掉3%\n然后算出来有200万条"
+  },
+  {
+    "second": 3210,
+    "file": "frame-3210s.jpg",
+    "text": "06路线三\nABot-N0：1,690万条轨迹，三步训练\n大脑Qwen3-4B·后面接flowmatching动作专家，出5个路点·文字目标直接读，坐标目标用MLP变成token\n1,690万条轨迹+500万条推理样本\n人400万\n来源：7,802个30场象·网上第一视角视频200万·真机通控\n34万-隔生成250万\n训练分三步\nBrain Model\n只用推理数据训大胞，动作专家冻住\n五个任务的能造一始训霜20%推理数图\nD\n冻住大居，强化学习只到动作专家：凌草师，上车道，理人都\n扣分\nT\n字树Go2X·三个相机+激光雷达+RTK·构身上的OrinNX\n一秒想2次，成绩只排3%\n然后就让这个狗也好"
+  },
+  {
+    "second": 3255,
+    "file": "frame-3255s.jpg",
+    "text": "06路线三\nABot-N1：整套跑在机器狗上，带人过马路\n2026-07·R2R-CE70.9%·自建考场：室外按坐标走92.9%、室内零碰撞95.4%、找店门77.3%\n全局路径规划\n恒成本5D路网即可支持\n出了这个abotnone"
+  },
+  {
+    "second": 3300,
+    "file": "frame-3300s.jpg",
+    "text": "06路线三\nABot-N1:\n整套跑在机器狗上，带人过马路\n2026-07·R2R-CE70.9%·自建考场：室外按坐标走92.9%、室内零碰撞95.4%、找店门77.3%\n一秒就可以有10次"
+  },
+  {
+    "second": 3345,
+    "file": "frame-3345s.jpg",
+    "text": "06路线三\nABot-N1:\n整套跑在机器狗上，带人过马路\n2026-07·R2R-CE70.9%·自建考场：室外按坐标走92.9%、室内零碰撞95.4%、找店门77.3%"
+  },
+  {
+    "second": 3390,
+    "file": "frame-3390s.jpg",
+    "text": "06路线三\nMistral:\n在画面上指一个点，小模型画出轨迹\n2026-07·RobostralNavigate·8B，自家模型不用开源底座·只用一个普通摄像头·全在仿真里训\n\"Turn right after the wooden pillar ond leave\nthe room throuy the doorway.?\n0.5Hz\nGo to poxel (48, 64),\nVLM\nmove 4.5m forward,\n0.7m right and\nturn 5°.\n10Hz\n100Hz\nDiffusion\nMotion\nPolicy\nTracking\nController\nContext frame +goal\nCurrent frame\n直接在当前的画面上指出一个点"
+  },
+  {
+    "second": 3435,
+    "file": "frame-3435s.jpg",
+    "text": "06路线三\nMistral:\n在画面上指一个点，小模型画出轨迹\n2026-07·RobostralNavigate·8B，自家模型不用开源底座·只用一个普通摄像头·全在仿真里训\n\"Turn right after the wooden pillar and leove\nthe room through the doorway.\n0.5Hz\nGo to pioxel (48, 64),\nVLM\nmove 4.5m forward,\n0.7m right and\nturn5°,\n10Hz\n100Hz\nDiffusion\nMotion\nPolicy\nTracking\nController\nContext Frame + goal\nCurrent frame\n你给我纯视频"
+  },
+  {
+    "second": 3480,
+    "file": "frame-3480s.jpg",
+    "text": "06路线三\n两个新方向：强化学习和世界模型\n强化学习\n世界模型\n先模仿专家，再按打分接着练\n高德AstraNav-\nWorld：先想象接下泉五步会看别什么，再出路点\n强化学习\nCurrent\n77.4\n73.4\nPredicted\n30.2\n25.6\n21.2\n24.9\nRendered\nVLNR1 - 2B\nVLNR1· 7B\nMistral · 8B\n2025-06\n202506\n202607\n第一个就是强化学习"
+  },
+  {
+    "second": 3525,
+    "file": "frame-3525s.jpg",
+    "text": "06路线三\n两个新方向：强化学习和世界模型\n强化学习\n世界模型\n先模仿专家，再按打分提看练\n高德AstaNav-Worid：先想象接下果五步会看别什名，再出路点\n强化学习\nCurrent\n77.4\n73.4\nPredicted\n30.2\n25.6\n21.2\n24.9\nRendered\nVLNR1 -2B\nVLNR1·7B\nMistral · 88\n2025-06\n202$06\n209609\n然后想象想象这个画面的这过程"
+  },
+  {
+    "second": 3570,
+    "file": "frame-3570s.jpg",
+    "text": "06路线三\n两个新方向：强化学习和世界模型\n强化学习\n世界模型\n先模仿专家，再按打分提着练\n高德AstaNav-Worid：先想象接下果五步会看别什么，再出路点\n强化学习\nCurrent\n77.4\n73.4\nPredicted\n30.2\n25.6\n21.2\n24.9\nRendered\nVLNR1 - 2B\nVLNR1·7B\nMistral · 88\n2025-06-\n202506\n2036-07\n我觉得在VLN来说也是"
+  },
+  {
+    "second": 3615,
+    "file": "frame-3615s.jpg",
+    "text": "07合流\nNavGPT-3：大模型当调度员，导航VLA当司机\nRxR-CE Val-Unscen\nInstruction\nNavGPT-3 Runtime\n100-\n\"lall juesr past\nHuman\nNavGPT-390.43\nthe table ond\nContext construction\ntive srop.\nC=Contxt（SH.T）\n-13.9\nHEVBkn\nNavGPT Planner\n(%) 2gt2 ss222ng\n·|CT)\nETPNIF\nHNE\nCbservations\nValikdaned tool call\nGeMM\nReturned state\n10\nE\nVIN-BERT\nNaGPTVLA\nSpatial tools\nNavGPT-2\neumfep-STOP\n20\nNavid.\nCMI\nNasGPT\nCSK LAW\nTrnadtissal\nDKacste sss igatiori\nLLM / VLM\nBisLsheis CE\nEnviroument\n(SE）=ESa\n26\nYear\n呢它是这个这个月初刚发布的"
+  },
+  {
+    "second": 3660,
+    "file": "frame-3660s.jpg",
+    "text": "07合流\nNavGPT-3：大模型当调度员，导航VLA当司机\n2026-10·阿德莱德大学等·一作就是NavGPT的一作·R2R-CE81.5%·RxR-CE90.43%，人类90.4%\nInstruction\nRxR-CE Val-Ueseen\nNavGPT-3 Runtime\n100\n\"Wall jesr past\nHuman\nNavGPT-390.43\nshe iable and\nContext construction\nthee sifop.\nC=Contextin(S.H.Tk)\n+13.9\n80\nMaNyf\nNavGPT Planner\nSuccess rate (%)\nNiwFoMI\naP|C，T）\nDK\nETPNn\nm/°LN\nHINR\nObscrvatioes\nVialidated tool call\nGrMM\nReturned state\n40\nSet\nE\nVLN-BERT\nNavGPTVLA\ngtial tools\nNavGPT-2\nepair-STOP\n20\nNaVid\nCM]\nNavGPT\nCKLAW\nTrnaditional\nDiscte sarvigation\nVirited p\nLLM / VLM\nBet shows CE\nEnvironment\nU\nSii.E)-Esnone(Sa)\n20\n26\nYear\nmemory等等"
+  },
+  {
+    "second": 3705,
+    "file": "frame-3705s.jpg",
+    "text": "07合\n八年：两个考场、三条路线，最后合到一起\n考场\nR2R\n导航图上跳点\nVLN-CE\n里一步步走\n真机/物理仿真\nSpeaker-Follower\n路线一\nDUET %B\n专门训导航模型\nSoleVLN 增数据\n路线二\nNavGPT\nfrontier\n大模型当大脑\nLM-Nar\nZ-LOMN\nNavGPT-3\nNaVid\n2026-10合资\n路线三\n导航VLA\nNsVILA\nDua/VLN\n2018\n2019\n2020\n2021\n2022\n2023\n2024\n2025\n2026\n然后最后我们用一张图把"
+  },
+  {
+    "second": 3750,
+    "file": "frame-3750s.jpg",
+    "text": "07合源\n八年：两个考场、三条路线，最后合到一起\n考路\nR2R导航图上挑点\nVLN-CE连续环境里一步步走\n真机/物理仿真\nSpeaker-Follower\n路线一\nDUET B\n专门训导航模型\nScaleVLN 地数据\n路线二\nNavGPT\n大模型当大脑\nNavGPT-3\nNaVid\n2026-10合\n路线三\n导航VLA\nNaVILA\nDuaVLN\n2018\n2019\n2020\n2021\n2022\n2023\n2024\n2025\n2026\n听他去使用这些比较好的GPT"
+  },
+  {
+    "second": 3795,
+    "file": "frame-3795s.jpg",
+    "text": "07合源\n八年：两个考场、三条路线，最后合到一起\n考场\nR2R导航图上跳点\nVLN-CE连续环境里一步步走\n真机/物理仿真\nSpeaker-Follower\n路线一\nDUET 图\n专门训导航模型\nScaleVLN 地数据\n路线二\nNavGPT\nfrontier\n大模型当大脑\nLMNar\nNtvGPT-2\nNavGPT-3\nNaVid\n2026-10合滨\n路线三\n导航VLA\nNaVILA\nDua/VLN\n2018\n2019\n2020\n2021\n2022\n2023\n2024\n2025\n2826\n然后然后来完成这个任务"
+  }
+]

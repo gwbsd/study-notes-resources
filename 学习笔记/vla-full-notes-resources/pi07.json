@@ -1,0 +1,127 @@
+[
+  {
+    "second": 3930,
+    "file": "frame-3930s.jpg",
+    "text": "30\n第24期·VLA入门（四)·PHYSICALINTELLIGENCE·2026-04\n可lip\nTTO.7\n一个通用模型，零样本追平专门练过的RLspecialist\n当前VLA的最高水平之一了"
+  },
+  {
+    "second": 3990,
+    "file": "frame-3990s.jpg",
+    "text": "3\n30\n00n0.7能做什么\n四种能力，一个模型，不做任务专属微调\nwiththerighthand\n灵巧任务开箱\n跟随开放指令\n零样本换到新机器人\n用语言教会新任务一\n做浓缩咖啡·5×\n一人一句一句说·2x\nUR叠衬衫\n气炸锅·1×\n那第二点呢\nSec.I·pi.websi"
+  },
+  {
+    "second": 4050,
+    "file": "frame-4050s.jpg",
+    "text": "3\n30\n00n0.7能做什么\n四种能力，一个模型，不做任务专属微调\nrawer\nheairfryerwith thelefthand\n灵巧任务开箱即用\n跟随开放指令\n零样本换到新机器人\n用语言教会新任务一\n做浓缩咖啡·5×\n人一\n一句句说\n气炸锅·1×\n在海量任务上的这种\nSec.I·pi.websi"
+  },
+  {
+    "second": 4110,
+    "file": "frame-4110s.jpg",
+    "text": "30\n00前置·MEM·2026-03\nMEM：给VLA加两级记忆\nMulti-ScaleEmbodiedMemory\nLong-Horizon Tasks with Memory\nPrompt\nLong-Term Text Memory\nClean up the\nthe countertop\nkitchen.Wipe\nI wiped the counter\nwith the sponge\nwith the sponge and\nand dry itwith\ndried it with the...\nthe paper towel\nMemory\nand throw the\nrecipe set up\nmake grilled cheese\ncleankitchen\ntowels in the\nSummary\ntrash under the\nSolveTasksw/PartialObservability\nVLM\npot\nbutter\nShort-Term Video Memory\nfollow recipe order\nwait correct time to\ncook grilled cheese\nclean the dishes\nRobot\nPerform In-Context Adaptation\nMore Memory Skills\nAction\nSubtask\no\nAction\nVLA\nExpert\nopen fridgedoorfrom\nadapt pick chopstick\nother side\ntotable height\nwindow\nunpack with\ncleaning\nocclusions\n短期：视频编码器把最近\n而这个MEM这篇\n自己维护的一段语言摘要\nMEM.arXiv2603"
+  },
+  {
+    "second": 4170,
+    "file": "frame-4170s.jpg",
+    "text": "30\n00前置·MEM·2026-03\nMEM：给VLA加两级记忆\nMulti-Scale Embodied Memory\nLong-Horizon Tasks with Memory\nPrompt\nLong-Term Text Memory\nClean up the\nkitchen.Wipe\nthe countertop\nIwiped the counter\nwith the sp\nwith the sponge and\nTuppue\nthe paper\ndried it with the...\nMemory\nand throw\nrecipe set up\nmake grilled cheese\ncleankitchen\ntowels in\nSummary\ntrash unde\nSolveTasksw/PartialObservability\nVLM\npot\nbutter\nShort-Term Video Memory\nfollow recipe order\nwait correct time to\ncook grilled cheese\nclean the dishes\nRobot\nPerform In-Context Adaptation\nMore Memory Skills\nAction\nSubtask\nAction\nVLA\nExpert\nopen fridge doorfrom\nadapt pick chopstick\nother side\ntotable height\nwindow\nunpack with\ncleaning\nocclusions\n短期\n具体做法它是听高层的策略除了\n摘要\narxiv 2603"
+  },
+  {
+    "second": 4230,
+    "file": "frame-4230s.jpg",
+    "text": "6/30\n00前置·MEM·视频编码器\n历史挤进当前帧：token数和单帧一样\nViT每4层插一次跨时间的因果注意力，不加参数：六个记忆任务平均进度≈30%→=73%（估读）·π0.7沿\n也就是预训练权重可以复用\nFig.3.Fig.8"
+  },
+  {
+    "second": 4290,
+    "file": "frame-4290s.jpg",
+    "text": "30\n01问题\n训练过的任务，也要再做一次专属微调\n大语言模型\nVLA·到口*0.6为止\n把见过的能力组合成新的\n新任务做不了，旧任务要微调\n套用没见过的输出格式、做chain-of-thought、建立不寻\n想拿更多、更杂的数据换泛化，朴素训练会把不同质量、\n常的联系\n不同策略平均到一起\n做一次专属的微调才能够流畅执行"
+  },
+  {
+    "second": 4350,
+    "file": "frame-4350s.jpg",
+    "text": "8/30\n02方法·数据\n好的坏的、机器人的人的，全都要\nDemonstrationData\nMultimodal Web Data\nput the ketchup\nup\nto theleft\n:ilver spoon\ndishwashe\nAutonomousData\nEgocentric Human Data\n示范·评测时跑出来的自主数据（含π*0.6的RLrollout和失败）·人类干预·开源机器人数据·第一视角人类视频\n的策略评价的时候留下来的数"
+  },
+  {
+    "second": 4410,
+    "file": "frame-4410s.jpg",
+    "text": "8/30\n02方法·数据\n好的坏的、机器人的人的，全都要\nDemonstrationData\nMultimodal Web Data\nput the ketchup\ntotheleft\n:ilver spoon\ndishwasher\nAutonomousData\nEgocentric Human Data\n示范·评测时跑出来的自主数据（含π*0.6的RLrollout和失败）·人类干预·开源机器人数据·第一视角人类视频\n我大量的失败数据肯定是"
+  },
+  {
+    "second": 4470,
+    "file": "frame-4470s.jpg",
+    "text": "02方法·数据·标注\n一条训练数据长什么样\ntable'\nObservation\n\"put food on\nSubgoal\nImage\n\"push theope\nSubtask\n\"pickup theplate\n\"put theplate\n\"movetothe\n\"closethe\nbuttononthe\noffoodinthe\nwithfoodonthe\nTask:\nInstruction\ndining table\"\nmicrowave\"\nmicrowave\"\nmicrowave\"\ndining table\"\nMetadata\nQuality:5/5\nMistake:false\n①子任务指令\n②子目标图\n③元数据\n④控制模式\n每条数据都配上这四样，训练时随机丢"
+  },
+  {
+    "second": 4530,
+    "file": "frame-4530s.jpg",
+    "text": "10/30\n02方法·数据·元数据\n元数据：这条数据做得怎么样\nMistake:\nSpeed: 2000\nQuality: 5\nMode: joint\nfalse\n整段用了多少步\n整体质量1-5\n关节控制/末端控制\n当前这一段有没有失误\n按500步分箱\n人粗标\n训练时两种都有\n人工粗标\n推理时固定填：速度取\n5分是最高的\n质量5，失误false\nSec.V-C.Se"
+  },
+  {
+    "second": 4590,
+    "file": "frame-4590s.jpg",
+    "text": "11/30\n02方法·数据·控制模式\n关节控制VS末端控制：同一个动作，两种写法\n关节控制·joint\n末端控制·end-effector(ee)\n每个关节转到多少度，电机直接执行\n只说夹爪到哪、朝哪；逆运动学IK翻成关节角\n84\n6\n0\npitch\n夹爪\n05\nθ2\nθ1\n位姿(x,y,z,roll,pitch,yaw)→IK→01...06→电机\n每个关节里一个电机+一个编码器·6个关节=6自由度\n正运动学：关节角→位姿，唯一解逆运动学：位姿→关节角，多解或无解\n[010203040506夹爪]\n[xyzrollpitchyaw夹爪]\n电机只认关节角，末端位姿要先\n然后再加上这个夹爪\n切换，唯一不做dropout\nSec.V-D.Sec.V-E·Sec."
+  },
+  {
+    "second": 4650,
+    "file": "frame-4650s.jpg",
+    "text": "11/30\n02方法·数据·控制模式\n关节控制VS末端控制：同一个动作，两种写法\n关节控制·joint\n末端控制·end-effector（ee)\n每个关节转到多少度，电机直接执行\n只说夹爪到哪、朝哪；逆运动学IK翻成关节角\n84\n6\npitch\n夹爪\n05\nθ2\nθ1'\n位姿(x,y,z,roll,pitch,yaw)→IK→01...06→电机\n每个关节里一个电机+一个编码器·6个关节=6自由度\n正运动学：关节角→位姿，唯一解逆运动学：位姿→关节角，多解或无解\n[010203040506夹爪]\n[xyzrollpitchyaw夹爪]\n电机只认关节角\n反推出要让每个夹爪到这个位姿\ndropout\nV-E.Sec"
+  },
+  {
+    "second": 4710,
+    "file": "frame-4710s.jpg",
+    "text": "13/30\n02方法·数据·和前几代比·PROMPTEXPANSION\n把prompt扩写：做什么、怎么做、做得怎样\nTtO\n<观测>\nTask:foldtheshirt.<本体状态>\n只有一句任务\n2024-10\nrt0.5\n+子任务，模型自己先出、\n<观测>\nTask: clean the kitchen.Subtask: open the fridge door.\n<本体状态>\n再喂给自己\n2025-04\n1t*0.6\n<观测>\nTask:make a doppio.\nSubtask: tamp the coffee.\n+好坏，一个bit\n2025-11\nAdvantage: positive.\n<本体状态>\n<观测>\n<子目标图>\nTask:peel vegetables.\n+做完长什么样\nTπO.\nSubtask: pick up the peeler.\nSpeed:8000.\nQuality: 5.\n+做得怎样，三项\n2026-04\nMistake:false.Control Mode:joint.<本体状态>\n+用哪种控制\n做什么\n做完长什么样\n做得怎样\n用哪种控制\n正好我们可以对比一下从派0到派0.7\nV-B"
+  },
+  {
+    "second": 4770,
+    "file": "frame-4770s.jpg",
+    "text": "13/30\n02方法·数据·和前几代比·PROMPTEXPANSION\n把 prompt扩写：做什么、怎么做、做得怎样\nTtO\n<观测>\nTask:foldthe shirt.<本体状态>\n只有一句任务\n2024-10\nrt0.5\n+子任务，模型自己先出、\n<观测>\nTask: clean the kitchen.\nSubtask:open the fridge door.\n<本体状态>\n再喂给自己\n2025-04\n1t*0.6\n<观测>\nTask: make a doppio.\nSubtask: tamp the coffee.\n+好坏，一个bit\n2025-11\nAdvantage: positive.\n<本体状态>\n<观测>\n<子目标图>\nTask:peel vegetables.\n+做完长什么样\nrt0.7\nSubtask: pick up the peeler.\nSpeed:8000.\nQuality:5.\n+做得怎样，三项\n2026-04\nControlMode：joint.<本体状态>\n+用哪种控制\nMistake: false.\n做什么\n做完长什么样\n做得怎样\n用哪种控制\n训练时每条\n其实是更加细致\n好的那一档\nπ0.5SeC.IV-A.T*0.6SeC.V-B"
+  },
+  {
+    "second": 4830,
+    "file": "frame-4830s.jpg",
+    "text": "15/30\n02方法·架构·高层策略\n高层策略：子任务由它给，或者人现场说\npickupsweetpotatowiththerighthand\nnous,5xspeed\nnous,5xspeed\n零样本·只给一句「把红薯放进气炸锅」·做不下来·5x\nCoaching·人一步一步说·做完了·1x\n高层策略是拿\n它这个除了呵高层策略之外\n就是coaching\nFig.14.pi.webs"
+  },
+  {
+    "second": 4890,
+    "file": "frame-4890s.jpg",
+    "text": "16/30\n02方法·架构·世界模型\n世界模型：画出「做完长什么样」\n\"fold the shirt'\nObservation\nSubgoal\nImage\nTask:\nMetadata\nQuality:5/5\nSpeed:2000\nMistake:false\n它并没有说清楚这个具体怎么打开\nSec.V"
+  },
+  {
+    "second": 4950,
+    "file": "frame-4950s.jpg",
+    "text": "16/30\n02方法·架构·世界模型\n世界模型：画出「做完长什么样」\n\"fold the shirt'\nObservation\nSubgoal\nImage\nTask:\nMetadata\nQuality:5/5\nSpeed:2000\nMistake:false\n从\nB\n第一视角EGOcentric的视频\n张\nFig.3.\nSec"
+  },
+  {
+    "second": 5010,
+    "file": "frame-5010s.jpg",
+    "text": "17/30\n02方法·训练\n训练：随机丢，测试时随便配\n30%\n% + 5%\n25%\n0%\n带图的样本里，再把子任务\n元数据整体丢15%\n只有这么多样本带子目标图\n控制模式不丢\n文本丢掉\n三个分量再各自丢5%\n带图的样\n就会只去学这个事件模型的动作\n不学了\nSec"
+  },
+  {
+    "second": 5070,
+    "file": "frame-5070s.jpg",
+    "text": "18/30\n02方法·推理\n推理：三个模型异步跑\nHigh-Level Policy\nWorld Model\nOR\npre-trained:SigLIP （400M)+ Gemma （4B)\npre-trained:BAGEL(14B)\nHuman\ncurrent observation\ncurrent observation\ntask instruction +memory\n\"clean thekitchen’\n\"pickup theknife”\nsubtask instruction\nmetadata\nmetadata\n38\n127\n1.25\nms\nms\n最小配置·单张H100\n开历史编码器+子目标图·最坏情况\n世界模型出一张子目标·4张H100\n5步去噪出\n三路相机加上五步去噪\n变化时刷新\nAlg.1.Sec.VI"
+  },
+  {
+    "second": 5130,
+    "file": "frame-5130s.jpg",
+    "text": "20/30\n03实验·开箱即用\n一个模型，追平四个RLspecialist\nTo.7\n.6 RL Specialist\nIry\n(T-Shirts and Shorts)\nLaundry （Diverse-Hardest Item)\nMake Espresso\nBox Building\nNori\ned\nThroughput\nSuccess Rate\nNormalized Throughput\nSuccess Rate\nNormalized Throughput\nSuccess Rate\nNormalized Throughput\nSuccess Rate\n1.5\n100\n100\n1.5\n100\n1.5\n100\n80\n80\n80\n80\n1.0\n1.0\n1.0\n60\n60\n60\n60\n40\n40\n40\n40\n0.5\n0.5\n0.5\n0.5\n20\n20\n20\n20\n0.0\n0.0\n0.0\n0.0\n并且它的一个模型还可以追平四个\nSec."
+  },
+  {
+    "second": 5190,
+    "file": "frame-5190s.jpg",
+    "text": "25/30\n03实验·跨EMBODIMENT\n源机器人上人在教，UR5e上它自己叠\nbgoalimage\npn,1xspeed\ns, 1xspeed\n源机器人\n无意上呢自己叠衣服的一个视频\n子目标图\npi.websi"
+  },
+  {
+    "second": 5250,
+    "file": "frame-5250s.jpg",
+    "text": "29/30\n04小结\n局限\n作者自己说的\n我读出来的\n未见任务、未见「任务×机器人」组合，成功率60一\n元数据、分段、失误标注全靠人\n80%；已见任务90%以上\n5B只是策略；整套是5B+14B世界模型+高层策略，\n数据太大太杂，说不清什么是真正「未见」；泛化可能主要\n子目标图要4张H100\n是重混已有技能\n纯语言的复杂指代只有~36%，靠世界模型把话翻成图来\n补\n只和自家模型比，试验次数正文没说；不开源\n这个文文章也明确的说了"
+  },
+  {
+    "second": 5310,
+    "file": "frame-5310s.jpg",
+    "text": "30/30\n2024-10\n2025-04\n2025-11\n2026-04\nrt0.5\n1t*0.6\nrt0.7\n动作块\n进没见过的家\n从自己的经验里学\n一个模型，prompt出来\n上期的一句 Advantage:positive，这期变成了 Quality: 5. Mistake: false.\n好坏写进输入这条路，从specialist走到了generalist\nπ0.7未开源·元数据条件化和架构无关，可以在openpi的π0.5上复现\n对吧首先架构它接上"
+  },
+  {
+    "second": 5370,
+    "file": "frame-5370s.jpg",
+    "text": "30/30\n2024-10\n2025-04\n2025-11\n2026-04\nrt0.5\n1t*0.6\nrt0.7\n动作块\n进没见过的家\n从自己的经验里学\n一个模型，prompt出来\n上期的一句 Advantage:positive，这期变成了 Quality:5.Mistake:false.\n好坏写进输入这条路，从specialist走到了generalist\nπ0.7未开源·元数据条件化和架构无关，可以在openpi的π0.5上复现\n和VLA之间呢大大家的差异在哪"
+  }
+]

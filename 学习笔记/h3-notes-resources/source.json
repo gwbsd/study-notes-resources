@@ -1,0 +1,17 @@
+{
+  "title": "一个视频看懂视频生成：以H3为例",
+  "author": "可lip",
+  "source_url": "https://www.douyin.com/video/7687158894170246435",
+  "user_shared_url": "https://v.douyin.com/6AuQHKI-Ogw/",
+  "duration_seconds": 2543.816,
+  "video_dimensions": [1280, 720],
+  "review_date": "2026-11-25",
+  "method": "Read the public video page, reviewed 57 full-frame OCR samples at 45-second intervals and two targeted frames, inspected five contact sheets and selected full-size frames, and reviewed subtitle OCR sampled every four seconds. OCR is not a verbatim transcript; captions may contain slide text.",
+  "chapters_approximate": [
+    {"second": 0, "title": "Flow Matching"},
+    {"second": 548, "title": "信息流"},
+    {"second": 1173, "title": "AdaLN"},
+    {"second": 1633, "title": "位置编码"}
+  ],
+  "scope": "H3-specific implementation and performance claims are attributed to the video, not independently verified against an official repository. Added mathematical clarifications are identified in the notes."
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "second": 15,
+    "file": "frame-0015s.jpg",
+    "text": "2/32\n00这条线\n五篇论文，三年\n重点讲第一篇的思想和最后一篇的做法，中间三篇讲它们各自证明了什么\n2022-06\n2023-01\n2024-02\n2024-11\n2025-06\n2026-03\nLeCun立场文\nI-JEPA\nV-JEPA\nDINO-WM\nV-JEPA2-ACLeWorldModel\n六模块架构+JEPA\n图像\n视频\n冻结特征+小预测器\n100万小时视频预训练\n从像素端到端训\n62页，没有实验\n预测表征，不预测像素\n挖掉90%的时空块\n仿真里规划\n真机零样本抓放\n以后再讲\nLecun发了一篇立场文"
+  },
+  {
+    "second": 45,
+    "file": "frame-0045s.jpg",
+    "text": "2/32\n00这条线\n五篇论文，三年\n重点讲第一篇的思想和最后一篇的做法，中间三篇讲它们各自证明了什么\n2022-06\n2023-01\n2024-02\n2024-11\n2025-06\n2026-03\nLeCun立场文\nI-JEPA\nV-JEPA\nDINO-WM\nV-JEPA2-ACLeWorldModel\n六模块架构+JEPA\n图像\n视频\n冻结特征+小预测器\n100万小时视频预训练\n从像素端到端训\n62页，没有实验\n预测表征，不预测像素\n挖掉90%的时空块\n仿真里规划\n真机零样本抓放\n以后再讲\n这个联合纽约大学出了这个DinoWM"
+  },
+  {
+    "second": 75,
+    "file": "frame-0075s.jpg",
+    "text": "00这条线\n五篇论文，三年\n重点讲第一篇的思想和最后一篇的做法，中间三篇讲它们各自证明了什么\n2022-06\n2023-01\n2024-02\n2024-11\n2025-06\n2026-03\nLeCun立场文\nI-JEPA\nV-JEPA\nDINO-WM\nV-JEPA2-ACLeWorldModel\n六模块架构+JEPA\n图像\n视频\n冻结特征+小预测器\n100下小时视频预训练\n从像素端到端训\n62页，没有实验\n预测表征，不预测像素\n挖掉90%的时空块\n仿真里规划\n样本抓放\n以后再讲\n其实已启发了后面很多的工作"
+  },
+  {
+    "second": 105,
+    "file": "frame-0105s.jpg",
+    "text": "3/30\nJEPA\nJoint-Embedding Predictive Architecture\n联合嵌入·预测·架构\nLe\n2022立场文54\nembedding Predictive Architecture"
+  },
+  {
+    "second": 135,
+    "file": "frame-0135s.jpg",
+    "text": "30\n01LECUN2022·JEPA·表征=摘要\n生成式画下一帧，JEPA只预测下一帧的摘要\n生成式\n每个像素都要画\nEnc\nDec\n逐像素比\n在像素里比\n树叶、涟漪画不出来\nX·过去几帧\n·画出来的下一帧\ny·真实下一帧\n多种未来平均成糊图\n④左转还是右转，越小越好\nS_x\ns_y\nJEPA\n臂在哪\n臂在哪\nEnc_Yy\nEnc_\nPred\n比摘要\n在摘要里比\n夹爪开合\n夹爪开合\n杯子在哪\n杯子在哪\n同一段过去\n①摘要不能空\n③能预测\n②摘要不能空\n画不出来的不写\n把动作交给预测\n我们看一下具体的这个jpass\n①②④防缩"
+  },
+  {
+    "second": 165,
+    "file": "frame-0165s.jpg",
+    "text": "30\n01LECUN2022·JEPA·表征摘要\n生成式画下一帧，JEPA只预测下一帧的摘要\n生成式\n每个像素都要画\nEnc\nDec\n逐像素比\n在像素里比\n树叶、涟漪画\n出来\nX·过去几帧\n·画出来的下一帧\ny·真实下一帧\n多种未来平均成糊图\n④左转还是右转，越小越好\nS_x\ns_y\nJEPA\n臂在哪\n臂在哪\nEnc_Y\nEnc_x\nPred\n比摘要\n在摘要里比\n夹爪开合\n夹爪开合\n杯子在哪\n杯子在哪\n同一段过去\n①摘要不能空\n③能预测\n②摘要不能空\n画不出来的不写\n把动作交给\n有非常多的细节根本就不可预测\n②④防缩"
+  },
+  {
+    "second": 195,
+    "file": "frame-0195s.jpg",
+    "text": "30\n01LECUN2022·JEPA·表征≈摘要\n生成式画下一帧，JEPA只预测下一帧的摘要\n生成式\n每个像素都要画\nEnc\nDec\n逐像素比\n在像素里比\n树叶、涟漪画不出来\nX·过去几帧\n·画出来的下一帧\ny·真实下一帧\n多种未来平均成糊图\n④左转还是右转，越小越好\nS_x\ns_y\nJEPA\n臂在哪\n臂在哪\nEnc_Y\nEnc_x\nPred\n比摘要\n在摘要里比\n夹爪开合\n夹爪开合\n杯子在哪\n杯子在哪\n同一段过去\n①摘要不能空\n③能预测\n②摘要不能空\n画不出来的不写\n把动作交给预测器，s[t+1]\n在这个隐空间去做\n世界模型·①②④防坍缩"
+  },
+  {
+    "second": 225,
+    "file": "frame-0225s.jpg",
+    "text": "30\n01LECUN2022·JEPA·表征摘要\n生成式画下一帧，JEPA只预测下一帧的摘要\n生成式\n每个像素都要画\nEnc\nDec\n逐像素比\n在像素里比\n树叶、涟漪画不出来\nX·过去几帧\n·画出来的下一帧\ny·真实下一帧\n多种未来平均成糊图\n④左转还是右转，越小越好\nS_x\ns_y\nJEPA\n臂在哪\n臂在哪\nEnc_Y\nEnc_x\nPred\n比摘要\n在摘要里比\n夹爪开合\n夹爪开合\n杯子在哪\n杯子在哪\n同一段过去\n①抓\n能空\n③能预测\n②摘要不能空\n画不出来的不写\n把动作交给\n就是他希望这个表征就是前面这\n②④防坍缩"
+  },
+  {
+    "second": 255,
+    "file": "frame-0255s.jpg",
+    "text": "30\n01LECUN2022·JEPA·表征≈摘要\n生成式画下一帧，JEPA只预测下一帧的摘要\n生成式\n每个像素都要画\nEnc\nDec\n逐像素比\n在像素里比\n树叶、涟漪画不出来\nX·过去几帧\n·画出来的下一帧\ny·真实下一帧\n多种未来平均成糊图\n④左转还是右转，越小越好\nS_x\ns_y\nJEPA\n臂在哪\n臂在哪\nEnc_Y\nEnc_x\nPred\n比摘要\n在摘要里比\n夹爪开合\n夹爪开合\n杯子在哪\n杯子在哪\n同一段过去\n①摘要不能空\n③能预测\n②摘要不能空\n画不出来的不写\n把动作交给预测器，s[t+1]=Pre\n这些可以就扔掉\n就是世界模型·①②④防坍缩"
+  },
+  {
+    "second": 285,
+    "file": "frame-0285s.jpg",
+    "text": "30\n01LECUN2022·JEPA·表征摘要\n生成式画下一帧，JEPA只预测下一帧的摘要\n生成式\n每个像素都要画\nEnc\nDec\n逐像素比\n在像素里比\n树叶、涟漪画不出来\nX·过去几帧\n·画出来的下一帧\ny·真实下一帧\n多种未来平均成糊图\n④左转还是右转，越小越好\nS\ns_y\nJEPA\n臂在哪\n臂在哪\nEnc_y\nEnc_x\nPred\n比摘要\n在摘要里比\n夹爪开合\n夹爪开合\n杯子在哪\n杯子在哪\n同一段过去\n①摘要不能空\n③能预测\n②摘要不能空\n画不出来的不写\n把动作交给预测\n就是你机器人即将触发的动作\n①②④防缩"
+  },
+  {
+    "second": 315,
+    "file": "frame-0315s.jpg",
+    "text": "30\n01LECUN2022·JEPA·表征摘要\n生成式画下一帧，JEPA只预测下一帧的摘要\n生成式\n每个像素都要画\nEnc\nDec\n逐像素比\n在像素里比\n树叶、涟漪画不出来\nX·过去几帧\n·画出来的下一帧\ny·真实下一帧\n多种未来平均成糊图\n④左转还是右转，越小越好\nS_x\ns_y\nJEPA\n臂在哪\n臂在哪\nEnc_y\nEnc_x\nPred\n比摘要\n在摘要里比\n夹爪开合\n夹爪开合\n杯子在哪\n杯子在哪\n同一段过去\n①摘要不能空\n③能预测\n②摘要不能空\n画不出来的不写\n把动作交给\n所以它这个架构其实是非常容易\n②④防坍缩"
+  },
+  {
+    "second": 345,
+    "file": "frame-0345s.jpg",
+    "text": "30\n01LECUN2022·JEPA·表征摘要\n生成式画下一帧，JEPA只预测下一帧的摘要\n生成式\n每个像素都要画\nEnc\nDec\n逐像素比\n在像素里比\n树叶、涟漪画不出来\nX·过去几帧\n·画出来的下一帧\ny·真实下一帧\n多种未来平均成糊图\n④左转还是右转，越小越好\nS_x\ns_y\nJEPA\n臂在哪\n臂在哪\nEnc_Yy\nEnc_x\nPred\n比摘要\n在摘要里比\n夹爪开合\n夹爪开合\n杯子在哪\n杯子在哪\n同一段过去\n①摘要不能空\n③能预测\n②摘要不能空\n画不出来的不写\n把动作交给预测\n莱昆的主张就是我不造负样本\n①②④防坍缩"
+  },
+  {
+    "second": 375,
+    "file": "frame-0375s.jpg",
+    "text": "30\n01LECUN2022·JEPA·表征摘要\n生成式画下一帧，JEPA只预测下一帧的摘要\n生成式\n每个像素都要画\nEnc\nDec\n逐像素比\n在像素里比\n树叶、涟漪画不出来\nX·过去几帧\n·画出来的下一帧\ny·真实下一帧\n多种未来平均成糊图\n④左转还是右转，越小越好\nS_x\ns_y\nJEPA\n臂在哪\n臂在哪\nEnc_Y\nEnc_x\nPred\n比摘要\n在摘要里比\n夹爪开合\n夹爪开合\n杯子在哪\n杯子在哪\n同一段过去\n①摘要不能空\n③能预测\n②摘要不能空\n画不出来的不写\n把动作交给\n不然的话我预测器同样可能作弊\n②④防缩"
+  },
+  {
+    "second": 405,
+    "file": "frame-0405s.jpg",
+    "text": "29\n02I-JEPA·2023-01·ASSRAN等·META·CVPR2023\nI-JEPA：看图的一块，预测另外四块的摘要\n4z只有位置：猜哪一块，不带内容\nS_x\nX·上下文\nEnc_x\n狗头朝上\nPred\n比·L2\n只看露出来的一块\n橙色项圈\n蓝天\nsy·4块的摘要\n③能预测\n①摘要不能空\n1块上下文，占85一100%\ny·整张图\n先看完整图再抠块：摘要是「狗背」，不是「毛纹理\nEnc_y\n老师看全图\n不作弊=老师不接梯度，学生改不了答案\nEnc_x的EMA副本\n不回传梯度\nS_y·抠出同样4块\n②摘要不能空\n4块目标，各占15一20%\n然后呢它是一张224*224的图片"
+  },
+  {
+    "second": 435,
+    "file": "frame-0435s.jpg",
+    "text": "29\n02I-JEPA·2023-01·ASSRAN等·META·CVPR2023\nI-JEPA：看图的一块，预测另外四块的摘要\n④z只有位置：猜哪一块，不带内容\nsS_x\nX·上下文\nEnc_x\n狗头朝上\nPred\n比·L2\n只看露出来的一块\n橙色项圈\n蓝天\nsy·4块的摘要\n③能预测\n摘要不能空\n1块上下文，占85-100%\ny·整张图\n先看完整图再抠块：摘要是「狗背」，不是「毛纹理\nEnc_y\n老师看全图\n不作弊=老师不接梯度，学生改不了答案\nEnc_x的EMA副本\n不回传梯度\nS_y·抠出同样4块\n②摘要不能空\n4块目标，各占15一20%\n输出就是这个SX"
+  },
+  {
+    "second": 465,
+    "file": "frame-0465s.jpg",
+    "text": "03V-JEPA·2024-02·BARDES等·META\nV-JEPA：挖掉的块在时间上贯穿整段，其余照I旧\n④z只有时空位置\nS_x\nx·露10%\n臂在哪\nEnc_x\nPred\n比·L1\n每帧挖同一块\n往哪动\n桌子杯子\nsy·被挖块的摘要\n③能预测\n16帧·挖掉约90%\n①摘要不能空\ny·整段\n每帧都挖同一块，抄不了相邻帧\nEnc_Y\n老师看完整视频\n不作弊=老师不接梯度，时间上贯穿抄不了邻居\nEnc_x的EMA副本\n切成2x16x16的时空块·1568个\n不回传梯度\nS_y·抠出同样的块\n②摘要不能空\n然后我们介绍"
+  },
+  {
+    "second": 495,
+    "file": "frame-0495s.jpg",
+    "text": "03V-JEPA·2024-02·BARDES等·META\nV-JEPA：挖掉的块在时间上贯穿整段，其余照I旧\n④z只有时空位置\nS_x\nX·露10%\n臂在哪\nEnc_x\nPred\n比·L1\n每帧挖同一块\n往哪动\n桌子杯子\nsy·被挖块的摘要\n③能预测\n16帧·挖掉约90%\n①摘要不能空\ny·整段\n每帧都挖同一块，抄不了相邻帧\nEnc_Y\n老师看完整视频\n不作弊=老师不接梯度，时间上贯穿抄不了邻居\nEnc_x的EMA副本\n切成2x16×16的时空块·1568个\n不回传梯度\nS_y·抠出同样的块\n②摘要不能空\n因为如果比如说某一帧你没有穿透"
+  },
+  {
+    "second": 525,
+    "file": "frame-0525s.jpg",
+    "text": "29\n03V-JEPA·MASK消融·TABLE4·同一个VIT-L，同样数据\n只看过去猜未来，表征反而更差\n冻结编码器+ATTENTIVEPROBE·TOP-1\nMASK策略\nK400\nSSV2\nIN1K\nrandom-tube：随机散点，挖90%\n51.5\n46.4\n55.6\ncausal[6]：只看前6帧，预测后面\n61.3\n49.8\n66.9\ncausal[12]：只看前12帧，预测后面\n71.9\n63.6\n72.2\nmulti-block·整段里挖块，双向补全\n72.9\n67.4\n72.8\n目标换成像\n啊为什么不直接让他根据\n动作的阶段"
+  },
+  {
+    "second": 555,
+    "file": "frame-0555s.jpg",
+    "text": "29\n04DINO-WM·2024-11·ZHOU等·NYU·ICML2025·和第4页同一个形状，两处不同\nDINO-WM：编码器冻结，Z换成真实动作\n变化二：z→a，真实动作\n推杆这一步的位移\nS_x\nX·过去3帧\n→DINOv2·冻结→\n196格\n文\nPred\n比·L2\n加这3步的动作\nT块在哪\n推杆在哪\nsy·下一帧整帧\nPushT·离线随机轨迹\n变化一：同一个网络，不训\n不用EMA，也不会坍缩\ny·下一帧\n预测器19M，帧级因果注意力，一次吐整帧\nDINOv2·冻结\n录像里真实的下一帧\nPred（s，a）：给定现在的摘要和动作，预测下一步的摘要\nS_y·下一帧整帧\n=LeCun的世界模型\n目标是整帧，不是挖掉的块\n啊接下来我们介绍一个后续工作"
+  },
+  {
+    "second": 585,
+    "file": "frame-0585s.jpg",
+    "text": "29\n04DINO-WM·2024-11·ZHOU等·NYU·ICML2025·和第4页同一个形状，两处不同\nDINO-WM：编码器冻结，Z换成真实动作\n变化二：z→a，真实动作\n推杆这一步的位移\nS_x\nX·过去3帧\n文\n→DINOv2·冻结→\n196格\nPred\n比·L2\n加这3步的动作\n在哪\nsy·下一帧整帧\nPushT·离线随机轨迹\n变化一：同一个网络，不训\n不用EMA，也不会坍缩\ny·下一帧\n预测器19M，帧级因果注意力，一次吐整帧\nDINOv2·冻结\n录像里真实的下一帧\nPred（s，a）：给定现在的摘要和动作，预测下一步的摘要\nS_y·下一帧整帧\n=LeCun的世界模型\n目标是整帧，不是挖掉的块\n我的上上两个工作的重点"
+  },
+  {
+    "second": 615,
+    "file": "frame-0615s.jpg",
+    "text": "29\n04DINO-WM·2024-11·ZHOU等·NYU·ICML2025·和第4页同一个形状，两处不同\nDINO-WM：编码器冻结，Z换成真实动作\n变化二：z→a，真实动作\n推杆这一步的位移\nS_x\nX·过去3帧\n→DINOv2·冻结→\n196格\n比·L2\n加这3步的动作\nT块在哪\n推杆在哪\nsy·下一帧整帧\nPushT·离线随机轨迹\n变化一：同一个网络，不训\n不用EMA，也不会坍缩\ny·下一帧\n预测器19M，帧级因果注意力，一次吐整帧\nDINOv2·冻结\n录像里真实的下一帧\nPred（s，a）：给定现在的摘要和动作，预测下一步的摘要\nS_y·下一帧整帧\n=LeCun的世界模型\n目标是整帧，不是挖掉的块\n大家记得在ljapa和vijapa"
+  },
+  {
+    "second": 645,
+    "file": "frame-0645s.jpg",
+    "text": "29\n04DINO-WM·2024-11·ZHOU等·NYU·ICML2025·和第4页同一个形状，两处不同\nDINO-WM：编码器冻结，Z换成真实动作\n变化二：z→a，真实动作\n推杆这一步的位移\nS_x\n×·过去3帧\n→DINOv2·冻结→\n196格\n文\nPred\n比·L2\n加这3步的动作\nT块在哪\n推杆在哪\nsy·下一帧整帧\nPushT·离线随机轨迹\n变化一：同一个网络，不训\n不用EMA，也不会坍缩\ny·下一帧\n预测器19M，帧级因果注意力，一次吐整帧\n→DINOv2·冻结\n录像里真实的下一帧\nPred（s，a）：给定现在的摘要和动作，预测下一步的摘要\nS_y·下一帧整帧\n=LeCun的世界模型\n目标是整\n是挖掉的块\n我的目标呢就是把它从"
+  },
+  {
+    "second": 675,
+    "file": "frame-0675s.jpg",
+    "text": "29\n04DINO-WM·2024-11·ZHOU等·NYU·ICML2025·和第4页同一个形状，两处不同\nDINO-WM：编码器冻结，Z换成真实动作\n变化二：z→a，真实动作\n推杆这一步的位移\nS_x\nX·过去3帧\n文\n→DINOv2·冻结→\n196格\nPred\n比·L2\n加这3步的动作\nT块在哪\n推杆在哪\nsy·下-帧整帧\nPushT·离线随机轨迹\n变化一：同一个网络，不训\n不用EMA，也不会坍缩\ny·下一帧\n预测器19M，帧级因果注意力，一次吐整帧\n→DINOv2·冻结\n录像里真实的下一帧\nPred（s，a）：给定现在的摘要和动作，预测下一步的摘要\nS_y·下一帧整帧\n=LeCun的世界模型\n目标是整帧，不是挖掉的块\nJEPA就从一个表征学习的方法"
+  },
+  {
+    "second": 705,
+    "file": "frame-0705s.jpg",
+    "text": "12/25\n1B的视频编码器，加300M的动作条件预测器\nV-JEPA2\nV-JEPA2-AC\npredictor\nL1\npredictor\nRobot\nMask\nstopgrad\nactions\ntokens\n&poses\nencoder\nema\nfrozen\nfrozen\nEMA\nencoder\nencoder\nencoder\nMask\nt1\nt2\nt3\nt\nMasked\nUnmasked\nPrevious\nFuture\nvideoframes\nvideoframes\nvideoframes\nvideoframe\n左V-JEPA2：编码器，阶段一训，之后冻结\n告·右V-JEPA2-AC：预测器，条件从maSk位置换成动作和末端状态，阶\n呵也是Meta实验室在"
+  },
+  {
+    "second": 735,
+    "file": "frame-0735s.jpg",
+    "text": "12/25\n1B的视频编码器，加300M的动作条件预测器\nV-JEPA2\nV-JEPA2-AC\npredictor\nL1\npredictor\nRobot\nMask\nstopigrad\nactions\ntokens\n&poses\nencoder\nema\nfrozen\nfrozen\nEMA\nencoder\nencoder\nencoder\nMask\nt2\nt2\nt3\nt\nMasked\nUnmasked\nPrevious\nFuture\nvideoframes\nvideoframe\nvideoframes\nvideo frame\n左V-JEPA2：编码器，阶段一训，之后冻结\n右V-JEPA2-AC：预测器，条件从maSk位置换成动作和末端状态，阶\n然后完整的这个"
+  },
+  {
+    "second": 765,
+    "file": "frame-0765s.jpg",
+    "text": "12/25\n1B的视频编码器，加300M的动作条件预测器\nV-JEPA2\nV-JEPA2-AC\npredictor\nL1\npredictor\nRobot\nMask\nstopgrad\nactions\ntokens\n&poses\nencoder\nema\nfrozen\nfrozen\nEMA\nencoder\nencoder\nencoder\nMask\nto\nt1\nt2\nt2\nt3\nMasked\nUnmasked\nPrevious\nFuture\nvideo frames\nvideo frames\nvideoframes\nvideoframe\n左V-JEPA2：编码器，阶段一训，之后冻结·右V-JEPA2-AC：预测器，条件从maSk位置换成动作和末端状态，阶\n然后把这个机器人的动作"
+  },
+  {
+    "second": 795,
+    "file": "frame-0795s.jpg",
+    "text": "12/25\n1B的视频编码器，加300M的动作条件预测器\nV-JEPA2\nV-JEPA2-AC\npredictor\nL1\npredictor\nRobot\nMask\nstop-grad\nactions\ntokens\n&poses\nencoder\nema\nfrozen\nfrozen\nEMA\nencoder\nencoder\nencoder\nMask\nto\nt1\nt2\nt3\nMasked\nUnmasked\nPrevious\nFuture\nvideoframes\nvideoframes\nvideoframes\nvideoframe\n左V-JEPA2：编码器，阶段一训，之后冻结\n告·右V-JEPA2-AC：预测器，条件从maSk位置换成动作和末端状态，阶\n或者是世界模型的知识"
+  },
+  {
+    "second": 825,
+    "file": "frame-0825s.jpg",
+    "text": "13/25\n05V-JEPA2·训练方式\n两阶段：视频训编码器，机器人数据训预测器\nUnderstanding\nLanguage\nAlignment\nVideoQA\nInternetVideo\nVideo\nV-JEPA2\n&Images\nPretraining\nUnderstanding\n1Mhours&1Mimages\n&Prediction\nAttentiveProbe\nTraining\nActionClassification\nObject Recognition\nActionAnticipation\nAction-\nPlanning\nRobotData\nConditioned\n(states + actions)\nPost-Training\nRobot Manipulation\n62hours\n阶段一：100万小时视频，不用动作，只学「视频的摘要」。\n阶段二：62小时机器人视频，冻结编码器，只学「动作怎么\n然后呢第二条线就是左下角"
+  },
+  {
+    "second": 855,
+    "file": "frame-0855s.jpg",
+    "text": "13/25\n05V-JEPA2·训练方式\n两阶段：视频训编码器，机器人数据训预测器\nerstanding\nLanguage\nAlignment\nVideoQA\nInternetVideo\nVideo\nV-JEPA2\n&Images\nPretraining\nUnderstanding\n1Mhours&1Mimages\n&Prediction\nAttentiveProbe\nTraining\nActionClassification\nObject Recognition\nAction Anticipation\nAction-\nPlanning\nRobotData\nConditioned\n(states +actions)\nPost-Training\nRobot Manipulation\n62hours\n阶段一：100万小时视频，不用动作，只学「视频的摘要」。\n阶段二：62小时机器人视频，冻结编码器，只学「动作怎么\n主要做的三个实验"
+  },
+  {
+    "second": 885,
+    "file": "frame-0885s.jpg",
+    "text": "14/25\n05V-JEPA2·阶段一·六个分类任务平均\n阶段一：配方不变，规模放大，84.2→88.2\nVJEPA2PretrainingRecipe\n90\n88.2\n88\n87.5\n86.7\nAverageAccuracy\n86\n85.2\n84.2\n84\n82\n80\n78\nScaling\nTraining\nVJEPA1baseline\n2M→22M段视频+1.0。\n300M→1B+1.5·90K→252K步+0.8。256→384，16→64帧·渐进分辨率\n比如说这个wizard帕在VITL的"
+  },
+  {
+    "second": 915,
+    "file": "frame-0915s.jpg",
+    "text": "16/25\n05V-JEPA2-AC·阶段二·一次训练步，一步一步看\n阶段二：看到现在的摘要和动作，猜下一帧的摘要\n数据\n4帧画面，每帧一个末端状态S；相邻两帧状态的\n帧1\n帧2\n帧3\n帧4\n差，就是这一步的动作a。没有任务标签、没有奖\n励\na1\na2\na3\nS1\nS2\n编码\n冻结的编码器把每一帧变成一张格子图Z。它是阶\nS1\nS2\nS3\nS4\n段一训好的，这里一点不动\n猜下一\n预测器看\n和动作a1，猜帧2的格子z2，\n和真实的\nL1\n三步一起猜\n帧2、3也各猜下一帧；历史永远给真实的格子，\n三个预测一次算完\n接自己的锅\n把自己猜的z2顶替z2当输入，再猜帧3，也和\n真实的比。推理时它只能这样连着猜\n那么我们重点说一下\n新预测器\nL1相加反传：梯度到预测器为止，编码器纹"
+  },
+  {
+    "second": 945,
+    "file": "frame-0945s.jpg",
+    "text": "16/25\n05V-JEPA2-AC·阶段二·一次训练步，一步一步看\n阶段二：看到现在的摘要和动作，猜下一帧的摘要\n数据\n4帧画面，每帧一个末端状态s；相邻两帧状态的\n帧1\n帧2\n帧3\n帧4\n差，就是这一步的动作a。没有任务标签、没有奖\n励\na1\na2\na3\nS1\nS2\n编码\n冻结的编码器把每一帧变成一张格子图z。它是阶\nS1\nS2\nS3\nS4\n段一训好的，这里一点不动\n猜下一帧\n预测器看z1、s1和动作a1，猜帧2的格子z2，\n和真实的z2比L1\n三步一起猜\n帧2、3也各猜下一帧；历史永远给真实的格子，\n三个预测一次算完\n接自己的锅\n把自己猜的z2顶替z2当输入，再猜帧3，也和\n真实的比。推理时它只能这样连着猜\n那每一帧呢\n只更新预测器\n两项L1相加反传；梯度到预测器为止，编码器纹"
+  },
+  {
+    "second": 975,
+    "file": "frame-0975s.jpg",
+    "text": "16/25\n05V-JEPA2-AC·阶段二·一次训练步，一步一步看\n阶段二：看到现在的摘要和动作，猜下一帧的摘要\n数据\n4帧画面，每帧一个末端状态s；相邻两帧状态的\n帧1\n帧2\n帧3\n帧4\n差，就是这一步的动作a。没有任务标签、没有奖\n励\na1\na2\na3\nS1\nS2\nS3\n编码\nS3\n冻结的编码器把每一帧变成一张格子图Z。它是阶\nS1\ns3\nS4\n段一训好的，这里一点不动\n猜下一帧\n预测器看z1、s1和动作a1，猜帧2的格子z2，\n和真实的z2比L1\n三步一起猜\n帧2、3也各猜下一帧；历史永远给真实的格子，\n三个预测一次算完\n接自己的锅\n把自己猜的z2顶替z2当输入，再猜帧3，也和\n真实的比。推理时它只能这样连着猜\n用前一帧减去后一帧的\n预测器\n相加反传；梯度到预测器为止，编码器纹"
+  },
+  {
+    "second": 1005,
+    "file": "frame-1005s.jpg",
+    "text": "16/25\n05V-JEPA2-AC·阶段二·一次训练步，一步一步看\n阶段二：看到现在的摘要和动作，猜下一帧的摘要\n数据\n4帧画面，每帧一个末端状态S；相邻两帧状态的\n帧1\n帧2\n帧3\n帧4\n差，就是这一步的动作a。没有任务标签、没有奖\n励\na1\na2\na3\nS1\nS2\ns3\n编码\n冻结的编码器把每一帧变成一张格子图z。它是阶\nS1\nS2\nS3\nS4\n段一训好的，这里一点不动\n冻结的编码器·阶段一训好，这里不动\n猜下一帧\n预测器看z1、s1和动作a1，猜帧2的格子z2，\n和真实的z2比L1\nz2\nz3\n三步一起猜\n预测器·300M·只训这个\n帧2、3也各猜下一帧；历史永远给真实的格子，\n三个预测一次算完\n接自己的锅\n把自己猜的z2顶替z2当输入，再猜帧3，也和\nz2猜的\nz2真的\n真实的比。推理时它只能这样连着猜\n它的输入就是当前的这一帧的Z1\n预测器为止，编码器纹"
+  },
+  {
+    "second": 1035,
+    "file": "frame-1035s.jpg",
+    "text": "16/25\n05V-JEPA2-AC·阶段二·一次训练步，一步一步看\n阶段二：看到现在的摘要和动作，猜下一帧的摘要\n数据\n4帧画面，每帧一个末端状态S；相邻两帧状态的\n帧1\n帧2\n帧3\n帧4\n差，就是这一步的动作a。没有任务标签、没有奖\n励\na1\na2\na3\nS1\nS2\nS3\n编码\n冻结的编码器把每一帧变成一张格子图z。它是阶\nS1\nS2\ns3\nS4\n段一训好的，这里一点不动\n冻结的编码器·阶段一训好，这里不动\n猜下一帧\n预测器看z1、s1和动作a1，猜帧2的格子z2，\n和真实的z2比L1\nZ2\nz3\ns1a1\n+s2a2\n+s3a3\n三步一起猜\n预测器·300M·只训这个\n帧2、3也各猜下一帧；历史永远给真实的格子，\n三个预测一次算完\n接自己的锅\n把自己猜的z2顶替z2当输入，再猜帧3，也和\nz2猜的\nz2真的\nZ3\nz3真的\nz4猜的\nZ4真的\n真实的比。推理时它只能这样连着猜\nL1\n这样就可以对齐\n只更新预测器\n两项L1相加反传；梯度到预测器为止，编码器纹"
+  },
+  {
+    "second": 1065,
+    "file": "frame-1065s.jpg",
+    "text": "16/25\n05V-JEPA2-AC·阶段二·一次训练步，一步一步看\n阶段二：看到现在的摘要和动作，猜下一帧的摘要\n数据\n4帧画面，每帧一个末端状态s；相邻两帧状态的\n帧1\n帧2\n帧3\n帧4\n差，就是这一步的动作a。没有任务标签、没有奖\n励\na1\na2\na3\nS2\nS1\nS2\ns3\n编码\n冻结的编码器把每一帧变成一张格子图z。它是阶\nS1\nS2\ns3\nS4\n段一训好的，这里一点不动\n冻结的编码器·阶段一训好，这里不动\n←不动\n猜下一帧\n预测器看z1、s1和动作a1，猜帧2的格子z2，\n和真实的z2比L1\nz2顶替z2\nz3\ns1a1\n+s2a2\ns3a3\n三步一起猜\n预测器·300M·只训这个\n更新\n帧2、3也各猜下一帧；历史永远给真实的格子，\n三个预测一次算完\n接自己的锅\n把自己猜的z2顶替z2当输入，再猜帧3，也和\nz2猜的\nz2真的\nz3接着猜\nz3真的\nz4猜的\nz4真的\n真实的比。推理时它只能这样连着猜\nL1\nL1\n然后梯度到预测器为止\n预测器\n相加反传；梯度到预测器为止，编码器纹"
+  },
+  {
+    "second": 1095,
+    "file": "frame-1095s.jpg",
+    "text": "17/25\n05V-JEPA2-AC·规划·式（5）\n能量=II预测的表征一目标图的表征Il1，CEM搜\nVJEPA2-ACModelPredictiveControl\nCurrent\nGoal\nObservation\nImage\na1\nat\n800条动作×10轮，留top-10更新高斯，取均值。horizon=1，只执行第一个动作再重规划·每步位移≤13cm\n过这个enicoder"
+  },
+  {
+    "second": 1125,
+    "file": "frame-1125s.jpg",
+    "text": "17/25\n05V-JEPA2-AC·规划·式（5）\n能量=II预测的表征一目标图的表征II1，CEM搜z\nVJEPA2-ACModelPredictiveControl\nCurrent\nGoal\nObservation\nImage\na1\nat\n800条动作×10轮，留top-10更新高斯，取均值\n直：horizon=1，只执行第一个动作再重规划·每步位移≤13cm\n哪个动作离我的go最近"
+  },
+  {
+    "second": 1155,
+    "file": "frame-1155s.jpg",
+    "text": "17/25\n05V-JEPA2-AC·规划·式（5）\n能量=II预测的表征一目标图的表征II1，CEM搜动\nVJEPA2-ACModelPredictiveControl\nCurrent\nGoal\nObservation\nImage\na1\nat\n800条动作×10轮，留top-10更新高斯，取均值\nhorizon=1，只执行第一个动作再重规划·\n每步位移≤13cm\n这里面完全没有language模态"
+  },
+  {
+    "second": 1185,
+    "file": "frame-1185s.jpg",
+    "text": "19/25\n05V-JEPA2-AC·TABLE2·两个实验室均值·每项10次\n零样本抓放：80%，Octo15%\nFRANKA+ROBOTIQ夹爪·未标定单目RGB·同一份权重和代码\n方法\nREACH\n抓杯子\n抓盒子\n持杯REACH\n持盒REACH\n抓放杯子\n抓放盒子\nOcto·BC\n100%\n15%\n%0\n15%\n70%\n15%\n10%\nV-JEPA2-AC\n100%\n65%\n25%\n75%\n75%\n80%\n65%\nOcto：OXE100万+轨迹预训练，再用全量Droid+目标图做行为克隆微调。V-JEPA2-AC：2.3万条Droid轨迹，成\n用那个FrankaPanda的robotic夹角"
+  },
+  {
+    "second": 1215,
+    "file": "frame-1215s.jpg",
+    "text": "21/25\n05V-JEPA2-AC·TABLE3·VSCOSMOS-PREDICT17B·LAB2·单张RTX4090\n像素世界模型4分钟一个动作，表征世界模型16\nCEM·10轮·HORIZON1·COSMOS在DROID上做动作条件微调\n方法\n样本数\n每个动作\nREACH\n抓杯子\n抓盒子\n抓放杯子\n抓放盒子\nCoSmos7B：视频扩散\n80\n4 min\n80%\n%\n20%\n%0\n0%\nV-JEPA 2-AC\n800\n16s\n100%\n60%\n20%\n80%\n50%\n我们的动作一定要在隐空间进行"
+  },
+  {
+    "second": 1245,
+    "file": "frame-1245s.jpg",
+    "text": "21/25\n05V-JEPA2-AC·TABLE3·VSCOSMOS-PREDICT17B·LAB2·单张RTX4090\n像素世界模型4分钟一个动作，表征世界模型16\nCEM·10轮·HORIZON1·COSMOS在DROID上做动作条件微调\n方法\n样本数\n每个动作\nREACH\n抓杯子\n抓盒子\n抓放杯子\n抓放盒子\nCoSmos7B：视频扩散\n80\n4min\n80%\n0%\n20%\n0%\n0%\nV-JEPA 2-AC\n800\n16s\n100%\n60%\n20%\n80%\n50%\n因为它在隐空间上直接进行计算"
+  },
+  {
+    "second": 1275,
+    "file": "frame-1275s.jpg",
+    "text": "23/25\n06局限\n局限\n作者自己说的\n我读出来的\n对相机位置敏感：没有标定，动作坐标轴要从单目画面里\n16秒一个动作+阻塞控制，离实时差两个数量级\n猜；实验相机位置是手动试出来的，35°→85°误差随角度\n线性增长，平均1.6cm\n预测器是确定性L1回归，一个动作只给一个未来；立场文\n里的潜变量z没有用上\n长程规划不行：误差累积+搜索空间指数增长，抓放必须人\n给子目标图\n每项只10次；盒子抓取20一30%；能量算的是整幅特征图\n的距离，目标图必须来自同一相机\n只支持图像目标，语言进不乳\n也就是最终那个goimage"
+  },
+  {
+    "second": 1305,
+    "file": "frame-1305s.jpg",
+    "text": "23/25\n06局限\n局限\n作者自己说的\n我读出来的\n对相机位置敏感：没有标定，动作坐标轴要从单目画面里\n16秒一个动作+阻塞控制，离实时差两个数量级\n猜；实验相机位置是手动试出来的，35°→85°误差随角度\n线性增长，平均1.6cm\n预测器是确定性L1回归，一个动作只给一个未来；立场文\n里的潜变量z没有用上\n长程规划不行：误差累积+搜索空间指数增长，抓放必须人\n给子目标图\n每项只10次；盒子抓取20一30%；能量算的是整幅特征图\n的距离，目标图必须来自同一相机\n只支持图像目标，语言进不乳\n然后作者也说了"
+  },
+  {
+    "second": 1335,
+    "file": "frame-1335s.jpg",
+    "text": "24/25\n07小结·后来谁在用它\nJEPA留下的东西：一个好用的编码器\n工作\n时间\nJEPA在里面是什么零件\n结果\nV-JEPA2+Llama3.1\n冻结的编码器当大语言模型的视觉输入，做视频\n8B档多个benchmark最好，编码器没见过语\n2025-06\n8B\n问答\n言\nV-JEPA2直接换掉VLA的视觉骨干（替\nJEPA-VLA·清华\n2026-02\nLIBERO 96.4\nSigLIP / DINO)\n冻结V-JEPA2给「未来帧表征」当预测目标，\n无标注人类视频也能预训练；LIBERO97.2，\nVLA-JEPA·中科大等\n2026-02\n未来帧不进VLM\nLIBERO-PluS+10\n在DINO表征空间里学动力学，视觉专家+动作\nLDA-1B\n2026-02\n专家\nDINO-WM那条路放大到1B\nLeWorldModel·\n不冻结、不用EMA，SIGReg正则从像素端到端\n15M参数，单卡几小时，规划比DINO-WM快\n2026-03\nLeCun组\n训JEPA世界模型\n48倍\nV-JEPA2.1·Meta\n2026-03\n改预训练配方，学稠密、时间一致的特征\n真机抓取+20左右\n出来的这个视频编码器"
+  },
+  {
+    "second": 1365,
+    "file": "frame-1365s.jpg",
+    "text": "24/25\n07小结·后来谁在用它\nJEPA留下的东西：一个好用的编码器\n工作\n时间\nJEPA在里面是什么零件\n结果\nV-JEPA2+Llama3.1\n冻结的编码器当大语言模型的视觉输入，做视频\n8B档多个benchmark最好，编码器没见过语\n2025-06\n8B\n问答\n言\nV-JEPA2直接换掉VLA的视觉骨干（替\nJEPA-VLA·清华\n2026-0\nLIBERO 96.4\nSigLIP / DINO)\n冻结V-JEPA2给「未来帧表征」当预测目标，\n无标注人类视频也能预训练；LIBERO97.2，\nVLA-JEPA·中科大等\n2026-02\n未来帧不进VLM\nLIBERO-PluS+10\n在DINO表征空间里学动力学，视觉专家+动作\nLDA-1B\n2026-02\n专家\nDINO-WM那条路放大到1B\nLeWorldModel·\n不冻结、不用EMA，SIGReg正则从像素端到端\n15M参数，单卡几小时，规划比DINO-WM快\n2026-03\nLeCun组\n训JEPA世界模型\n48倍\nV-JEPA2.1·Meta\n2026-03\n3改预训练配方，学稠密、时间一致的特征\n真机抓取+20左右\n换成了VLA的视觉骨干"
+  },
+  {
+    "second": 1395,
+    "file": "frame-1395s.jpg",
+    "text": "25/25\n2022-06\n2023-01\n2024-02\n2024-11\n2025-06\nLeCun立场文\nI-JEPA\nV-JEPA\nDINO-WM\nV-JEPA2-AC\n六模块·JEPA\n表征目标>像素目标\ntube mask\n冻结特征+小预测器\n1B编码器+300M预测器\nMode-1/Mode-2\nEMA防坍缩\n学到运动\n够规划\n真机零样本\n这条线不变的东西：在表征空间预测\n编码器冻结，只训预测器\n目标是一张\n图，动作是搜出来的\n不要奖励，成功失败都能用\n下期：世界模型·第3期\n同时呢呢在分"
+  },
+  {
+    "second": 1425,
+    "file": "frame-1425s.jpg",
+    "text": "25/25\n2022-06\n2023-01\n2024-02\n2024-11\n2025-06\nLeCun立场文\nI-JEPA\nV-JEPA\nDINO-WM\nV-JEPA2-AC\n六模块·JEPA\n表征目标>像素目标\ntube mask\n冻结特征+小预测器\n1B编码器+300M预测器\nMode-1/Mode-2\nEMA防坍缩\n学到运动\n够规划\n真机零样本\n这条线不变的东西：在表征空间预测\n编码器冻结，只训预测器\n目标是一张\n图，动作是搜出来的\n不要奖励，成功失败都能用\n下期：世界模型·第3期\n好以上就是本期内容"
+  }
+]

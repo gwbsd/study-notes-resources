@@ -1,0 +1,178 @@
+[
+  {
+    "page": 1,
+    "second": 15,
+    "first_sample": 5,
+    "last_sample": 25,
+    "file": "slide-01-0015s.jpg",
+    "text": "第21期：VLA入门（上）\n可lip\nVLA\nRT-2 (2023-07) →OpenVLA (2024-06) →tt0 (2024-10)\n我们把A从屏幕里带到我们身边"
+  },
+  {
+    "page": 2,
+    "second": 65,
+    "first_sample": 35,
+    "last_sample": 85,
+    "file": "slide-02-0065s.jpg",
+    "text": "2/23\n·00基础\nVISION.LANGUAGE·ACTION\nVLA任务定义\n输入观测，输出低层动作数值\n输入·图像（2-3路相机）\n输出·动作at\n目标关节角/末端位姿增量+夹爪开合\nVLA\n输入·语言指令\n执行\n\"fold the shirt\"\n控制器驱动电机→场景变化→拍下一帧\n输入·本体状态qt\n闭环：每一步重新拿观测、重新输出动作\n关节角向量（编码器读数）\n这个数字就代表着接下来我机器人\nn0·Fig.3相机画面"
+  },
+  {
+    "page": 3,
+    "second": 125,
+    "first_sample": 95,
+    "last_sample": 155,
+    "file": "slide-03-0125s.jpg",
+    "text": "3/23\n·00基础\nHARDWARE\n机械臂上有什么\nUR5e，6自由度\n关节x6\n6-DoF·每个关节一个电机+编码器\n名词\n含义\n数值形态\n腕部相机\n自由度DoF\n能独立转动的关节数，单臂6一\n6个角度\neye-in-hand\n·跟着手动\n7\n夹爪 gripper \n末端两指开合\n1个数，0-1之间\n夹爪\n本体状态\ngripper，开合度0-1\n关节编码器实际读数\nat，关节角向量\n动作\n发给控制器的目标位置\nat，与 at 同维\n控制频率Hz\n每秒发多少条动作\n50 H\n条\n底座·控制器\n接收目标关节角，驱动电机\n固定相机\n装在底座或支架，看全景\nRC\n里面现在抓的什么东西\nn0·Fig.5UR5e"
+  },
+  {
+    "page": 5,
+    "second": 255,
+    "first_sample": 225,
+    "last_sample": 275,
+    "file": "slide-05-0255s.jpg",
+    "text": "5\n23\n·00基础\nDATASET\n训练数据的格式\nepisode=一次完整演示=一串时间对齐的帧\nt（观测）\nt+1t+49\nt=1499\n每一帧的字段\nLeRobot落盘格式（openpi微调用）\nobservation.images\nbase/left_wrist/right_wrist\nmy_dataset/\n各224×224x3\ndata/chunk-000/\nobservation.state\nq_t\nepisode_000000.parquet\nstate·action·时间戳\naction\na_t\nvideos/chunk-000/\nlanguage_instruction\n\"foldtheshirt\"整杀episode同一句\nobservation.images.base/..mp4\n图像走视频\nobservation.images.wrist/..mp4\n训练时取一个样本\nmeta/\nobs\n=episode[t]\n单帧，无历史\ninfo.json\nfps·相机列表·字段shape\nchunk=episode[t：t+50].action未来50步作监督\nepisodes.jsonl\n每条长度与任务\nstats.json\nq01/q99归—仁\n它在派0里面并没有\nLeRobot·openpi examples"
+  },
+  {
+    "page": 6,
+    "second": 295,
+    "first_sample": 285,
+    "last_sample": 295,
+    "file": "slide-06-0295s.jpg",
+    "text": "6/23\n01RT-2·团队\nGOOGLEDEEPMIND.ROBOTICS\nGoogle DeepMind 机器人组\nRT-2之前的三步\nRT-2Fig.1·评测用的移动机械臂\n2022-04.SayCan\nLLM给技能打分，低层仍是单独训练的策略\n2022-12.RT-1\n35M参数、从零训练的transformer策略；13台机器人·17个月·办公室厨房\n作者50\n·按字母序\n2023-03.PaLM-E\nSergeL vine · Chelsea Finn\n562B具身多模态语言模型\nKarolHausman·BrianIchter\n2023-07.RT-2\n2024年离开Google，创办Physical\nVLM直接输出动作token（本期）\nIntelligence\n2023-10.0penX-Embodiment/RT-x\n21家机构·22种机器人·60个数据集·100万+条轨迹\n之后离开了Google创办了\nRT-2作者表·0XE2310.08864"
+  },
+  {
+    "page": 7,
+    "second": 355,
+    "first_sample": 325,
+    "last_sample": 365,
+    "file": "slide-07-0355s.jpg",
+    "text": "23\n01RT-2\nG00GLEDEEPMIND:2023-07:ARXIV2307.15818\nRT-2：动作当文本 token“vLA\"-词的起点\nFig.1·VLM直接输出动作token\nInternet-ScaleVQA+RobotActionData\nVision-Language-ActionModelsforRobotControl\nClosed-Loop\nRobot Control\nQ:What ishappening\nQ: What should the robot\ndo to <task>?A:.\nRT-2\nin the image?\nLarge Language Model\n000000\nAgrey donkey walks\ndown the street.\nPut the strawberry\nQ:Que puis-jefaire avec\nViT\ninto thecorrectbow\nces objets?\n45511441892567\nFaire cuire un gateau.\n△T=[0.1,-0.2.0]\nA:132114128525156\n△R=[10°, 25°-7°]\nPickthe\nQ:Whatshould therobot\nDe-Tokenize\ndo to<task>?\nRobot Action\n△Translation=[0.1,-0.2,0]\n△Rotation=[10°25；-7°]\nCo-Fine-Tune\nDeploy\nPickobje\n8个整数\n62%\n1-3Hz\n1步动作=terminate+△位置3+△旋转\nVSRT-132%\nPaLI-X55B·每步\n3+夹爪·每维256桶\n没见过的物体/背景/环境：平均成功率\n还有机器人数据混在\nRT-2.Fig.1·AppendixTable4"
+  },
+  {
+    "page": 8,
+    "second": 415,
+    "first_sample": 395,
+    "last_sample": 425,
+    "file": "slide-08-0415s.jpg",
+    "text": "020PENVLA·团队\nSTANFORD.UC BERKELEY.TRI.GOOGLE DEEPMIND.MIT:PI\nOpenVLA 团队\n三块现成的积木\nOpenVLAFig.3·WidowX·BridgeDataV2评测平台\n骨干·PrismaticVLMs·Stanford·2024-02\n开源VLM训练库；SigLIP+DINOv2+Llama2的组合来自它\n数据.0penX-Embodiment·2023-10\n21家机构·22种机器人·60个数据集；取单臂子集970k条\n配比，0cto·UCBerkeley·2024-05\n共同一作·Stanford\n数据混合权重直接沿用\nMooJinKim·KarlPertsch·\n2024-06·0penVLA（本期）\nSiddharthKaramcheti\n2025-02·OpenVLA-OFT，同一作者，LIBERO97%+\n资深作者：ChelseaFir\nDorsa Sadigh·Serg\nTedrake\n所以说这个工作基本就是\nOpenVLA作者表·Prismatic2402."
+  },
+  {
+    "page": 9,
+    "second": 465,
+    "first_sample": 435,
+    "last_sample": 495,
+    "file": "slide-09-0465s.jpg",
+    "text": "23\n020PENVLA\nSTANF0RD.BERKELEY.TRI:2024-06:ARXIV2406.09246\nOpenVLA：开源7B，同一范式\nSigLIP+DINOv2→Llama27B\nFig.2·图像+指令→自回归7个动作token\nOpenVLA\nActionDe-Tokenizer\n△x\nLlama 2 7B\n△Grip\n7D Robot\nInput Image\nAction\nMLPProjector\nLlama Tokenizer\n\"Put eggplant\nDinoV2\nSigLIP\nin bowl\"\nLanguageInstruction\n\"Whatshouldtherobotdoto{task}?A:\"\n970k条\n64xA100·14\n70.6%\nLoR\nOpenX-Embodiment真机轨迹\n天\nVS RT-2-X50.6%\nA100\n27个数据集\nBridgeDataV2·7B超过闭源\n量化7\n训练算力·约21，500A100小\n55B\n时\n最后结果他是在bridge平台上跑了70.6%\nOpenVLA"
+  },
+  {
+    "page": 10,
+    "second": 515,
+    "first_sample": 505,
+    "last_sample": 525,
+    "file": "slide-10-0515s.jpg",
+    "text": "10/23\n·03限制\nFROMnO.SEC.I/II.OPENVLA.SEC.6\n自回归离散动作的限制\nnO论文对RT-2/OpenVLA的分析\nOpenVLAFig.6·每秒动作数·各GPU\n01\n每次推理只出1步动作\n不支持actionchunk；凑50步要串行解码50×7=\n350个token\nbfloat16\n控制频率约6Hz（RTX4090)\n8bit\n02\n/sec\n4 bit\nOpenVLA作者自述：跑不了ALOHA这类50Hz系统\nActions/\n03\n256桶离散化，精度有上限\n连续动作被量化；轨迹抖动，精细任务弱\n04\n单张图、无本体状态、无历史\n1080Ti\n2080Ti\nA5000\nA100\n没有腕部相机输入\n一般像一些好的机械臂到\nn0·Sec.VI-A·OpenVLA·Sec.6"
+  },
+  {
+    "page": 11,
+    "second": 565,
+    "first_sample": 535,
+    "last_sample": 595,
+    "file": "slide-11-0565s.jpg",
+    "text": "11/23\n·04n0·团队\nPHYSICALINTELLIGENCE.SAN FRANCISCO\nPhysical Intelligence 2024-03 成立· 创始人来自 RT-2 团队 \nn0Fig.5·MobileFibocom双臂移动平台\n2024-03·成立·种子轮7000万美元\n2024-10·π0（本期）\n2024-11·A轮4亿美元，估值24亿\n2025-01.π0-FAST\n2025-02·开源openpi:π0/π0-FAST权重与训练代码\n2025-04.π0.5.2025-11·nπ0.6（下期）\n自采数据\n2025-11·B轮6亿美元，估值56亿\n1万+小时·7种构型\n2026-04.π0.7（下期）\n论文署名：公司+24\n5B，多模态上下文条件，零样本跨本体\n就融融了4亿美元\nπ0作者表·融资：TheRobotReport/Bloomb"
+  },
+  {
+    "page": 12,
+    "second": 625,
+    "first_sample": 605,
+    "last_sample": 645,
+    "file": "slide-12-0625s.jpg",
+    "text": "12/23\n·040\nPHYSICALINTELLIGENCE.2024-10:ARXIV2410.24164\nπO的出发点\n三个瓶颈，对应三个做法\nFig.2·目标任务：从烘干机取衣→运到桌边→逐件叠好，数分钟\n瓶颈2·架构\n瓶颈1·规模\n既吃异构数据，又表示高频、多\n瓶颈3·配方\n大规模预训练的收益，小规模看\n峰的连续动作\n预训练学广，后训练学精\n不到\n做法：PaliGemma3B+300Maction\n做法：700k步混合预训练→任务专属5一\n做法：自采1万+小时·7种构型·68类\nexpert，flowmatching一次出50步动作\n100+小时后训练\n任务，加OXE开源数据\n块\n→第16页\n→第13-14页\n→第15页\n你RTtwo你什么这个\n分析·多峰/flowmatching/注意\n22页\nπ0.Sec.I"
+  },
+  {
+    "page": 13,
+    "second": 675,
+    "first_sample": 655,
+    "last_sample": 685,
+    "file": "slide-13-0675s.jpg",
+    "text": "13/23\n04n0·数据①\nPRE-TRAININGMIXTURE\n数据·规模与构成\n一个训练样本=一个时间步（ot，At)\nFig.4·左：各平台数据量（时间步）·右：在混合里的权重\n3\nBimanual ARX\n5\nBimanual Agilex\n9.1\nUR5e\n34.2%\n10%\nBimanual Trossen\n51%\nOXE Magic Soup\n10%\nMobile Fibocom\n13.7%\nMobile Trossen\n10%\nBimanual UR5e\n13.7%16.3%\nFranka\n9.03亿\n1万+小时\n7种构型\n68类任务\n自采时间步：单臂1.06\n遥操作演示：50Hz\n单臂·双臂·移动双臂\n每类含几十种物体与行为\n亿+双臂7.97亿\n然后加起来有一万多个小时\nn0·Sec.V-A·Fig.4"
+  },
+  {
+    "page": 14,
+    "second": 715,
+    "first_sample": 695,
+    "last_sample": 735,
+    "file": "slide-14-0715s.jpg",
+    "text": "14/23\n04n0：数据②\nCOLLECTION.TASKS.WEIGHTING·CROSS-EMBODIMENT\n数据·采集、任务与配比\n人类遥操作演示，只保留成功的\nFig.5·7种构型，一个模型联合训练\n采集：人类遥操作\n操作员带着机器人做；录下画面+关节角+人的命令。action=\n人的命令，state=机器人反馈\nBimanual UR5e\nBimanual Trossen\nBimanual ARX\n任务定义·大类\n一个任务=“bussing\"这种含几十种碟子、杯子、垃圾的大类；68\n类是这个意义上的68类\nURSe\nFranka\nMobile Trossen\nMobile Fibocom\n配比·抑制过采样\n每个任务×机器人组合按n0.43加权，n为样本数；叠衣服这类\n构型\n相机\n状态维/动作维\n采得多的被压下去\nUR5e\n2\n7/7\n双臂UR5e·Trossen·ARX/AgileX\n跨本体对齐\nFranka\n状态/动作补零到18维；不足3路相机的机器人把空槽mask掉\n移动Trossen/ARX（非全向底盘）\n移动Fibocom（全向底盘）\n状态就是机器人的反馈\nn0·Sec.V-A·Sec.V-C·Fig.5"
+  },
+  {
+    "page": 15,
+    "second": 795,
+    "first_sample": 745,
+    "last_sample": 835,
+    "file": "slide-15-0795s.jpg",
+    "text": "15/23\n040\nARCHITECTURE\nπO架构\nPaliGemma3B+actionexpert300M=3.3B\nFig.3·0verview\nπdataset\n14DoF\nBimanual\nManipulators\npre-trained VLM\naction expert\nSigLIP （400M)+Gemma （2.6B)\n(300M)\n18DoF\nMobile\nInternet\nOXE\nManipulators\npre-training\nViT\nViT\nViT\n\"fold shirt\"\n7and8DoF\nqt\nnoise\nSingle Arm\nManipulators\nVLM权重·PaliGemma·预训练初始化\naction expert\naction expert·从零初始\n3张图→SigLIP，每张256token+指令token\nqt→1 token\n带噪动作aT·50toker\n所以我们可以理解成它\nn0.Fig.3·AppendixB"
+  },
+  {
+    "page": 16,
+    "second": 875,
+    "first_sample": 845,
+    "last_sample": 905,
+    "file": "slide-16-0875s.jpg",
+    "text": "16/23\n04n0·配方\nPRE-TRAINING→POST-TRAINING\n训练配方\n预训练学广，后训练学精\nFig.1·数据→预训练基座→三种用法\n预训练\n后训练\nπ cross-embodiment\nInternet-scale\npre-training\nOpen X-Embodiment Dataset\nZero-shot in-distribution tasks\nrobot dataset\n数据\n全部混合：自采+\n任务专属高质量数据，\nOXE，杂、覆盖广\n5-100+小时\nSpecialized post-training to\nTvision-language-action model\n步数\n700k（对照版160k)\n微调，步数未给出\ndifficult tasks\npre-trained VLM\naction\nexpert\n目标\n覆盖各种情形，学会从\n一致、流畅地完成目标\n错误恢复\n任务\n\"fold shirt\"\n产物\n基座，可直接提示\n任务模型\nHigh-quality post-training data\nEfficient post-training to\nunseen tasks\nhigh dexterity tasks\n用法①直接提示out-of-box\n预训练基座+一句指令→第21页\nunseen tasks\n用法②：微调到新任务\n1一10小时数据→第22页\n用法③·高层VLM出子命令（n0-H\n“bus the table” → “pick up tl\n最简单的有5个小时\nSayCan\nn0·Sec.V.Fig.1"
+  },
+  {
+    "page": 17,
+    "second": 945,
+    "first_sample": 915,
+    "last_sample": 975,
+    "file": "slide-17-0945s.jpg",
+    "text": "17/23\n04n0·特点1\nMULTIMODALITY\n动作分布是多峰的\nL2回归的最优解是条件均值\n演示A·上方绕过（50%）\nL2回归学到的东西\nargminf Ella -f(o)l2 = f*(o) =\nE[α|0]\nA、B的平均\n穿过碗\n当前位置\n盘子\n同一观测下有多个正确动作：抓手柄/抓杯身，先叠左\n袖/先叠右袖。平均值可能落在概率为零的地方。\n多峰性来自人类演示本身：多个遥\n也不同。数据越大越杂，越明显\n演示B·下方绕过（50%）\n它很有可能就陷入这\nn0.Sec.IV"
+  },
+  {
+    "page": 18,
+    "second": 995,
+    "first_sample": 985,
+    "last_sample": 995,
+    "file": "slide-18-0995s.jpg",
+    "text": "18/23\n04n0：特点2\nFLOW MATCHING\nFlow matching\n回归的是速度场，不是动作本身\n被去噪的对象是整块矩阵A∈R50×18：50步同时变清晰，共享同一个T\n训练·给真实动作块加噪\nT=0.0\nAt = t·A + (1 - t)·ε, ε ~ N(0, I)\n=0.1\nL = Ell v(A, ot) - (A - ε) II2\n推理·从噪声积分回动作，Euler10步\nA° ~ N(0, I), At+8 = AT + 8·v(A,\not)， 8=0.1\na49\n10次前向\nBet\n路径是直线，所以10步够（DDPM通常50一1000步）。训练目标仍是\nL2，稳定；输出分布可以任意多峰。\n出整块50步·成本10×，不是\n训练时\n50x\n0.999\n就是我去预测一个当前的速度场\nn0·Sec.IV.Appendix"
+  },
+  {
+    "page": 19,
+    "second": 1035,
+    "first_sample": 1005,
+    "last_sample": 1065,
+    "file": "slide-19-1035s.jpg",
+    "text": "19/23\n04n0·特点3\nBLOCKWISE CAUSALMASK\n三个块、两种注意力\n块内双向，块间只向前看\n块1·图像+语言·=800token·VLM权重\n块2·qt·1\n块3·带噪动作·50token·action\nPaliGemma预训练见过的模态\ntoken\nexpert\n本体状态\n每个积分步都在变\nquery↓·key→图文qt动作\n块1·图文\n动作动作·双向\n50个token互相看到→整条轨迹自洽（联合分布，不是50个\n块2·qt\n各自的边缘分布）\n块3·动作aT\n动作→图文+qt·单向\nconditioning:p(A|o)里的o\n图文x动作·qt动作\n前两块的表示不随A变化→K、V可以缓\n为什么因为伽马这个模型\nn0·Appendix B·Attention mas"
+  },
+  {
+    "page": 20,
+    "second": 1105,
+    "first_sample": 1075,
+    "last_sample": 1125,
+    "file": "slide-20-1105s.jpg",
+    "text": "20/23\n04n0：特点4\nKVCACHE:RTX4090\nKVcache与推理时延\n前缀算一次，动作token算十次\n模型部分\n耗时\n①图像编码\n图像编码\n14ms\nSigLIP×3张图\n观测（前缀）前向\n32 ms\n②前缀前向·只做1次\n图文800token+qt→存下每层的K、V\n动作前向×10步\n27 ms\n③积分10步·每步只算50个动作token\n合计 （机载）\n73 ms\n动作token的query读缓存的K、V+自己的K、V；前缀一次\n网络延迟 (离板)\n乘法都不做\n+13ms→86ms\n④输出\n0.5 s\n0.\nA1反归一化→去掉补零维→发给控制器\n50Hz机器人·执行前25\n20\n步后重推理\n后重\n我只要算后面50个动作的TOKEN\nn0.TableI·Append"
+  },
+  {
+    "page": 21,
+    "second": 1145,
+    "first_sample": 1135,
+    "last_sample": 1145,
+    "file": "slide-21-1145s.jpg",
+    "text": "21/23\n04n0：实验①\nOUT-OF-BOX：LANGUAGEFOLLOWING·真机·每任务1O次：RUBRIC部分分\n实验·直接提示与语言跟随\n预训练基座，不微调\nFig.7.直接提示·5个任务\nFig.9·语言跟随：-flat只给总任务·-Human人给子命令·-HL高层VLM给子命令\nDirect Prompting(Out-of-Box)\nπ0\nOpenVLA\nPerformance Across Tasks\nLanguage\nπo-Small\nTask\nπo-small-flat\nπo-Human\n1.0\nno（parity)\nOpenVLA（UR5e only）\nFollowing\nPerformance\nxo-small\nOcto\nπ0\nπo-Small-Human\nπo-HL\n1.0\n1.0\nπo-flat\nAverage Task Progress\n0.8\nLanguage Following Rate\n0.8\nAverage Task Progress\n0.8\n0.6\n0.6\n0.6\n0.4\n0.4\n0.4\n0.2\n0.2\n0.2\n0.0\n0.0\n0.0\nShirt Folding\nBussing Easy\nBussing Hard GroceryBagging\nToast\nBussing\nGrocery\nTable\nBussing\nGrocery\nTable\n(Bi-ARX)\n(UR5e)\n(UR5e)\n(UR5e)\n(Bi-Trossen)\nBagging\nSetting\nBagging\nSetting\n5/5任务领先\n子命令有交\n含只训l160k步的compute-parity版本\n同一批数据训的OpenVLA：Octo（柱状图无数\nn0得到人或VLM的\n值）\n不管是在\n的π0-small不涨\nn0.Fig.7.Fig.9"
+  },
+  {
+    "page": 22,
+    "second": 1155,
+    "first_sample": 1155,
+    "last_sample": 1155,
+    "file": "slide-22-1155s.jpg",
+    "text": "22/23\n04n0：实验②\nFINE-TUNING：预训练VS从零\n实验·后训练\n预训练过的n0与同架构从零训练\nFig.11·5个新任务·1/5/10小时微调数据·实线预训练，虚线从零\nFig.13·复杂多阶段任务\nDP\n★\nOpenVLA\n1.0\nFine-Tuning to Tasks Present in Pre-Training\n--πo（scratch）\nOcto\nACT\nPaper Towel Replacement\nItems in Drawer\n0.8\nAverage Task Progress\nAverage Across All Tasks\n(Bi-UR5e)\nAverage Task Progress\nAverage Task Progress\n(Franka)\n1.0\n1.0\n1.0\n0.6\n0.4\n0.5\n0.5\n0.5\n0.2\n00\nLaundry Folding\nTable Bussing\nMobile Laundry\nDryer Unloading\n0.0\n0.0\n0.0\n(B1-ARX)\n(UR5e)\n(Mob1le Fibocom)\n(Mobile Fibocom)\n5\n10\n5\n10\n10\nx（fine-tuned）\nmo(scratch)\nxo（out-of-box）\nFine-Tuning Data (Hours)\nFine-Tuning Data (Hours)\nFine-Tuning Data (Hours)\nFine-Tuning to Tasks Not Present in Pre-Training\nTowelFolding\nStack Bowls\nTupperware inMicrowave\n1.0\nAverage Task Progress\n(B1-ARX)\nAverage Task Progress\n(UR5e)\nAverage Task Progress\n(B1-ARX)\n1.0\n1.0\n1.0\nAverage Task Progress\n0.8\n0.6\n0.5\n0.5\n0.5\n0.4\n0.2\n0.0\n0.0\n0.0\n5\n10\n10\n10\n0°0\nBox Bu1lding\nTo-Go Box\nPacking Eggs\nFine-Tuning Data (Hours)\nFine-Tuning Data (Hours)\nFine-Tuning Data (Hours)\n(B1-Trossen)\n(B1-Ag1lex)\n(B1-Trossen)\n1 / 5 / 10 h\n预训练>从零\n50%满\n微调数据量：1小时已明显好于baseline\n常见，\n效果非常好\n完整配方在所有复杂任多\nn0·Fig.11.Fig.13"
+  },
+  {
+    "page": 23,
+    "second": 1195,
+    "first_sample": 1165,
+    "last_sample": 1215,
+    "file": "slide-23-1195s.jpg",
+    "text": "23/23\n2023-07\n2024-06\n2024-10\nRT-2\nOpenVLA\nO1\n动作当文本token·语义泛化\n开源7B·LoRA微调\nflowmatching·50步动作块·50\nHz\n下期：T0.5→T0.6→T0.7\n然后包括大规模的数据"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "second": 977,
+    "text": "维度对齐\nself.proj_in\n=nn.Linear(96,\n5376）#视频行\n96\n5376\nself.audio_proj_in\n=nn.Linear(32,\n5376)\n#音频行\nself.context_embedder =nn.Linear(5120，5376）#文本行\n32\n5376\n#只有文本多走2层：\n5120\n5376\ntext = self.token_refiner(text)\n#把「猜下一个词」的表示成「指导画画」的\n这些条件都对齐成5，376这个维度呢\n8 / 11"
+  },
+  {
+    "second": 1155,
+    "text": "拼在一起，值不值\n好处\n代价\n①加条件=改拼法，不改架构（两个ckpt结构相同就是证据）\n①序列长，attentionO(L²)，占算力80%\n②三模态50层互看→音画同步原生\n②文本行、条件行每步重新过50层\n③形态就是LLM→基建全白吃\n(Wan的文本算一次、步步复用；H3的每行跟着全序列\n变，存不下来)\n句话：拿算力换灵活性\n哲学就是用算力来换取灵活性\n11 / 11"
+  }
+]

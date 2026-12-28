@@ -1,0 +1,123 @@
+{
+  "document": "一口气看懂VLA学习笔记.html",
+  "sections": 15,
+  "self_test_questions": 14,
+  "images": [
+    {
+      "alt": "视频开头的版本演进主线",
+      "dimensions": [
+        1720,
+        1080
+      ],
+      "bytes": 188504
+    },
+    {
+      "alt": "图像、本体状态与动作的对应关系",
+      "dimensions": [
+        1720,
+        1080
+      ],
+      "bytes": 195409
+    },
+    {
+      "alt": "OpenVLA 的双视觉编码器和动作输出",
+      "dimensions": [
+        1720,
+        1080
+      ],
+      "bytes": 230716
+    },
+    {
+      "alt": "两条正确的绕障路线，其平均值可能穿过障碍物",
+      "dimensions": [
+        1720,
+        1080
+      ],
+      "bytes": 192882
+    },
+    {
+      "alt": "FAST 将动作曲线变换并压缩成 token",
+      "dimensions": [
+        1720,
+        1080
+      ],
+      "bytes": 221262
+    },
+    {
+      "alt": "π0.5 同一模型先生成子任务，再生成动作",
+      "dimensions": [
+        1720,
+        1080
+      ],
+      "bytes": 252908
+    },
+    {
+      "alt": "外卖骑手解释奖励、价值和优势",
+      "dimensions": [
+        1720,
+        1080
+      ],
+      "bytes": 274094
+    },
+    {
+      "alt": "优势标签插在子任务和动作之间，价值模型与策略分开",
+      "dimensions": [
+        1720,
+        1080
+      ],
+      "bytes": 281319
+    },
+    {
+      "alt": "MEM 的短期视频记忆与长期文字记忆",
+      "dimensions": [
+        1720,
+        1080
+      ],
+      "bytes": 237968
+    },
+    {
+      "alt": "π0.7 的训练样本：观测、子目标图、子任务和元数据",
+      "dimensions": [
+        1720,
+        1080
+      ],
+      "bytes": 231698
+    },
+    {
+      "alt": "从 π0 到 π0.7，输入条件逐步丰富",
+      "dimensions": [
+        1720,
+        1080
+      ],
+      "bytes": 217809
+    },
+    {
+      "alt": "π0.7 的 VLA、高层策略和世界模型",
+      "dimensions": [
+        1720,
+        1080
+      ],
+      "bytes": 231404
+    },
+    {
+      "alt": "世界模型给出叠衣服的子目标图",
+      "dimensions": [
+        1720,
+        1080
+      ],
+      "bytes": 245082
+    },
+    {
+      "alt": "一个通用模型与四个任务专用 RL 模型的比较",
+      "dimensions": [
+        1720,
+        1080
+      ],
+      "bytes": 246671
+    }
+  ],
+  "broken_links": [],
+  "duplicate_ids": false,
+  "remote_dependencies": [],
+  "browser_visual_check": "Not performed: in-app browser URL policy blocks file scheme."
+}

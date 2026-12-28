@@ -1,0 +1,254 @@
+[
+  {
+    "second": 5,
+    "text": "世界模型·第4期·2023→2026\nWorld\nAction Model\n视频模型不只是画出未来，它同时把动作一起生成出来。从UniPi讲到DreamZero\n和 LingBot-VA。\nBi-manual Mobile Manipulatin\n世界模型的一个最新形态"
+  },
+  {
+    "second": 50,
+    "text": "01什么是WAM·口径取自WM→WAM教程与DREAMZERO附录A\n世界模型、VLA、世界动作模型\n输入\n输出\n你能问它\n代表\n世界模型WM\n观测+动作\n未来观测\n「执行这个动作会怎样]\nDreamer·Cosmos·Ctrl-World\nVLA\n观测+指令\n动作\n「现在该怎么动]\nTt0.5·OpenVLA·GR00T\n世界动作模型\nDreamZero·LingBot-VA·Cosmos\n观测+指令\n未来观测+动作\n「你打算怎么做」\nWAM\nPolicy\n它是对未来世界的一个预测"
+  },
+  {
+    "second": 95,
+    "text": "01什么是WAM·口径取自WM→WAM教程与DREAMZERO附录A\n世界模型、VLA、世界动作模型\n输入\n输出\n你能问它\n代表\n世界模型WM\n观测+动作\n未来观测\n「执行这个动作会怎样]\nDreamer·Cosmos·Ctrl-World\nVLA\n观测+指令\n动作\n「现在该怎么动]\nTt0.5·OpenVLA·GR00T\n世界动作模型\nDreamZero·LingBot-VA·Cosmos\n观测+指令\n未来观测+动作\n「你打算怎么做」\nWAM\nPolicy\n运动条件下的世界长成什么样子"
+  },
+  {
+    "second": 140,
+    "text": "02这条线\n七篇论文，三年\n前四篇是铺垫，讲它们的想法；后三篇讲架构、训练、推理、数据、实验\n2023-02\n2023-12\n2024-12\n2025-04\n2026-01\n2026-02\n2026-07\nUniPi\nGR-1\nVPP\nUWM\nLingBot-VA\nDriamZero\nVA2.0\n文本生成一段视频\n视频预测当训练时\n不解码画面\n两个timestep\n蚂蚁·因果自回归\nNMUIA·14B\n从零原生预训练\n再翻译成动作\n的辅助损失\n只取一步特征\n一套权重四种用法\n持久记忆\n零样本做未见动作\nlatent action+MoE\n第一次把worldactionmodel这个词提出来"
+  },
+  {
+    "second": 185,
+    "text": "03铺垫·UNIPI·NEURIPS2023·MIT+GOOGLEDEEPMIND·论文图2\n先生成一段做完任务的视频，再把视频翻译成动作\nUniversalPolicy(UniPi)\nInverseDynamics\nTiling\nText\nRotate\nVideoDiffusion\nRobot Actions\nTemporal Super\nMove Joint =[△x,△y]\nResolution\nRotate=△w...\nInverseDynamics\n然后他就训了个这逆动力学"
+  },
+  {
+    "second": 230,
+    "text": "03铺垫·GR-1·ICLR2024·BYTEDANCE·论文图2\n视频预测只当训练时的辅助损失，推理时砍掉\nCALVINBenchmarkDataset\nInputs\nLearnable\nOutputs\n“move the door all\nTokens\nthe way to the right\"\nLanguage\nACT Token\nAction\ngrasp the blue\nblock in the drawer\n“push right the pink\n34dlerent\n///OBSToken\nImage\nblock\"\nmanipulation\ntasks..\nRobof State\nDeploy\nPre-train\nFine-tune\n>>>>>>\nCopy\nGR-1\nWeights\nGR-1\n>>>>>>\nDeploy\nLarge-ScaleVideoDataset\nRealRobotDataset\n\"C plcks the onions with her\nODDD\nleff hand\n“C odjusts the plonf in his\nhand'\n°C rubs on the stolr rall with\nput the broccoll\n10dllerent\nthe sponge\ntasks...\n然后他先用EGO4D去训了"
+  },
+  {
+    "second": 275,
+    "text": "10/51\n03铺垫·VPP·ICML2025·清华IIIS·论文图3\n连画面都不解码，只取去噪一步的中间特征\nHumanManipulation\nInternetRobot\nSelf-collected\nVideoFormer+DiTDiffusionPolicy\nAction\nDenoise\nTemporal-\nDiTBlock\nSpatial-\nattn\nattn\nFFN\nXN\nDiTBlock\nN\nTime\n\"placeorange\nCLIP\ntoblueplate.\"\nNoise\nPredictiveVisual\nPooling&\nRepresentations\nConcate\nTrainingTVPModelforManipulationDomain\nActionLearning\n它是发在ICML2025里面的"
+  },
+  {
+    "second": 320,
+    "text": "10/51\n03铺垫·VPP·ICML2025·清华IIS·论文图3\n连画面都不解码，只取去噪一步的中间特征\nHumanManipulation\nInternetRobot\nSelf-collected\nVideoFormer+DiTDiffusionPolicy\nAction\nDenoise\nW\nTemporal-\nDiTBlock\nSpatial-\nattn\nattn\nFFN\nXN\nDiTBlock\n×\nN\nTime\n\"placeorange\nCLIP\ntoblueplate.\"\nNoise\nPredictiveVisual\nPooling&\nRepresentations\nConcate\nTrainingTVPModelforManipulationDomain\nActionLearning\n对吧这是他当时的想法"
+  },
+  {
+    "second": 365,
+    "text": "03铺垫·UWM·RSS2025·华盛顿大学+丰田研究院·论文图2·左边训练，中间和右边是推理的两种用法\n动作第一次进到模型里面\nUnified World Model Training\nMarginal Inference(Policy)\nConditionalInference(InverseDynamics)\nEncoder\nEncoder\nDecoder\nUnpatchify\nDecoder\nDecoder\nUWM\nUWM\nUWM\nEncoder\nPatchify\nEncoder\nPatchify\nEncoder\nPatchify\nIization via\n那第二种就是这个inverseDynamic"
+  },
+  {
+    "second": 410,
+    "text": "03铺垫·UWM·论文图1·TIMESTEP就是「这个空填多满」\n两个旋钮，同一套权重切出四种用法\nForwardDynamics\nPolicy\nUnifiedWorldModel\np（o'|o,a)\np(alo)\nDiffusionTransformer\nInverse Dynamics\nVideoPrediction\np(alo,o)\n时候给不同的条件加的这个去噪量"
+  },
+  {
+    "second": 455,
+    "text": "04DREAMZERO·ARXIV摘要里出现“WORLDACTIONMODEL\"的论文数·2026-09-06抓取\nrWorldActionModel」这个词，是DreamZero起\n64\nDreamZero·2026-02-17\n第一个把这个词写进标题，并给它下了定义\n36\n06\n07\n2025\n2026\n「我们用WorldActionModel而不是VideoActionModel—\n一视频只是世界建模的一种方式，以后也\n可以是触觉、力反馈，或者学出来的隐表征。\nDreamZero相关工作一节·原话翻译\n一节正式的给这个啊"
+  },
+  {
+    "second": 500,
+    "text": "16\n04DREAMZERO·NVIDIAGEAR·2026-02-17·ARXIV2602.15922·论文图1\n14B的视频模型，零样本做训练里没有的动作\nDiverse,Non-repetitive Pretraining Data\nTask Diversity>\nRepetition\nDreamZero\nVideosLanguageProprio\nFruit Packir\nTable Buss\nWorld Action Model\nBimanual Arm\nHuman\nFuture Vide\nZero-shot Generalization to\nFew-shotAdaptation to\nUnseen Tasks in Unseen Environments\nNewEmbodiment\n可乐放到Taylorswift那边去对吧"
+  },
+  {
+    "second": 545,
+    "text": "04DREAMZERO·NVIDIAGEAR·2026-02-17·ARXIV2602.15922·论文图1\n14B的视频模型，零样本做训练里没有的动作\nDiverse,Non-repetitive Pretraining Data\nTask Diversity>\nRepetition\nDreamZero\nVideos Language Proprio\nFruit Packir\nTable Bus\nWorld Action Model\nBimanual Arm\nHuman\nFuture Vide\nZero-shotGeneralization to\nFew-shotAdaptation to\nUnseen TasksinUnseen Environments\nNewEmbodiment\n视频模型在网上有几千万小时"
+  },
+  {
+    "second": 590,
+    "text": "04DREAMZERO·自绘·对应论文式1\n联合分布=视频预测×逆动力学\np（未来画面，动作\np(未来画面\np(动作\n|历史画面，指令，状态）\n|历史画面，指令）\n|历史画面+未来画面）\n视频预测\n—\n预训练时已经会了\n逆动力学一微调时真正要学的只有这个\nUniPi\n拆成两个模型、分开训一视频画错了，原样传给IDM，没有任何校验\nDreamZero\n一个模型端到端学同一个分解一视频和动作在同一次去噪里天然对齐\n换句话说：把「看着画面猜动作」这个病态问题，换成了「起点终点都给你，中间怎么动]\n第一项我做视频预测"
+  },
+  {
+    "second": 635,
+    "text": "04DREAMZERO·自绘·对应论文式1\n联合分布=视频预测×逆动力学\np（未来画面，动作\np（未来画面\np(动作\n|历史画面，指令，状态）\n|历史画面，指令）\n|历史画面+未来画面）\n视频预测\n—\n预训练时已经会了\n逆动力学一微调时真正要学的只有这个\nUniPi\n拆成两个模型、分开训一视频画错了，原样传给IDM，没有任何校验\nDreamZero\n一个模型端到端学同一个分解一视频和动作在同一次去噪里天然对齐\n换句话说：把「看着画面猜动作」这个病态问题，换成了「起点终点都给你，中间怎么动」\n机器人本体大概长什么样"
+  },
+  {
+    "second": 680,
+    "text": "18/51\n04DREAMZERO·论文图4·骨干是WAN2.1-I2V-14B，只新增状态、动作两个编码器和一个动作解码器\n训练：一起加噪一起去噪·推理：真实画面回喂\nTraining:JointVideo-ActionFlowMatching\nInference:Closed-LoopRealWorldExecution\nJointVideo-ActionDiT\nJointVideo-ActionDiT\nVideo\nLatents\nPastframes\nFuture frames\n日\nCausal DiT\n日\nCausal DiT\nVAE\n日\n日\nBlocks\nVAE\nBlocks\nVAE\nEncoder\nEncoder\nDecoder\n日\nAction\nnoise\nJoint flow\nFuture action\nmatching\nchunk\nAction\n(Teacher forcing)\nRC\nRC\nRC\nAction\nEncoder\nKVCache\nDecoder\nnoise\n→Proprioception\nAsync real-world\nProprioception\nState/Text\nAutoregressive\nexecution\nLanguage\nEncoder\nflow sampling\nLanguage\nState/Text\n“Packup the fruits\nEncoder\ninto the bag*\n“Packupthe fruits\ninto the bag\nUpdatewithRealObservation\n然后同样放到这个dit里面"
+  },
+  {
+    "second": 725,
+    "text": "04DREAMZERO·论文图14·C=条件帧，\nZ=要预测的视频，Y=要预测的动作\n训练时喂真值，推理时C全部换成真实观测\nCo\nZ1\nY1\nC1\nZ2\nY2\nC2\nZ3\nY3\nCO\nZ1\nY1\nC1\nZ2\nY2\nC2\nZ3\nY3\nCO\n21\nZ2\nC\n72\nZ2\nZ3\nY2\nK3\n:self-attention\n:KV-cache\n(a) Attention mask (Training)\n(b)Attentionmask(Inference)\n这个attention模型还是因果的"
+  },
+  {
+    "second": 770,
+    "text": "04DREAMZERO·论文图14·C=条件帧，\nZ=要预测的视频，Y=要预测的动作\n训练时喂真值，推理时C全部换成真实观测\nCo\nZ1\nY1\nC1\nZ2\nY2\nC2\nZ3\nY3\nCO\nZ1\nY1\nC1\nZ2\nY2\nC2\nZ3\nY3\nCO\nZ1\n21\nZ2\nC\n72\nZ3\nY2\nK3\n:self-attention\n:KV-cache\n(a)Attentionmask(Training)\n(b)Attentionmask(Inference)\nmask也是一样"
+  },
+  {
+    "second": 815,
+    "text": "20/51\n04DREAMZERO·自绘·作者称这是WAM独有的优势\n纯视频生成治不好的毛病，闭环机器人白捡一个解药\n纯视频生成\n第1段\n第2段\n第3段\n第4段\n误差越滚越大\n一段接一段往下画\n从真首帧起\n基于第1段\n基于第2段\n已经崩了\n世界动作模型\n想象1.6秒\n执行动作块\n相机给一张真画面\n想象下1.6秒\n每1.6秒被现实校正一次\n想一段，执行一段\n动作从这里读\n写进KVcache\n机器人执行完一个动作块，相机就免费给一张真画面一把它塞进缓存，丢掉自己想象的那几帧。\n只有「既生成视频、又真的去控制机器人」的模型才做得到这一步。UniPi做不到，纯视频生成模型也做不到。\n这个就是一个呢误差累积的方法"
+  },
+  {
+    "second": 860,
+    "text": "04DREAMZERO·自绘·DROID配置：视频5FPS、动作15HZ、H=24\n走一遍：指令是「把马克笔放进杯子」\n机器人控制器\n执行第0块·1.6秒\n执行第1块·1.6秒\n执行第2块·1.6秒\n15Hz连续执行\n模型\n算第1块=0.6s\n算第2块=0.6s\n算第3块=0.6s\n每1.6秒醒一次\n约束不是「推理要多快]，而是「推理要在当前这一块用完之前算完]\n0.6秒<1.6秒，绰绰有余。\n第一次调用做三件事\n01\n02\n03\n看一眼现场\n从两团噪声一起去噪\n同一次前向吐出两个答案\n三个相机拼成一帧过VAE，什么都不预测，\n一团是未来画面的latent，一团是24步动作；\n「接下来画面会变成什么样」十「关节该怎么转」\n只把「笔在左、杯子在右」写进KVcache\n16步循环，靠缓存复用只真算8次\n所以两者天然一致\n在实际跑的时候是解耦的对吧"
+  },
+  {
+    "second": 905,
+    "text": "04DREAMZERO·自绘·DROID配置：视频5FPS、动作15HZ、H=24\n走一遍：指令是「把马克笔放进杯子」\n机器人控制器\n执行第0块·1.6秒\n执行第1块·1.6秒\n执行第2块·1.6秒\n15Hz连续执行\n模型\n算第1块=0.6s\n算第2块=0.6s\n算第3块=0.6s\n每1.6秒醒一次\n约束不是「推理要多快」，而是「推理要在当前这一块用完之前算完]\n0.6秒<1.6秒，绰绰有余。\n第一次调用做三件事\n01\n02\n03\n看一眼现场\n从两团噪声一起去噪\n同一次前向吐出两个答案\n三个相机拼成一帧过VAE，什么都不预测，\n一团是未来画面的latent，一团是24步动作；\n「接下来画面会变成什么样」十「关节该怎么转]\n只把「笔在左、杯子在右」写进KVcache\n16步循环，靠缓存复用只真算8次\n所以两者天然一致\n好那我们看一下在调用"
+  },
+  {
+    "second": 950,
+    "text": "04DREAMZERO·自绘·第二轮：手偏右了两厘米\n缓存里永远只有真实画面\n想象永远被丢掉\n上一轮模型想象的是\n这一刻发生了什么\n手精准对准了马克笔\n把现实写进记忆，而想象的那几帧从来没进过记忆\n现实是\n下一轮模型看到的历史是「手偏右两厘米]，\n手偏右了两厘米\n于是这一轮的想象变成：向左微调、张开夹爪、下降、闭合\n轮次\nKVCACHE里有什么\n想象的那几帧\n两种情况\nt=0\n首帧 (真)\n丢\n会清空记忆\n丢\n缓存写满\n首帧（真）+真实帧1\n约6.6秒\n首帧+真实帧1+真实帧2\n丢\n指令被改了\n手上抓着什么全忘\n永远只有真实画面\n永远丢\n然后呢比如说1.6秒过去了呢"
+  },
+  {
+    "second": 995,
+    "text": "04DREAMZERO·自绘·第二轮：手偏右了两厘米\n缓存里永远只有真实画面\n想象永远被丢掉\n上一轮模型想象的是\n这一刻发生了什么\n手精准对准了马克笔\n把现实写进记忆，而想象的那几帧从来没进过记忆\n现实是\n下一轮模型看到的历史是「手偏右两厘米]，\n手偏右了两厘米\n于是这一轮的想象变成：向左微调、张开夹爪、下降、闭合\n轮次\nKVCACHE里有什么\n想象的那几帧\n两种情况\nt=0\n首帧 (真)\n丢\n会清空记忆\n丢\n缓存写满\n首帧（真）+真实帧1\n约6.6秒\n首帧+真实帧1+真实帧2\n丢\n指令被改了\n手上抓着什么全忘\n永远只有真实画面\n永远丢\n而真实的视频这个时候会再过一遍"
+  },
+  {
+    "second": 1040,
+    "text": "04DREAMZERO·论文表1·单卡朴素实现是5.7秒一块\n从5.7秒压到150毫秒\n做了什么\nH100×2\nGB200x2\n这一层解决的问题\n朴素实现\n1x\n1.1x\n16步去噪·14B·串行执行\nCFG并行\n1.9x\n1.8x\n条件和无条件分两张卡，单步-47%\nDiT caching\n5.5x\n5.4x\n相邻速度差不多就复用，16步→4步\n编译+CUDAGraphs\n8.9x\n10.9x\n去掉Python调度开销\ncuDNN注意力+调度上卡\n9.6x\n14.8x\n算子和调度器都搬到GPU\nNVFP4量化\n16.6x\nBlackwell独有\nDreamZero-Flash\n38x\n去噪从4步压到1步：7Hz\n一个dreamZeroFlash版本"
+  },
+  {
+    "second": 1085,
+    "text": "04DREAMZERO·论文图6·左：每段多长·右：每段几个子任务\n500小时，平均一段4.4分钟、42个子任务\nTotal:7,193 episodes\nTotal: 7,193 episodes\nMean: 4.4 min\nMean: 42.4 subtasks\nDuration (minutes)\n20\n25\n35\n40\n45\n50556065\n7075808590\n95100105110\nNumber of Subtasks\n采集了一个数据叫AGlbootG1"
+  },
+  {
+    "second": 1130,
+    "text": "26/51\n04DREAMZERO·自绘·采集流程见论文附录F\n长尾不是设计出来的，是机制长出来的\n01\n02\n03\n04\n一张打印的任务清单\n一段连做三个任务\n采满50段就下架\n被迫去提新任务\n遥操作员每天按区域领任务\n收拾桌子、擦桌面、整理调料，凑5分钟\n这个任务从清单上永久废除\n老任务不断消失，分布只能往外长\n22\n30.5万\n244\n个真实场景\n个子任务\n种技能\n家、餐厅、超市、咖啡店、办公室、仓库、酒店、零售店\n7,193段，每段平均42.4个\n尾巴上很多只有十几个样本\n对比一下：DROID、Bridge这些常规数据集是「一段轨迹=一个任务J，几十秒；这里是一段4.4分钟塞42个子任务。\n论文里面也说"
+  },
+  {
+    "second": 1175,
+    "text": "26/51\n04DREAMZERO·自绘·采集流程见论文附录F\n长尾不是设计出来的，是机制长出来的\n01\n02\n03\n04\n一张打印的任务清单\n一段连做三个任务\n采满50段就下架\n被迫去提新任务\n遥操作员每天按区域领任务\n收拾桌子、擦桌面、整理调料，凑5分钟\n这个任务从清单上永久废除\n老任务不断消失，分布只能往外长\n22\n30.5万\n244\n个真实场景\n个子任务\n种技能\n家、餐厅、超市、咖啡店、办公室、仓库、酒店、零售店\n7,193段，每段平均42.4个\n尾巴上很多只有十几个样本\n对比一下：DROID、Bridge这些常规数据集是「一段轨迹=一个任务]，几十秒；这里是一段4.4分钟塞42个子任务。\n呢而且老任务会不断的下架"
+  },
+  {
+    "second": 1220,
+    "text": "28/51\n04DREAMZERO·论文图8·评测点和采集点不在同一个城市：未见环境+未见物体·80次ROLLOUT\n同样的数据，从零训的VLA接近0\nAgiBot G1\nDROID-Franka\n(a) saubodseaessassns\n100-\n93.8\n82\n75\n80\n62.2\n69\n62\n60\n52.1\n48.4\n49.0\n42\n42\n40\n27.4\n22.7\n20-\n17.6\n8.4\n9.2\n4.7\n4.2\n0\n0\n。\n0.6\nYIIO.\n0\nPnP Easy\nPnP Hard\nContact-Rich\nAVG\nAVG\nAVG\n(Task Progress)\n(Task Progress)\n(Success Rate)\nGROOT N1.6 (Scratch)\nl. GROOT N1.6 (Pretrained)\nIo.s (Scratch)\nll Ifo.s (Pretrained)\nDreamZero (Scratch)\n全部都在不同的地方"
+  },
+  {
+    "second": 1265,
+    "text": "28/51\n04DREAMZERO·论文图8·评测点和采集点不在同一个城市：未见环境+未见物体·80次ROLLOUT\n同样的数据，从零训的VLA接近0\nAgiBot G1\nDROID-Franka\n100\n93.8\n82\n75\n80\n62.2\n69\n62\n60\n52.1\n48.4\n49.0\n42\n42\n40\n22.7\n20\n17.6\n8.4\n9.2\n4.7\n4.2\n0\n0\n0\n0.6\nO\nPnP Easy\nPnP Hard\nContact-Rich\nAVG\nAVG\nAVG\n(Task Progress)\n(Task Progress)\n(Success Rate)\nGROOT N1.6 (Scratch)\nGROOT N1.6 (Pretrained)\nIo.s (Scratch)\nl Ifo.s (Pretrained)\nDreamZero (Scratch)\n就是它真的像作者说的"
+  },
+  {
+    "second": 1310,
+    "text": "04DREAMZERO·论文表2·9个未见任务·作者自己称这是EARLYSIGNAL\n12 分钟人类第一视角视频，值16 个点\n54.3\n55.4%\n38.3%\n%\n+12分钟人类第一视角视频\n+20分钟另一台机器人的视频\n基线·什么都不加\n72段，1:1混合继续训1万步\n同样只有72段\n这些数据只用视频损失，一个动作标签都没有一而人类视频比机器人数据多好几\n个数量级\n啊关键在于对跨本体的那部分数据"
+  },
+  {
+    "second": 1355,
+    "text": "04DREAMZERO·论文表2·9个未见任务·作者自己称这是EARLYSIGNAL\n12分钟人类第一视角视频，值16个点\n54.3\n55.4%\n38.3%\n%\n+12分钟人类第一视角视频\n+20分钟另一台机器人的视频\n基线·什么都不加\n72段，1:1混合继续训1万步\n同样只有72段\n这些数据只用视频损失，一个动作标签都没有一而人类视频比机器人数据多好几\n个数量级"
+  },
+  {
+    "second": 1400,
+    "text": "05\nLingBot-VA\n呢他的问题呢"
+  },
+  {
+    "second": 1445,
+    "text": "34/51\n05LINGBOT-VA·蚂蚁ROBBYANT·2026-01-29·ARXIV2601.21998·论文图2\n一条序列：视频一帧、动作四个，交替往下写\nGeneratedVideo:[O,O,O4]\nAction:[A,As,A]\nGeneratedVideo:[Os，O。，O]\nAction: [As,As,A]\n7\n1.25\n-3.1\n1.0\n-2.2\n0.2\nLanguage Model\nVideo Model\nAction Model\nVideo Model\nAction Model\nDC\n\"Unpack delivery\"\n1.7\n1.25\n3.1\nTask Prompt\nInitial\nObservation:[O2，Os,Oa]\nAction:[A,As,A]\nObservation:[Os,O,O]\nObservation:01"
+  },
+  {
+    "second": 1490,
+    "text": "34/51\n05LINGBOT-VA·蚂蚁ROBBYANT·2026-01-29·ARXIV2601.21998·论文图2\n一条序列：视频一帧、动作四个，交替往下写\nGenerated Video:[O，Os，O]\nAction:[A,As,A]\nGenerated Video:[Os，O，O]\nAction:[As,As,A>]\n1.25\n1.0\n2.2\n0.2\nLanguage Model\nVideo Model\nAction Model\nVideo Model\nAction Model\n\"Unpackdelivery”\n1.7\n1.25\n3.1)\nTask Prompt\nInitial\nObservation:[O2，Os,0]\nAction:[A2,As,A]\nObservation:[Os，O，O]\nObservation:01\n同时动作模型会输出相应的动作"
+  },
+  {
+    "second": 1535,
+    "text": "35/51\n05LINGBOT-VA·自绘·维度取自论文3.3节\n在一个房间里开会，开完各回各的办公室\n视频流·3072维·5B\n动作流·768维·350M\n各自的LayerNorm\n各自的LayerNorm\n各自的QKV投影\n各自的QKV投影\n为什么动作流\n只要四分之一宽：\n联合自注意\n一唯一共享的地方\n动作的分布本来\n动作先投影到3072维进来开会，视频看得见动作，动作看得见未来画面\n就比画面简单得多\n各自的FFN\n各自的FFN\n输出未来画面的latent\n输出30维动作\n呢可能有一部分的算力和容量就要"
+  },
+  {
+    "second": 1580,
+    "text": "36/51\n05LINGBOT-VA·论文图3·黄=视频，绿=动作，带（S）的是要预测的加噪目标\n块内双向并行，块与块之间严格因果\nw/Attention\nw/o Attention\nao1ao2aa22a\naa\n就是我的带噪的输出"
+  },
+  {
+    "second": 1625,
+    "text": "36/51\n05LINGBOT-VA·论文图3·黄=视频，绿=动作，带（S）的是要预测的加噪目标\n块内双向并行，块与块之间严格因果\nw/Attention\nw/oAttention\naaaaaaaa\n这个就是kvcache"
+  },
+  {
+    "second": 1670,
+    "text": "05LINGBOT-VA·论文图4·A/B是时间轴，B-1/B-2是同一时刻KVCACHE里有什么\n异步的代价：当下的真实画面还不存在\nA.Sync Paradigm\nB.Async Paradigm\nB-1.Naive Async\nB-2.FDM-groundedAsync\nKV Cache\nRobot\nKV Cache\nFDM\na-1\nZ\na,\n21+1\nExecute\nIdle\nExecute\nExecute\nExecute\nd+\nModel\na+1\nReal\nStale\na-1\n²+1\n+l\nobs\nprediction\nBlocking\nReal\nParallel\nUpdated\nobs\nprediction\ncompute\ncompute\n使用的是这个同步的方法"
+  },
+  {
+    "second": 1715,
+    "text": "05LINGBOT-VA·论文图4·A/B是时间轴，B-1/B-2是同一时刻KVCACHE里有什么\n异步的代价：当下的真实画面还不存在\nA.Sync Paradigm\nB.Async Paradigm\nB-1.Naive Async\nB-2.FDM-groundedAsync\nKV Cache\nRobot\nKV Cache\nFDM\na-1\na,\n21+1\nExecute\nIdle\nExecute\nExecute\nExecute\na-1\na+\nModel\na+1\nReal\nStale\n²4+1\nal,\n+l\n-7+1\nobs\nprediction\nBlocking\nReal\nParallel\nUpdated\nobs\nprediction\ncompute\ncompute\n所以说它就不得不想象一帧"
+  },
+  {
+    "second": 1760,
+    "text": "05LINGBOT-VA·论文图4·A/B是时间轴，B-1/B-2是同一时刻KVCACHE里有什么\n异步的代价：当下的真实画面还不存在\nA.Sync Paradigm\nB.Async Paradigm\nB-1.Naive Async\nB-2.FDM-groundedAsync\nKV Cache\nRobot\nKV Cache\nFDM\na-1\na,\nExecute\nIdle\nExecute\nExecute\nExecute\na-1\nd+\nModel\na+1\nReal\nStale\nZ\na-1\n²4+1\na,\n+l\nobs\nprediction\nBlocking\nReal\nParallel\nUpdated\nobs\nprediction\ncompute\ncompute\n然后拿到一个新的z加1ZT加一"
+  },
+  {
+    "second": 1805,
+    "text": "38/51\n05LINGBOT-VA·论文表3·ROBOTWIN2.0EASY\n填进去的那一帧从哪算来的，差52个点\n方案\n缓存里的画面来自\n全部任务\n长程任务\n同步·机器人干等\n只有真实观测\n92.9\n朴素异步\n上一轮的陈旧预测\n74.3\n32.9\n前向动力学接地的异步\n用最新真观测当场重算\n90.4\n85.6\n使用这个动力学接的一步"
+  },
+  {
+    "second": 1850,
+    "text": "39/51\n05LINGBOT-VA·论文图9·KVCACHE存的是整条历史，不是最近几帧\n擦盘子必须正好六下：100%对47%\nEvaluation Environments\nOurs\nTo.5\n100%\n100%\n100%\n80%\n60%\n47%\n50%\n40%\n20%\n0%\nWipe Plate (6 times)\nSearchBox\n就是前面说了那条序列一直往后涨"
+  },
+  {
+    "second": 1895,
+    "text": "05LINGBOT-VA·和DREAMZERO对着看\n一个往数据质量走，一个往数据规模走\nDREAMZERO\nLINGBOT-VA\n数据\n自采500小时\n聚合六个公开源+内部，约16,000小时\n本体\n两种本体分开预训练\n统一成30维动作，跨本体一起训\n动作表示\n相对关节位置\n绝对末端位姿一所以动作历史就是本体轨迹，能喂给视频预测\n记忆\n6.6秒\nKVcache存整条历史\n主场\n真机零样本做未见动作\nbenchmark屠榜·50条演示换新平台·RoboTwin92.9/LIBERO98.5\n推理显存\n45GB起，要7Hz得两块GB200\n约24GB，单张4090能跑\n采了500个小时的数据对吧"
+  },
+  {
+    "second": 1940,
+    "text": "06\nVA 2.0\n一下他的后续工作"
+  },
+  {
+    "second": 1985,
+    "text": "06VA2.0·LINGBOT-VA2.0·2026-07-09·ARXIV2607.08639·论文图2\n不再改装视频模型，从零原生预训练\n1.0\n-2.2\nFuture Tokens\nRobot Action\nMCP\nAutoregressive\nLanguage Model\nMoE\nVideo Model\nAction Model\nO\nt+1\nPlanner\nSemVAE\n个\npick up the pink\norganize the\nmarker from -\nitemsonthe desk\nTask\nTask\nImage\nHuman Video\nInstructions\nGoal\nObservation\nInstructions\n这个就是有子参数的模块"
+  },
+  {
+    "second": 2030,
+    "text": "06VA2.O·论文图3·左边蓝色是视觉TOKENIZER，右边绿色是LATENTACTION·这就是架构图里那个SEMVAE\n让没有标注的网络视频，也带上动作监督\nVisual Tokenizer\nLatentActionTokenizer\nEncoder\n(Inverse Dynamics)\nVisual Tokenizer\nLatentActionTokenizer\nDecoder\n(Forward Dynamics)\nInput Video\nLalign\nLrecon\nLfwd\nLcons\n然后呢我们重点看一下他这个"
+  },
+  {
+    "second": 2075,
+    "text": "06VA2.O·论文图3·左边蓝色是视觉TOKENIZER，右边绿色是LATENTACTION·这就是架构图里那个SEMVAE\n让没有标注的网络视频，也带上动作监督\nVisual Tokenizer\nLatentActionTokenizer\nEncoder\n(Inverse Dynamics)\nVisual Tokenizer\nLatentActionTokenizer\nDecoder\n(Forward Dynamics)\nInput Video\nLalign\nLrecon\nLfwd\nLcons\nvisionfoundationmodel这个特征越近越好"
+  },
+  {
+    "second": 2120,
+    "text": "43/54\n06VA2.O·论文图3·左边蓝色是视觉TOKENIZER，右边绿色是LATENTACTION·这就是架构图里那个SEMVAE\n让没有标注的网络视频，也带上动作监督\nVisual Tokenizer\nLatentActionTokenizer\nEncoder\n(InverseDynamics)\nVisual Tokenizer\nLatentActionTokenizer\nDecoder\n(Forward Dynamics)\nInput Video\nLalign\nLrecon\nLfwd\nLcons\n所以只能装这两帧"
+  },
+  {
+    "second": 2165,
+    "text": "06VA2.O·论文图3·左边蓝色是视觉TOKENIZER，右边绿色是LATENTACTION·这就是架构图里那个SEMVAE\n让没有标注的网络视频，也带上动作监督\nVisual Tokenizer\nLatentActionTokenizer\nEncoder\n(Inverse Dynamics)\nVisual Tokenizer\nLatentActionTokenizer\nDecoder\n(Forward Dynamics)\nInput Video\nLalign\nLrecon\nLfwd\nLcons\n并没有非常细粒度的action"
+  },
+  {
+    "second": 2210,
+    "text": "06VA2.O·论文图4·FMLOSS=FLOWMATCHING·蓝色那三块是训练时的辅助监督，推理时可拆可留\n只监督下一块，模型会抄外观\nFM Loss\nFM LoSS\nFM LoSS\nFM LosS\nMain Model\nMCPModule1\nMCPModule2\nMCP Module 3\nL=30\nTransformer\nTransformer\nTransformer\nL=20\nBlockx3\nBlockx3\nBlockx3\n（W)\nTransformer\nBlockx30\nL=12\nLinear Proj\nLinear Proj\nLinear Proj\nConcat\nConcat\nConcat\nEmbed\nEmbed\nEmbed\nNoisy Chunk\nNoisy Chunk\nNoisy Chunk\nNoisy Chunk\nClean Context\n(Current)\n(Next 1)\n(Next2）\n（Next3)\n就是强强制性因果"
+  },
+  {
+    "second": 2255,
+    "text": "06VA2.O·论文图4·FMLOSS=FLOWMATCHING·蓝色那三块是训练时的辅助监督，推理时可拆可留\n只监督下一块，模型会抄外观\nFM LoSS\nFM LoSS\nFM LoSS\nFM LosS\nMain Model\nMCP Module1\nMCP Module2\nMCP Module 3\nL=30\nTransformer\nTransformer\nTransformer\nL=20\nBlockx3\nBlockx3\nBlockx3\n（W)\nansformer\nckx30\nL=12\nLinear Proj\nLinear Proj\nLinear Proj\n=4\nConcat\nConcat\nConcat\nEmbed\nEmbed\nEmbed\nNoisy Chunk\nNoisy Chunk\nNoisy Chunk\nNoisy Chunk\nClean Context\n(Current)\n(Next1)\n(Next2)\n（Next3）\n而并不会学到很大的动力动力学"
+  },
+  {
+    "second": 2300,
+    "text": "06VA2.O·论文图4·FMLOSS=FLOWMATCHING·蓝色那三块是训练时的辅助监督，推理时可拆可留\n只监督下一块，模型会抄外观\nFM Loss\nFM LoSS\nFM LoSS\nFM LosS\nMain Model\nMCP Module1\nMCP Module2\nMCP Module 3\nL=30\nTransformer\nTransformer\nTransformer\nL=20\nBlockx3\nBlockx3\nBlockx3\nTransformer\n()\nBlockx30\nL=12\nLinear Proj\nLinear Proj\nLinear Proj\nConcat\nConcat\nConcat\nEmbed\nEmbed\nEmbed\nNoisy Chunk\nNoisy Chunk\nNoisy Chunk\nNoisy Chunk\nClean Context\n(Current)\n（Next1）\n(Next2)\n（Next3）\n第4层的这个隐隐的特征"
+  },
+  {
+    "second": 2345,
+    "text": "06VA2.O·论文图4·FMLOSS=FLOWMATCHING·蓝色那三块是训练时的辅助监督，推理时可拆可留\n只监督下一块，模型会抄外观\nFM Loss\nFM LosS\nFM LoSS\nFM LosS\nMain Model\nMCPModule1\nMCPModule2\nMCP Module 3\nL=30\nTransformer\nTransformer\nTransformer\nL=20\nBlockx3\nBlockx3\nBlockx3\nTransformer\nBlockx30\nL=12\nLinear Proj\nLinear Proj\nLinear Proj\nConcat\nConcat\nConcat\nEmbed\nEmbed\nEmbed\nNoisy Chunk\nNoisy Chunk\nNoisy Chunk\nNoisy Chunk\nCleanContext\n(Current)\n(Next1)\n(Next2）)\n（Next3）\n把参数独立化"
+  },
+  {
+    "second": 2390,
+    "text": "06VA2.0·论文图5·PLANNER输出是固定四个字段的JSON\nplanner在后台跑2Hz，和执行回路异步解耦\nTask Goal\nHigh-Level Planner\n(VLM)\nSub-Task Context\n(Instruction/Generation/Scene)\nObservation\nLow-LevelExecutor\n1.0\n-2.2\n(VA)\nRobot State\nRobot Action\n新的观测需要输入到"
+  },
+  {
+    "second": 2435,
+    "text": "46/54\n06VA2.0·论文DATARECIPE一节·自绘·三阶段课程→具身那一阶段有什么→三个特点\n人手的22个关节，压成一个夹爪开合度\n三阶段课程\n阶段一·通用文生图\n阶段二·通用文生视频\n阶段三·具身video-action适配\nLingBot-Video的图像语料\nLingBot-Video的视频语料\n下面这三块全在这一阶段\n机器人数据\n人类第一视角\nIn-context数据\nAgiBot·RoboMind ·InternData-A1\n数千小时·6.5万段·600+操作者\n5万+样本·5000+个任务\nOXE（含DROID)·UMI系列·RoboCOIN\n3000+个场景-任务组合\n拿机器人视频反过来生成人类视频\n+数千小时内部演示\n厨房·餐桌·梳妆台·办公桌·工具台\nVLM按语义保持和物理合理打分筛一遍\n三个特点\n01\n02\n03\n细粒度标注\n人手每帧标什么\n怎么对齐到机器人\n每条长轨迹切成原子动作片段，\n双手在世界坐标系下的\n两只手的6-DoF轨迹原样保留，\n每段用Qwen3.5-397B配一句语言提示\n6自由度根位姿+\n22维手指关节压成\n十一个全局任务指令\n每只手22个手指关节角\n左右各一个标量的夹爪开合度\n语料和图像语料分别去训的"
+  },
+  {
+    "second": 2480,
+    "text": "06VA2.0·论文DATARECIPE一节·自绘·三阶段课程→具身那一阶段有什么→三个特点\n人手的22个关节，压成一个夹爪开合度\n三阶段课程\n阶段一·通用文生图\n阶段二·通用文生视频\n阶段三·具身video-action适配\nLingBot-Video的图像语料\nLingBot-Video的视频语料\n下面这三块全在这一阶段\n机器人数据\n人类第一视角\nIn-context数据\nAgiBot·RoboMind ·InternData-A1\n数千小时·6.5万段·600+操作者\n5万+样本·5000+个任务\nOXE（含DROID)·UMI系列·RoboCOIN\n3000+个场景-任务组合\n拿机器人视频反过来生成人类视频\n+数千小时内部演示\n厨房·餐桌·梳妆台·办公桌·工具台\nVLM按语义保持和物理合理打分筛一遍\n三个特点\n01\n02\n03\n细粒度标注\n人手每帧标什么\n怎么对齐到机器人\n每条长轨迹切成原子动作片段，\n双手在世界坐标系下的\n两只手的6-DoF轨迹原样保留，\n每段用Qwen3.5-397B配一句语言提示\n6自由度根位姿+\n22维手指关节压成\n十一个全局任务指令\n每只手22个手指关节角\n左右各一个标量的夹爪开合度\n比如包括厨房呀餐桌呀"
+  },
+  {
+    "second": 2525,
+    "text": "46/\n06VA2.0·论文DATARECIPE一节·自绘·三阶段课程→具身那一阶段有什么→三个特点\n人手的22个关节，压成一个夹爪开合度\n三阶段课程\n阶段一·通用文生图\n阶段二·通用文生视频\n阶段三·具身video-action适配\nLingBot-Video的图像语料\nLingBot-Video的视频语料\n下面这三块全在这一阶段\n机器人数据\n人类第一视角\nIn-context数据\nAgiBot·RoboMind·InternData-A1\n数千小时·6.5万段·600+操作者\n5万+样本·5000+个任务\nOXE（含DROID)·UMI系列·RoboCOIN\n3000+个场景-任务组合\n拿机器人视频反过来生成人类视频\n+数千小时内部演示\n厨房·餐桌·梳妆台·办公桌·工具台\nVLM按语义保持和物理合理打分筛一遍\n三个特点\n01\n02\n03\n细粒度标注\n人手每帧标什么\n怎么对齐到机器人\n每条长轨迹切成原子动作片段，\n双手在世界坐标系下的\n两只手的6-DoF轨迹原样保留，\n每段用Qwen3.5-397B配一句语言提示\n6自由度根位姿+\n22维手指关节压成\n十一个全局任务指令\n每只手22个手指关节角\n左右各一个标量的夹爪开合度\n397B的一个呢caption模型"
+  },
+  {
+    "second": 2570,
+    "text": "06VA2.0·论文DATARECIPE一节·自绘·三阶段课程→具身那一阶段有什么→三个特点\n人手的22个关节，压成一个夹爪开合度\n三阶段课程\n阶段一·通用文生图\n阶段二·通用文生视频\n阶段三·具身video-action适配\nLingBot-Video的图像语料\nLingBot-Video的视频语料\n下面这三块全在这一阶段\n机器人数据\n人类第一视角\nIn-context数据\nAgiBot·RoboMind ·InternData-A1\n数千小时·6.5万段·600+操作者\n5万+样本·5000+个任务\nOXE（含DROID)·UMI系列·RoboCOIN\n3000+个场景-任务组合\n拿机器人视频反过来生成人类视频\n+数千小时内部演示\n厨房·餐桌·梳妆台·办公桌·工具台\nVLM按语义保持和物理合理打分筛一遍\n三个特点\n01\n02\n03\n细粒度标注\n人手每帧标什么\n怎么对齐到机器人\n每条长轨迹切成原子动作片段，\n双手在世界坐标系下的\n两只手的6-DoF轨迹原样保留，\n每段用Qwen3.5-397B配一句语言提示\n6自由度根位姿+\n22维手指关节压成\n十一个全局任务指令\n每只手22个手指关节角\n左右各一个标量的夹爪开合度\n六道符这个轨迹原样保留"
+  },
+  {
+    "second": 2615,
+    "text": "07悬案·FAST-WAM·2026-03·同骨干同配方的受控消融\n值钱的是训练时那个目标，推理时想不想象几乎不重\n变体\nROBOTWIN\nLIBERO\n延迟\n推理时完全不想象\n91.8\n97.6\n190 ms\n联合去噪（DreamZero那样）\n90.6\n98.5\n580ms\n先生成视频再反推（UniPi那样）\n91.3\n98.0\n810ms\n去掉训练时的视频目标\n83.8\n93.5\n190ms\nwordmodel的actionmodel的工作"
+  },
+  {
+    "second": 2660,
+    "text": "07悬案·FAST-WAM·2026-03·同骨干同配方的受控消融\n值钱的是训练时那个目标，推理时想不想象几乎不重\n变体\nROBOTWIN\nLIBERO\n延迟\n推理时完全不想象\n91.8\n97.6\n190 ms\n联合去噪（DreamZero那样）\n90.6\n98.5\n580ms\n先生成视频再反推（UniPi那样）\n91.3\n98.0\nms\n去掉训练时的视频目标\n83.8\n93.5\n190\nms\n但是它的延迟更高了对吧"
+  },
+  {
+    "second": 2705,
+    "text": "50/54\n07悬案·VPP论文图5·上排完整去噪30步，下排只去噪1步\n控制需要的是往哪动，不是长什么样\n\"Placethegraspedobjectinthedrawer.\"\n“Place the orange to blue plate.\"\nInput\nGroundTruth\n30StepsDenoisePrediction\n1StepDirectPrediction\n然后去提升延迟的"
+  },
+  {
+    "second": 2750,
+    "text": "09小结·同第6页\n回到这张图\n条件\n模型\n输出\n动作\nUniPi\n首帧+文本\n视频扩散模型\n一段未来视频\nIDM\n动作\n202302\n视频模型不知道动作；动作靠一个单独的小网络，从相邻两帧反推出来\nGR-1\n未来帧\n图+文本+状态\n一个Transformer\n202312\n动作\n两个头从同一个上下文并行读出、互相看不见；推理时把视频头整个砍掉，动作一点不变\nVPP\n首帧+文本\n视频模型·冻结\n中间特征·不解码\n动作头\n动作\n202412\n只去噪一步\n画面根本不画出来；策略直接在这团特征里读「手接下来要往哪走]，140毫秒\nUWM\n当前帧\n联合扩散\n未来帧\n动作\n202504\n+动作（可选））\n视频、动作各一个timestep\n动作第一次能\n可以问它「如果执行这个动作，画面会变成什么样]\nDreamZero\n真实历史画面\n视频生成骨干\n未来帧\n动作\nLingBot-VA\n+文本+状态\n视频和动作一起去噪\n2026\n动作是从想象出来的那几帧里读出来的，同一次前向；执行完再把真实画面写回去\n动作首先终于可以进训练了"
+  },
+  {
+    "second": 2795,
+    "text": "World Action Model\n想象在一个动作块之内是动作的来源，在块与块之间被现实取代；\n而它最大的价值，其实在训练的时候就已纠兑现了。\n可lip\n好这个就是wordactionmodel的讲解"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "title": "一个视频看懂VLN",
+  "author": "可lip",
+  "douyin_share_url": "https://v.douyin.com/pfcAKn1Ed6w/",
+  "douyin_url": "https://www.douyin.com/video/7698311923049237794",
+  "same_author_video": "https://www.bilibili.com/video/BV1enHV6QEaQ/",
+  "same_author_video_title": "机器人从此不迷茫！看懂VLN",
+  "duration_seconds": 3810,
+  "source_repository": "https://github.com/skJack/-lip-",
+  "repository_directory": "17-第39期-VLN视觉语言导航-R2R-NaVid-千问-高德-Mistral",
+  "retrieved_date": "2026-12-04",
+  "evidence": "Public author video sampled throughout; 56-page author deck and associated technical fact-check notes. Images are from the author-provided slide assets.",
+  "limitations": "Not a full audio transcription. Reference timestamps are verified sample positions in the Bilibili version, not exact chapter boundaries. Numerical and model-version claims preserve the author's published context."
+}

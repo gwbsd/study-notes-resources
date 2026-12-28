@@ -1,0 +1,28 @@
+{
+  "title": "强化学习进 VLA：π*0.6 让机器人越练越强",
+  "author": "可lip",
+  "source_url": "https://www.douyin.com/video/7684195639772663094",
+  "user_shared_url": "https://v.douyin.com/Eq6S-IdShdI/",
+  "duration_seconds": 1446.667,
+  "video_dimensions": [1656, 1080],
+  "review_date": "2026-11-25",
+  "full_frame_samples_reviewed": 53,
+  "subtitle_ocr_samples": 426,
+  "subtitle_sampling": "Every two seconds through 601s, then every six seconds through 1441s; consecutive duplicate OCR strings omitted.",
+  "method": "Reviewed the public video page, sampled original frames across the video, inspected key slides, and checked sampled subtitle OCR. OCR is evidence for the notes, not a verbatim transcript. Chapter starts are from the public page and approximate.",
+  "chapters": [
+    {"second": 0, "title": "引言"},
+    {"second": 28, "title": "π*0.6 的能力"},
+    {"second": 72, "title": "模仿学习的局限"},
+    {"second": 186, "title": "强化学习的概念"},
+    {"second": 550, "title": "RECAP 方法"},
+    {"second": 602, "title": "奖励定义"},
+    {"second": 682, "title": "价值函数训练"},
+    {"second": 847, "title": "优势计算与二值化"},
+    {"second": 990, "title": "策略训练"},
+    {"second": 1076, "title": "模型架构"},
+    {"second": 1161, "title": "完整训练过程"},
+    {"second": 1347, "title": "实验结果"},
+    {"second": 1417, "title": "结语"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "π0.5：机器人怎么进没见过的家干活｜VLA 入门",
+  "author": "可lip",
+  "source_url": "https://www.douyin.com/video/7683831263609867546",
+  "user_shared_url": "https://v.douyin.com/YSqv_Mt31gM/",
+  "duration_seconds": 1326.161,
+  "video_dimensions": [1656, 1080],
+  "review_date": "2026-11-25",
+  "method": "Checked the public video page and chapter index, sampled original frames, inspected key slides, and reviewed subtitle OCR sampled every two seconds. OCR may include slide text and is not a verbatim transcript.",
+  "chapters": [
+    {"second": 0, "title": "开始"},
+    {"second": 33, "title": "回顾"},
+    {"second": 119, "title": "π0-fast"},
+    {"second": 434, "title": "hi robot"},
+    {"second": 521, "title": "π0.5"},
+    {"second": 1174, "title": "实验"},
+    {"second": 1253, "title": "总结"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "一个视频看懂World Action Model",
+  "author": "可lip",
+  "source_url": "https://www.douyin.com/video/7688973227154017563",
+  "user_shared_url": "https://v.douyin.com/9mpLNuac7WM/",
+  "duration_seconds": 2802.3,
+  "video_dimensions": [1872, 1080],
+  "review_date": "2026-11-25",
+  "method": "Read the public video page and author's async-execution clarification, reviewed 63 full-frame samples at 45-second intervals and all six contact sheets, and reviewed subtitle OCR sampled every four seconds (694 records). OCR is not a verbatim transcript. Screenshots are from the supplied video.",
+  "page_chapters": [
+    {"second": 150, "title": "总览"},
+    {"second": 443, "title": "Dreamzero"},
+    {"second": 1385, "title": "LingBot-VA1"},
+    {"second": 1941, "title": "LingBot-VA2"},
+    {"second": 2717, "title": "总结"}
+  ],
+  "scope": "A recall-oriented account of the supplied video. Model configurations, dates and performance are attributed to the video, not independently verified against official papers. Added clarifications distinguish joint generation from guaranteed consistency, learned latent actions from robot commands, and latest observations from future chunk-boundary observations."
+}

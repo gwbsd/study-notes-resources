@@ -1,0 +1,12 @@
+{
+  "file": "机器人数据集学习笔记.html",
+  "sections": 16,
+  "images": 14,
+  "questions": 12,
+  "bytes": 2410646,
+  "static_checks": "passed: unique headings, valid navigation, decoded embedded images, disclosure structure, UTF-8",
+  "external_assets": 0,
+  "responsive_css": "Existing notebook stylesheet with 1080px and 600px breakpoints; tables scroll within their containers.",
+  "browser_visual_qa": "Not performed: browser URL policy prohibits file URLs. No workaround attempted.",
+  "evidence": "80 full-video sample frames, 18 targeted frames, and sampled visible subtitle OCR. Figures visually inspected from original frames and contact sheets."
+}

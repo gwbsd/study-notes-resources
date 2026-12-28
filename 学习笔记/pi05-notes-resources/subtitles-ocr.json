@@ -1,0 +1,2470 @@
+[
+  {
+    "second": 1,
+    "text": "大家好我是可ip"
+  },
+  {
+    "second": 3,
+    "text": "我们把这个VLA的三部曲讲完了"
+  },
+  {
+    "second": 5,
+    "text": "那么这期我们讲"
+  },
+  {
+    "second": 7,
+    "text": "第四个非常重要的模型"
+  },
+  {
+    "second": 11,
+    "text": "艺也是physicalinteligence这家公司估"
+  },
+  {
+    "second": 13,
+    "text": "在2025年4月的时候放出了论文"
+  },
+  {
+    "second": 15,
+    "text": "同样也是模型全部开源"
+  },
+  {
+    "second": 17,
+    "text": "到今天应该是非常重要的一个baselin"
+  },
+  {
+    "second": 19,
+    "text": "也是第一个可以实际放在"
+  },
+  {
+    "second": 23,
+    "text": "实际场景中使用的VLA模型"
+  },
+  {
+    "second": 25,
+    "text": "派0.5是非常有必要的"
+  },
+  {
+    "second": 27,
+    "text": "那咱们话不多说"
+  },
+  {
+    "second": 29,
+    "text": "就一起进入到VLA的第二期派0.5"
+  },
+  {
+    "second": 31,
+    "text": "首先我们花一分钟"
+  },
+  {
+    "second": 33,
+    "text": "时间回顾一下这个派0 见过的家里，只给一 64.n0.52504.16054"
+  },
+  {
+    "second": 35,
+    "text": "见过的家 呢它有比较重要的贡贡献有三条 64.π0.5250"
+  },
+  {
+    "second": 39,
+    "text": "见过的家里，只给一句 有93.000万个时间步 64.π0.52504.16054"
+  },
+  {
+    "second": 41,
+    "text": "见过的家里 也就是1方多小时的遥操数据 64n0.52504.16"
+  },
+  {
+    "second": 43,
+    "text": "见过的家里，只给一句高层指令，完成10一15分钟的厨房/卧室清理 54:10.52504.16054"
+  },
+  {
+    "second": 45,
+    "text": "见过的家里，只给一句 64.n0.52504.16054"
+  },
+  {
+    "second": 47,
+    "text": "见过的家里，只给一句高层指令，完成10一15分钟的厨房/卧室清理 54:10.52504.16054"
+  },
+  {
+    "second": 49,
+    "text": "个三三百兆参数的actionexpert 设见过的家里 厨房室清理 64:π0.52504.1"
+  },
+  {
+    "second": 51,
+    "text": "个三三百兆参数的actionexpert 见过的家里 厨房小室清理 64:π0.52504.1"
+  },
+  {
+    "second": 53,
+    "text": "步的 见过的家里， 用foW 层指今 matching来 完成 钟的威 64:π0.52504.160"
+  },
+  {
+    "second": 55,
+    "text": "见过的家里，只给一句高 而不是像以前那样 请理 64n0.52504.16054"
+  },
+  {
+    "second": 57,
+    "text": "的TOKENbyTOKEN的输出 见过的家里 64.n0.52504.16"
+  },
+  {
+    "second": 59,
+    "text": "见过的家里，只给 64:π0.52504.16054"
+  },
+  {
+    "second": 61,
+    "text": "见过的家 它首次采用了pretrain加后训练 15.分钟的厨 64.n0.5250"
+  },
+  {
+    "second": 63,
+    "text": "见过的家里， 的这个方式来做VLA的训练 64:π0.52504.160"
+  },
+  {
+    "second": 65,
+    "text": "见过的家里，只给一句高层 那么它的问题是 室清理 64.n0.52504.16054"
+  },
+  {
+    "second": 67,
+    "text": "见过的家里，只给 官所有的测评和训练数据 64.n0.52504.16054"
+  },
+  {
+    "second": 69,
+    "text": "见过的家里，只给 全是在相向的环境里做的 64:n0.52504.16054"
+  },
+  {
+    "second": 71,
+    "text": "见过的家里， 它并没有验证泛化性怎么样 64:n0.52504.160"
+  },
+  {
+    "second": 73,
+    "text": "见过的家里，只给一句高层指令 而直另外呢 卧室清理 64:n0.52504.16054"
+  },
+  {
+    "second": 75,
+    "text": "派灵的动作都是 些原子动作 见过的家里 钟的 64:π0.52504"
+  },
+  {
+    "second": 77,
+    "text": "见过的家 64.π0.525"
+  },
+  {
+    "second": 79,
+    "text": "见过的家里，只给一句 它的动作都相对简单 64:π0.52504.16054"
+  },
+  {
+    "second": 81,
+    "text": "而派0.5要做的这个事 见过的家里，只给一 64:π0.52504.16054"
+  },
+  {
+    "second": 83,
+    "text": "见过的家里，只给一句高 就是我给出 苟话 请理 64.n0.52504.16054"
+  },
+  {
+    "second": 85,
+    "text": "见过的 比如说你把这个房间给我打扫干净 64.π0.5"
+  },
+  {
+    "second": 87,
+    "text": "然后让机器人在 个训练的时候 见过的家 分钟 64.π0.525"
+  },
+  {
+    "second": 89,
+    "text": "完全没见过的家里或者环境里 见过的家里 64:π0.52504"
+  },
+  {
+    "second": 91,
+    "text": "就自动的可以把这个 见过的家里，只给一句 64:π0.52504.16054"
+  },
+  {
+    "second": 93,
+    "text": "见过的家里，只给一句高 士金金图 清理 64:π0.52504.16054"
+  },
+  {
+    "second": 95,
+    "text": "然后它的一次任务的时 见过的家里，只给 64.π0.52504.16054"
+  },
+  {
+    "second": 97,
+    "text": "长扩展到了1015分钟 见过的家里，只给一 64.π0.52504.16054"
+  },
+  {
+    "second": 99,
+    "text": "见过的家里，只给一仓 这个就是为什么派0.5 64.n0.52504.16054"
+  },
+  {
+    "second": 101,
+    "text": "见过的家里，只给一句 64:n0.52504.16054"
+  },
+  {
+    "second": 103,
+    "text": "那么在进入派0.5之前 HiRobot笔记 openpi RE"
+  },
+  {
+    "second": 105,
+    "text": "我们先讲两篇铺垫工作 HiRobot笔记 openpi R"
+  },
+  {
+    "second": 107,
+    "text": "因为两0.5两个关键的 HiRobot笔记 openpi REA"
+  },
+  {
+    "second": 109,
+    "text": "设计都是从这两篇来的 HiRobot笔记 ·openpi R"
+  },
+  {
+    "second": 111,
+    "text": "他们都是派公司在 HiRobot笔记·openpi README"
+  },
+  {
+    "second": 113,
+    "text": "2025年3月的时候发布的 HiRobot笔记 openp"
+  },
+  {
+    "second": 115,
+    "text": "一篇是这个1月的工作叫叽派灵fast HiRobot笔记"
+  },
+  {
+    "second": 117,
+    "text": "它解决的就是动作 HiRobot 笔记·openpi README"
+  },
+  {
+    "second": 119,
+    "text": "怎么变成离散的TOKEN HiRobot笔记 .openpi"
+  },
+  {
+    "second": 121,
+    "text": "才能让自回归的模型训得动 HiRobot笔记 op"
+  },
+  {
+    "second": 123,
+    "text": "然后另一篇就是2月的hirobot HiRobot笔记"
+  },
+  {
+    "second": 125,
+    "text": "它解决的就是一句复杂的 HiRobot笔记 openpi"
+  },
+  {
+    "second": 127,
+    "text": "指令怎么能拆成低层次 HiRobot笔记 ·openpi"
+  },
+  {
+    "second": 129,
+    "text": "就是低层次模型能听得懂的指令 HiRobot笔记"
+  },
+  {
+    "second": 131,
+    "text": "我们分别来看一看 HiRobot笔记·openpiREADME"
+  },
+  {
+    "second": 133,
+    "text": "首先这个派Faas团队也是派和 openpi README"
+  },
+  {
+    "second": 137,
+    "text": "UCBerkeley Stanford等等一起做的 openp"
+  },
+  {
+    "second": 139,
+    "text": "然后他要解决的问题就是呢 openpi README"
+  },
+  {
+    "second": 141,
+    "text": "然后他要解决的问题就是呢 每个 III 玩具实验·Fig"
+  },
+  {
+    "second": 143,
+    "text": "把生成还是回归到离散化 收，每个 III 玩具实验 Fig.1"
+  },
+  {
+    "second": 145,
+    "text": "就是TOKENbyTOKEN的那种生成 III 玩具实"
+  },
+  {
+    "second": 147,
+    "text": "因为这个action expert的 每个 III玩具实验 Fig.1"
+  },
+  {
+    "second": 149,
+    "text": "这种flowmatching的这种生成 III 玩具实验"
+  },
+  {
+    "second": 151,
+    "text": "它其实是有一定问题的 吸收，每个 III 玩具实验Fig.1右"
+  },
+  {
+    "second": 153,
+    "text": "比如说它的训练速度会很慢 每个 III 玩具实验·Fig"
+  },
+  {
+    "second": 155,
+    "text": "另外就是它的指令跟 被吸收，每个 III 玩具实验Fig.1右：关"
+  },
+  {
+    "second": 157,
+    "text": "里被吸收，每个 III玩具实验·Fig.1右：关节示例与桶编号为自算"
+  },
+  {
+    "second": 159,
+    "text": "解决的就是我还是TOKENbyTOKEN的"
+  },
+  {
+    "second": 161,
+    "text": "生成但是能不能比以前 吸收，每个 III 玩具实验 Fig.1右"
+  },
+  {
+    "second": 163,
+    "text": "生成的更快更好呢 里被吸收，每个 III 玩具实验·Fig.1右关节示"
+  },
+  {
+    "second": 165,
+    "text": "我们用一个具体的例子来说 每个 III 玩具实验：Fig 号为自算"
+  },
+  {
+    "second": 167,
+    "text": "比如说RT two和openVLA 每个 III 玩具实验·Fig.1"
+  },
+  {
+    "second": 169,
+    "text": "III 玩具实验"
+  },
+  {
+    "second": 173,
+    "text": "然后每一个维度把 里被吸收，每个 III玩具实验·Fig.1右·关节示"
+  },
+  {
+    "second": 175,
+    "text": "连续的数值变成256个桶 极收，每个 III 玩具实验 ·Fig.1右"
+  },
+  {
+    "second": 177,
+    "text": "然后数值落在哪个桶就是哪个TOKEN III 切"
+  },
+  {
+    "second": 179,
+    "text": "假设 一个关节从1秒内 被吸收，每个 III 玩具实验Fig.1右 为自算"
+  },
+  {
+    "second": 181,
+    "text": "从0.1平滑的转到0.3 被吸收，每个 III 玩具实验·Fig.1右关"
+  },
+  {
+    "second": 183,
+    "text": "那50个赫兹对吧 里被吸收，每个 III 玩具实验·Fig.1右·关节示例与"
+  },
+  {
+    "second": 185,
+    "text": "它1秒就有50步 里被吸收，每个 III 玩具实验·Fig.1右：关节示例与桶"
+  },
+  {
+    "second": 187,
+    "text": "那每一步只变0.004 里被吸收，每个 III玩具实验·Fig.1右·关节"
+  },
+  {
+    "second": 189,
+    "text": "其实它大概两个两个 被吸收，每个 III玩具实验·Fig.1右·关"
+  },
+  {
+    "second": 191,
+    "text": "被吸收，每个 III 玩具实验·Fig.1右：关"
+  },
+  {
+    "second": 193,
+    "text": "里被吸收，每个 III玩具实验·Fig.1右：关节示例与桶编号为自算"
+  },
+  {
+    "second": 195,
+    "text": "比如说就像这个例子举的 收，每个 III 玩具实验 Fig.1右"
+  },
+  {
+    "second": 197,
+    "text": "对吧有大量的相邻的TOKEN 每个 III 玩具实验：Fig"
+  },
+  {
+    "second": 199,
+    "text": "它其实是没有变化的 被吸收，每个 III 玩具实验·Fig.1右·关节"
+  },
+  {
+    "second": 201,
+    "text": "尤其是在五十赫兹这个量级上 每个 III 玩具实验"
+  },
+  {
+    "second": 203,
+    "text": "里被吸收，每个 III玩具实验·Fig.1右·关节示例与桶编号为自算"
+  },
+  {
+    "second": 205,
+    "text": "而自回归模型的损失大家都知道 III 玩具实验"
+  },
+  {
+    "second": 207,
+    "text": "TOKEN去预测下一个 被吸收，每个 III 玩具实验·Fig.1右：关"
+  },
+  {
+    "second": 209,
+    "text": "那如果你下一个TOKEN和上一个TOKE 卡例与桶编号"
+  },
+  {
+    "second": 211,
+    "text": "里被吸收，每个 III玩具实验：Fig.1右：关节示例与桶编号为自算"
+  },
+  {
+    "second": 213,
+    "text": "呢的概率相同的概率很高的话 海个 III 玩具实验"
+  },
+  {
+    "second": 215,
+    "text": "模型就会抄上一个TOKEN ，每个 III 玩具实验·Fig.1"
+  },
+  {
+    "second": 217,
+    "text": "损失就会很低 里被吸收，每个 III玩具实验·Fig.1右·关节示例与桶编"
+  },
+  {
+    "second": 219,
+    "text": "那这个位置就并不产生梯度 每个 III 玩具实验·Fig"
+  },
+  {
+    "second": 221,
+    "text": "所以真正带着运动信息的 收，每个 III 玩具实验 .Fig.1"
+  },
+  {
+    "second": 223,
+    "text": "这个TOKEN其实是非常少的 每个 III 玩具实验： Fig"
+  },
+  {
+    "second": 225,
+    "text": "那这样就让他的训练非常困难 每个 III 玩具实验"
+  },
+  {
+    "second": 227,
+    "text": "那所以fast怎么解决呢 皮吸收，每个 III 玩具实验·Fig.1右"
+  },
+  {
+    "second": 231,
+    "text": "它换了 一个TOKEN代表的东西 个 III 玩具实验 例与桶编号为"
+  },
+  {
+    "second": 233,
+    "text": "就是把它做这个频率的切分 每个 III 玩具实验：Fig"
+  },
+  {
+    "second": 235,
+    "text": "它对一垫 整段的这个50步 吸收，每个 III 玩具实验：Fig.1右 编号为自"
+  },
+  {
+    "second": 237,
+    "text": "里被吸收，每个 III玩具实验·Fig.1右·关节示例与桶编号为自算"
+  },
+  {
+    "second": 239,
+    "text": "然后把时域的这个50数 吸收，每个 III 玩具实验 Fig.1右"
+  },
+  {
+    "second": 241,
+    "text": "换成频率域的50个系数 吸收，每个 III 玩具实验 Fig.1右"
+  },
+  {
+    "second": 243,
+    "text": "他把这个动作按照低 被吸收，每个 III 玩具实验，Fig.1右·关节"
+  },
+  {
+    "second": 245,
+    "text": "从低频到高频排列排列一下 每个 III 玩具实验·Fig"
+  },
+  {
+    "second": 247,
+    "text": "然后越往后的这些其实 吸收，每个 III 玩具实验·Fig.1右"
+  },
+  {
+    "second": 249,
+    "text": "越是高频的那种细节 被吸收，每个 III 玩具实验Fig.1右关"
+  },
+  {
+    "second": 251,
+    "text": "然后他的做法基本就分五步 III:SeC.IV:Al"
+  },
+  {
+    "second": 253,
+    "text": "频车型本 29 呢第一步就是归一化 III.SeC.IV:Alg.1.Tab"
+  },
+  {
+    "second": 255,
+    "text": "频率型本允 29：收桌140 把每个动作 III.Sec.IV:Alg.1.TableI"
+  },
+  {
+    "second": 257,
+    "text": "呢把它映射到-1到1之间 III.SeC.IV·Alg.1"
+  },
+  {
+    "second": 259,
+    "text": "可频车型本 29：收桌 不同量纲的动作 III.Sec.IV.Alg.l.TableI"
+  },
+  {
+    "second": 261,
+    "text": "那第二步我们就做DCT变化 频车型本 III:SeC.IV·Al"
+  },
+  {
+    "second": 263,
+    "text": "29 就是离离散余弦变化 III.SeC.IV:Alg.1.Tab"
+  },
+  {
+    "second": 265,
+    "text": "把它从时域变到频域上 III:Sec.IV.Alg.1"
+  },
+  {
+    "second": 267,
+    "text": "把它从时域变到频域上 III.Sec.IV.Alg.1"
+  },
+  {
+    "second": 269,
+    "text": "可频幸型本元 29 收 呢这第三步是量化 III:SeC.IV.Alg.1.Table"
+  },
+  {
+    "second": 271,
+    "text": "给它乘一步一个缩放系数伽马 领车型本 III:SeC.IV"
+  },
+  {
+    "second": 273,
+    "text": "29 这样绝大多数高频的 III.SeC.IV:Alg.1.Tab"
+  },
+  {
+    "second": 275,
+    "text": "系数取整以后就变成0了 频车型本 III.Sec.IV.Alg.1"
+  },
+  {
+    "second": 277,
+    "text": "听整个系数矩阵就会变得比较稀疏 S:III Sec"
+  },
+  {
+    "second": 279,
+    "text": "频车型本光 其实真正的压缩就发生在这一步 III:SeC.IV"
+  },
+  {
+    "second": 281,
+    "text": "与频车型本元 29收桌140→28 III:Sec.IV·Alg.1.TableI"
+  },
+  {
+    "second": 283,
+    "text": "就是其实对于机器人这种运动来说 :III Sec"
+  },
+  {
+    "second": 285,
+    "text": "就是其实对于机器人这种运动来说 S:III Sec"
+  },
+  {
+    "second": 287,
+    "text": "29 高频的那些抖动往往 III.SeC.IV:Alg.1.Tab"
+  },
+  {
+    "second": 289,
+    "text": "都是一些机械噪声带来的 III.SeC.IV:Alg.1"
+  },
+  {
+    "second": 291,
+    "text": "频车型本 嗯把它去噪反而是有好处的 III:SeC.IV:Alg"
+  },
+  {
+    "second": 293,
+    "text": "我们就把整个这个展平 III:SeC.IV.Alg.1"
+  },
+  {
+    "second": 295,
+    "text": "频车型本 29：收桌 展成一整串整数 III:Sec.IV.Alg.1.TableI"
+  },
+  {
+    "second": 297,
+    "text": "然后顺序就是低频在前 频率型本 III.SeC.IV.Alg.1"
+  },
+  {
+    "second": 299,
+    "text": "可频车型本元 29：收桌140 中低频在中间 III.Sec.IV.Alg.1.TableI"
+  },
+  {
+    "second": 301,
+    "text": "然后高频在后面这样 29 III·SeC.IV:Alg.1.Tab"
+  },
+  {
+    "second": 303,
+    "text": "然后第五步我们对它做一个BPE III:SeC.IV"
+  },
+  {
+    "second": 305,
+    "text": "29 就是语言模型分词用 III.SeC.IV:Alg.1.Tab"
+  },
+  {
+    "second": 307,
+    "text": "的那个呢byte pair encoding 频车型本 III:SeC.IV"
+  },
+  {
+    "second": 309,
+    "text": "可频车型本元 29：收桌140 对吧然后就这 III.Sec.IV.Alg.l.TableI"
+  },
+  {
+    "second": 311,
+    "text": "还有反复出现的组合等等 频车型本 III.SeC.IV.Alg.1"
+  },
+  {
+    "second": 313,
+    "text": "29. BPE就可以把它们 收 III:Sec.IV:Alg.1.Table"
+  },
+  {
+    "second": 315,
+    "text": "合并成词表里的TOKEN III.SeC.IV.Alg.1"
+  },
+  {
+    "second": 317,
+    "text": "这个规定词表大小是1024 III:SeC.IV:Alg"
+  },
+  {
+    "second": 319,
+    "text": "频车型本 29：收桌 所以整个流程呢 IIISec.IV.Alg.l.TableI"
+  },
+  {
+    "second": 321,
+    "text": "可频车型本元 29：收桌140→28 一 个伽马 III.Sec.IV.Alg.1.TableI"
+  },
+  {
+    "second": 323,
+    "text": "它每一步都是可逆的 29 III.SeC.IVAlg.1.Tabl"
+  },
+  {
+    "second": 325,
+    "text": "所以预测出来的TOKEN 频率型本 III.Sec.IV.Alg.1"
+  },
+  {
+    "second": 327,
+    "text": "可以很快的解码成动作 III.SeC.IV:Alg.1"
+  },
+  {
+    "second": 329,
+    "text": "然后它的结果和代价呢 Fig.6·Fig.11 Se"
+  },
+  {
+    "second": 331,
+    "text": "首先同样的派领骨骨干 Fig.6·Fig.11 Sed"
+  },
+  {
+    "second": 333,
+    "text": "如果把动作头呵换成自回归加fast Fig.6"
+  },
+  {
+    "second": 337,
+    "text": "那二十赫兹的收桌子和 Fig.6·Fig.11 Se"
+  },
+  {
+    "second": 339,
+    "text": "五十赫兹的叠t恤这两个任务 Fig.6.Fig"
+  },
+  {
+    "second": 341,
+    "text": "用原原来那一堆分桶法 Fig.6.Fig.11. Se"
+  },
+  {
+    "second": 343,
+    "text": "训练出来的策略成功率接近0 Fig.6.Fig"
+  },
+  {
+    "second": 347,
+    "text": "但是用fast派fast这种方式训练 Fig.6"
+  },
+  {
+    "second": 349,
+    "text": "可以成功率提到百65%到85%左右 Fig.6"
+  },
+  {
+    "second": 353,
+    "text": "那第二条呢 Fig.6·Fig.11·Sec.VI-E·柱状图"
+  },
+  {
+    "second": 355,
+    "text": "用派0的全部预训练数据 Fig.6.Fig.11"
+  },
+  {
+    "second": 357,
+    "text": "它五个任务的平均表现 Fig.6.Fig.11. Sec"
+  },
+  {
+    "second": 359,
+    "text": "其实和flow版的派o是持平的 Fig.6·Fig"
+  },
+  {
+    "second": 361,
+    "text": "但是呢它训练用的GPU数少了5倍 Fig.6"
+  },
+  {
+    "second": 365,
+    "text": "代价就是它的推理更慢 Fig.6·Fig.11 Sed"
+  },
+  {
+    "second": 367,
+    "text": "因为它还是串行的 Fig.6.Fig.11·Sec.VI-E"
+  },
+  {
+    "second": 369,
+    "text": "这种TOKEN by TOKEN的生成 Fig.6"
+  },
+  {
+    "second": 371,
+    "text": "所以1秒的动作要串行的 Fig.6.Fig.11"
+  },
+  {
+    "second": 373,
+    "text": "一次性解码出呢三五十个TOKEN Fig.6.Fig"
+  },
+  {
+    "second": 375,
+    "text": "而且每 个TOKEN都要 一 Fig.6.Fig.11 S 值，为估"
+  },
+  {
+    "second": 377,
+    "text": "Fig.6Fig.11·Sec.VI-E：柱状图无数值，为估读"
+  },
+  {
+    "second": 379,
+    "text": "呢在14090上 Fig.6·Fig.11·Sec.VI-E·柱状"
+  },
+  {
+    "second": 381,
+    "text": "呢 厄一次要750毫秒 Fig.6.Fig.11·Sec.VI-E 图无数值"
+  },
+  {
+    "second": 383,
+    "text": "而flow版的派0只需要3亿参数 Fig.6. Fi"
+  },
+  {
+    "second": 385,
+    "text": "的action expert跑这个十步去找 Fig.6"
+  },
+  {
+    "second": 387,
+    "text": "大概在10毫秒左右 Fig.6.Fig.11.Sec.VI-"
+  },
+  {
+    "second": 389,
+    "text": "他们的推理速度差了7倍 Fig.6.Fig.11"
+  },
+  {
+    "second": 391,
+    "text": "所以呢看到这这两条路线 Fig.6.Fig.11"
+  },
+  {
+    "second": 393,
+    "text": "的优缺点我们就很清楚了 Fig.6·Fig.11"
+  },
+  {
+    "second": 395,
+    "text": "你离散TOKEN Fig.6·Fig.11·Sec.VI-E·柱"
+  },
+  {
+    "second": 397,
+    "text": "但是呢推理比较慢 Fig.6.Fig.11·Sec.VI-E"
+  },
+  {
+    "second": 399,
+    "text": "我用actionexpert那种flow的方式呢"
+  },
+  {
+    "second": 401,
+    "text": "推理很快 Fig.6·Fig.11·Sec.VI-E·柱状图无数"
+  },
+  {
+    "second": 403,
+    "text": "因为它一 步可以出50个 Fig.6.Fig.11. Se 值，为估"
+  },
+  {
+    "second": 405,
+    "text": "但是训练特别慢 Fig.6.Fig.11:Sec.VI-E"
+  },
+  {
+    "second": 407,
+    "text": "而且它的指令跟随度并不太好 Fig.6.Fig"
+  },
+  {
+    "second": 409,
+    "text": "所以派0.5的一个创新就是 Fig.6.Fig.11"
+  },
+  {
+    "second": 411,
+    "text": "我把这两头都拼起来 Fig.6.Fig.11.Sec.V"
+  },
+  {
+    "second": 413,
+    "text": "预训练这种大规模数据需要训 Fig.6"
+  },
+  {
+    "second": 417,
+    "text": "这种离散的fastTOKEN的形式 Fig.6"
+  },
+  {
+    "second": 421,
+    "text": "我再接这种flowexpert Fig.6.Fig.11"
+  },
+  {
+    "second": 423,
+    "text": "用少量数据精调 Fig.6.Fig.11·Sec.VI-E"
+  },
+  {
+    "second": 425,
+    "text": "这个我后面再展开 Fig.6.Fig.11·Sec.VI-E"
+  },
+  {
+    "second": 427,
+    "text": "大家介绍的前置工作 Fig.6.Fig.11·Sec.V"
+  },
+  {
+    "second": 429,
+    "text": "那第二个介绍的前置 者表:YAYRobot2403.12910"
+  },
+  {
+    "second": 431,
+    "text": "工作就是叫hirobottickhirobot 者表：YAY R"
+  },
+  {
+    "second": 433,
+    "text": "它也是派跟Stanford 者表·YAYRobot2403.12910"
+  },
+  {
+    "second": 435,
+    "text": "Berkeley一起做的 者表·YAYRobot2403.12910"
+  },
+  {
+    "second": 437,
+    "text": "发表在ICML2025上 者表·YAYRobot2403.12910"
+  },
+  {
+    "second": 439,
+    "text": "呢作者其实也都差不多 者表:YAYRobot2403.129"
+  },
+  {
+    "second": 441,
+    "text": "然后它它的系统就是呢两个模型 者表：YAYRo"
+  },
+  {
+    "second": 443,
+    "text": "都是30亿参数的伽马模型 者表：YAYRobot2403"
+  },
+  {
+    "second": 447,
+    "text": "然后高层输入是相机 者表:YAYRobot2403.12910"
+  },
+  {
+    "second": 449,
+    "text": "画面加上用户说的一句话 者表：YAYRobot2403"
+  },
+  {
+    "second": 451,
+    "text": "可以是一开始的一个任务 者表：YAYRobot2403."
+  },
+  {
+    "second": 453,
+    "text": "比如说给我做个素三明治 者表：YAYRobot2403"
+  },
+  {
+    "second": 455,
+    "text": "者表·YAYRobot2403.12910"
+  },
+  {
+    "second": 457,
+    "text": "比如说哎 者表:YAYRobot2403.12910"
+  },
+  {
+    "second": 459,
+    "text": "就是一些就是人可以 者表:YAYRobot2403.12910"
+  },
+  {
+    "second": 461,
+    "text": "听懂的高高质量的动作 者表·YAYRobot2403.129"
+  },
+  {
+    "second": 463,
+    "text": "然后所以高层的输出 者表·YAYRobot2403.12910"
+  },
+  {
+    "second": 465,
+    "text": "是一系列的原子指令 者表·YAYRobot2403.12910"
+  },
+  {
+    "second": 467,
+    "text": "比如说我跟他说 者表:YAYRobot2403.12910"
+  },
+  {
+    "second": 469,
+    "text": "你给我做个素三明治 者表:YAYRobot2403.12910"
+  },
+  {
+    "second": 471,
+    "text": "那这个时候他的输出就是 者表：YAYRobot2403"
+  },
+  {
+    "second": 473,
+    "text": "可能拿起一片生菜等等 者表:YAYRobot2403.1291"
+  },
+  {
+    "second": 475,
+    "text": "这些细粒度的动作 者表:YAYRobot2403.12910"
+  },
+  {
+    "second": 477,
+    "text": "啊这那这些细粒度的动作其实是给 者表： YAY"
+  },
+  {
+    "second": 479,
+    "text": "底层的这个VLA模型去执行的 者表：YAYRobot"
+  },
+  {
+    "second": 481,
+    "text": "底层的这个VLA模型去执行的 者表YAYRobot"
+  },
+  {
+    "second": 483,
+    "text": "直接执行这些细粒度的动作 者表：YAYRobot24"
+  },
+  {
+    "second": 485,
+    "text": "言这一侧 高层没见过动作，低层没 用户一开口立刻重跑 Whisper转文字 回话 所以然后在推理的时候呢 指令准确率 Sec.4.3:Appendix"
+  },
+  {
+    "second": 487,
+    "text": "言这一侧 高层没见过动作，低层没 用户一开口立刻重跑 Whisper转文字 回话 我们用户先说话转成文字 指令准确率 Sec.4.3:Appendix"
+  },
+  {
+    "second": 489,
+    "text": "言这一侧 高层没见过动作，低层没 用户二开口立刻重跑 Whisper转文字： 然后让那个高层的模型 回话 n 指令准确率 Sec.4.3·AppendixA"
+  },
+  {
+    "second": 491,
+    "text": "言这一侧 高层没见过动作，低层没 用户二开口立刻重跑 Whisper转文字：回话 先对它进行动作分解 syn指令准确率 Sec.4.3·AppendixA·Fig"
+  },
+  {
+    "second": 493,
+    "text": "言这一侧 高层没见过动作，低层没 用户一开口立刻重跑 Whisper转文字： 回话 对吧吐出指令和回话 syn指令准确率 Sec.4.3·AppendixA:Fig"
+  },
+  {
+    "second": 495,
+    "text": "言这一侧 高层没见过动作，低层没 用户一开口立刻重跑 Whisper 送给低层模型里面进行推理 转文字 ：回话 冷准确率 Sec.4.3:Appendi"
+  },
+  {
+    "second": 497,
+    "text": "言这一侧：高层没见过动作，低层没 用户一开口立刻重跑 然后执行 Whisper转文字 ：回话 经TTS D_syn指令准确率 Sec.4.3.AppendixA·Fig.3·Fig.7"
+  },
+  {
+    "second": 499,
+    "text": "言这一侧 高层没见过动作，低层没 然后它的问题就是呢 用户一开口立刻重跑 Whisper转文字 回话 syn指令准确率 Sec.4.3:AppendixA·Fig"
+  },
+  {
+    "second": 501,
+    "text": "言这一侧 高层没见过动作，低层没 用户二开口立刻重跑 Whisper转文字 然后它的问题就是呢 回话 syn指令准确率 Sec.4.3:AppendixA:Fig"
+  },
+  {
+    "second": 503,
+    "text": "言这一侧 高层没见过动作，低层没 用户一开口立刻重跑 Whisper转文字 回话 首先是高层没有记忆对吧 指令准确率 Sec.4.3:Appendix"
+  },
+  {
+    "second": 505,
+    "text": "言这一侧 高层没见过动作，低层没 用户一开口立刻重跑 Whisper转文字 叽第二就是高层和底层是分开训的 Sec.4.3"
+  },
+  {
+    "second": 507,
+    "text": "言这一侧 高层没见过动作，低层没 用户一开口立刻重跑 ：whisper转文字 回话 就是其实高层并不知道 n 指令准确率 Sec.4.3:AppendixA"
+  },
+  {
+    "second": 509,
+    "text": "言这一侧 高层没见过动作，低层没 用户一开口立刻重跑 Whisper转文字 ：回话 这个它输出的原子指令 n 指令准确率 Sec.4.3:AppendixA"
+  },
+  {
+    "second": 511,
+    "text": "言这一侧 高层没见过动作，低层没 用户一开口立刻重跑 whisper转文字：回话 底层到底能不能做 D_syn指令准确率 Sec.4.3:AppendixA:Fig.3"
+  },
+  {
+    "second": 513,
+    "text": "言这一侧：高层没见过动作，低层没 用户一开口立刻重跑 Whisper转文字：回话 这个都没法知道 D_syn指令准确率 Sec.4.3:AppendixA:Fig.3"
+  },
+  {
+    "second": 515,
+    "text": "言这一侧 高层没见过动作，低层没 用户一开口立刻重跑 Whisper转文字：回话 所以派0.5其实就是呢 syn 指令准确率 Sec.4.3·AppendixA"
+  },
+  {
+    "second": 517,
+    "text": "好以上就是一些前置的工作 的机器人和网页 IV-C·SeC.IV-D"
+  },
+  {
+    "second": 519,
+    "text": "接下来我们正式 的机器人和网页 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 521,
+    "text": "进入这个派0.5的介绍 的机器人和网页 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 523,
+    "text": "的机器人 和网页 我们同样从这个数据架构和 IV-C:SeC.IV-D"
+  },
+  {
+    "second": 525,
+    "text": "训练方式三点来介绍派0.5 的机器人和网页 IV-C:SeC.IV-D"
+  },
+  {
+    "second": 527,
+    "text": "首先从数据上啊 的机器人和网页 IV-C.Sec.IV-D.Fig.4"
+  },
+  {
+    "second": 529,
+    "text": "派0的数据只有一类 的机器人和网页 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 531,
+    "text": "的机器人和网页 而派0.5把数据预训练的 IV-C.Sec.IV-D.Fig"
+  },
+  {
+    "second": 535,
+    "text": "我们一类类看啊 的机器人和网页 IV-C.Sec.IV-D.Fig.4"
+  },
+  {
+    "second": 537,
+    "text": "第一类我们叫做mm 的机器人和网页 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 539,
+    "text": "就是使用这个移动机器人在 的机器人和网页 IV-C:SeC.IV-D"
+  },
+  {
+    "second": 541,
+    "text": "真实家庭里做家务的数据 的机器 人和网页 IV-C:SeC.IV-D.Fi"
+  },
+  {
+    "second": 543,
+    "text": "咆这个移动机器人 的机器人和网页 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 545,
+    "text": "的机器人和网页 就是就是大概长这样对吧 IV-C·SeC.IV-D·Fi"
+  },
+  {
+    "second": 547,
+    "text": "它是一个带轮子的 IV-E:Fig.5"
+  },
+  {
+    "second": 549,
+    "text": "然后有四个相机 IV-E.Fig.5"
+  },
+  {
+    "second": 551,
+    "text": "然后同时还有底盘 IV-E.Fig.5"
+  },
+  {
+    "second": 553,
+    "text": "IV-E.Fig.5"
+  },
+  {
+    "second": 555,
+    "text": "然后它是五十赫兹的一个 IV-E:Fig.5"
+  },
+  {
+    "second": 557,
+    "text": "非常厉害的双臂机器人 IV-E·Fig.5"
+  },
+  {
+    "second": 559,
+    "text": "它可以直接进你的家去做 IV-E·Fig.5"
+  },
+  {
+    "second": 561,
+    "text": "一些复杂的家务工作等等 IV-E:Fig.5"
+  },
+  {
+    "second": 563,
+    "text": "的机器人和网页 然后这类mm数据就是移动机器人 IV-C:Se"
+  },
+  {
+    "second": 565,
+    "text": "的机器人和网页 在真实家庭里面做家务的数据 IV-C.SeC.IV-D"
+  },
+  {
+    "second": 567,
+    "text": "的机器人和网页 IV-C·Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 569,
+    "text": "约100约约100个家庭 的机器人和网页 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 573,
+    "text": "的机器人和网页 任务直接对应的数据 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 575,
+    "text": "不过呢因为这个采集比较贵 的机 和网页 IV-C:SeC.IV-D"
+  },
+  {
+    "second": 577,
+    "text": "的机器人和网页 所以它只占了整个样本的2.4% IV-C.SeC.IV"
+  },
+  {
+    "second": 579,
+    "text": "的机器人和网页 IV-C.Sec.IV-D.Fig.4"
+  },
+  {
+    "second": 581,
+    "text": "的机器人和网页 就是单臂或者双臂的固定机械臂 IV-C:SeC.I"
+  },
+  {
+    "second": 583,
+    "text": "的机器人禾 在更多的家庭里面采的数据 和网页 IV-C.SeC.IV-D"
+  },
+  {
+    "second": 585,
+    "text": "的机器人和网页 因为这个固定臂的比 IV-C.Sec.IV-D.Fig.4"
+  },
+  {
+    "second": 587,
+    "text": "这种移动的平台好搬 的机器人和网页 IV-C.Sec.IV-D.Fig.4"
+  },
+  {
+    "second": 589,
+    "text": "的机器人和网页 所以它采集更加轻松 IV-C.Sec.IV-D.Fig.4"
+  },
+  {
+    "second": 591,
+    "text": "它能去的家庭更多 的机器人和网页 IV-C.Sec.IV-D.Fig.4"
+  },
+  {
+    "second": 593,
+    "text": "的机器人和网页 代价可能就是它能干 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 595,
+    "text": "的事儿稍微简单一些 的机器人和网页 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 597,
+    "text": "的机器人和网页 那第三类就叫做CE IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 599,
+    "text": "的机器人和网页 就是我在实验室里面 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 601,
+    "text": "的机器人和网页 叽采的跨本体的数据 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 603,
+    "text": "也就是跟派灵那一套差不多 的机器人 和网页 IV-C:SeC.IV-D"
+  },
+  {
+    "second": 605,
+    "text": "的机器人和网页 比如说加上了开源的OXE等等 IV-C.SeC.IV-D"
+  },
+  {
+    "second": 607,
+    "text": "的机器人和网页 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 609,
+    "text": "叠衣服这些 的机器人和网页 IV-C.Sec.IV-D.Fig.4"
+  },
+  {
+    "second": 611,
+    "text": "环境就是固定的实验室里面 的机器人 和网页 IV-C:SeC.IV-D"
+  },
+  {
+    "second": 613,
+    "text": "的桌面和家务场景不太一样 的机器人 和网页 IV-C:SeC.IV-D"
+  },
+  {
+    "second": 615,
+    "text": "的机器人和网页 那第四类数据就是 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 617,
+    "text": "叫HL 的机器人和网页 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 619,
+    "text": "的机器人和网页 它就是作者给前面三类 IV-C.Sec.IV-D.Fig.4"
+  },
+  {
+    "second": 621,
+    "text": "的机器人和网页 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 623,
+    "text": "粒度的标注了子任务文本 的机器人和网页 IV-C:SeC.IV-D.Fi"
+  },
+  {
+    "second": 625,
+    "text": "比如说一段这个清理卧室的数据 的机器人和网页 IV-C:SeC.I"
+  },
+  {
+    "second": 629,
+    "text": "的机器人和网页 它会给某一段就标成拿起枕头 IV-C:SeC.IV-D"
+  },
+  {
+    "second": 631,
+    "text": "然后标的时候会先标出这个 的机器人和网页 IV-C.SeC.IV-D"
+  },
+  {
+    "second": 633,
+    "text": "的机器 人和网页 画面里相关的物体检测框 IV-C·SeC.IV-D·Fi"
+  },
+  {
+    "second": 635,
+    "text": "然后再标子任务呢 的机器人和网页 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 637,
+    "text": "说自了这一步就是给前三类任务标 的机器人和网页 IV-C:Se"
+  },
+  {
+    "second": 639,
+    "text": "了更细粒度的叽这个文本文本标注 的机器人和网页 IV-C:Sec"
+  },
+  {
+    "second": 643,
+    "text": "还有bounding 的机器人和网页 box标注 IV-C.Sec.IV-D·Fig"
+  },
+  {
+    "second": 645,
+    "text": "的机器人和网页 那还有一类数据跟以前也不一样 IV-C.Sec."
+  },
+  {
+    "second": 647,
+    "text": "就是叫WD 的机器人和网页 IV-C.Sec.IV-D.Fig.4"
+  },
+  {
+    "second": 649,
+    "text": "的机器人和网页 它包含了大量的图片描述呀 IV-C:SeC.IV-D"
+  },
+  {
+    "second": 653,
+    "text": "还有物体检测 的机器人和网页 IV-C.Sec.IV-D.Fig.4"
+  },
+  {
+    "second": 655,
+    "text": "啊用的是一些公开数据集 的机器 人和网页 IV-C:SeC.IV-D.Fig"
+  },
+  {
+    "second": 657,
+    "text": "CocoVQAtwo等等这些公开数据集 的机器 和网页 IV-C"
+  },
+  {
+    "second": 661,
+    "text": "这里面没有任何机器人的动作 的机器人和网页 IV-C:Sec.IV-"
+  },
+  {
+    "second": 663,
+    "text": "训练的时候的泛化性 的机器人和网页 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 665,
+    "text": "然后后面还加了一类 的机器人和网页 IV-C.Sec.IV-D.Fig.4"
+  },
+  {
+    "second": 667,
+    "text": "就是这个V类 的机器人和网页 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 669,
+    "text": "的机器人 也就是用语言去摇操数数据 和网页 IV-C.SeC.IV-D"
+  },
+  {
+    "second": 671,
+    "text": "这个我们后面讲后 的机器人和网页 IV-C:Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 673,
+    "text": "的机器人和网页 IV-C:Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 675,
+    "text": "能放在一起训 的机器人和网页 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 677,
+    "text": "其实就是靠的它们被 的机器人和网页 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 679,
+    "text": "的机器人和网页 写成了同一种序列格式 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 681,
+    "text": "的机器人和网页 对吧比如说动作是TOKEN IV-C:SeC.IV-D"
+  },
+  {
+    "second": 683,
+    "text": "的机器人和网页 子任务的文本是TOKEN IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 685,
+    "text": "检测框的检测框的boundingbox也是 TOKEN IV-C.SeC.IV-D Fig.4"
+  },
+  {
+    "second": 687,
+    "text": "的机器人和网页 视觉问答的这些答案也是TOKEN IV-C:SeC"
+  },
+  {
+    "second": 691,
+    "text": "所以我们就可以把 的机器人和网页 IV-C.Sec.IV-D·Fig.4"
+  },
+  {
+    "second": 693,
+    "text": "的机器人和网页 然后直接送给这个VOLA模型去学习 IV-C"
+  },
+  {
+    "second": 697,
+    "text": "ken) 说说它的架构 IV-A:AppendixE·Fig.3"
+  },
+  {
+    "second": 699,
+    "text": "ken) 呢它的架构其实分成两阶段讲啊 IV-A:Append"
+  },
+  {
+    "second": 701,
+    "text": "ken) 第一阶段是预训练 IV-A:AppendixE·Fig.3"
+  },
+  {
+    "second": 703,
+    "text": "ken) 第二阶段是后训练和推理 IV-A:Appendix E"
+  },
+  {
+    "second": 705,
+    "text": "ken) 呢首先先说不变的吧 IV-A:AppendixE:Fig.3"
+  },
+  {
+    "second": 707,
+    "text": "ken) 就是它的模型尺寸和派0完全一样 IV-A:App"
+  },
+  {
+    "second": 709,
+    "text": "ken) token 古呢 IV-A·AppendixE·Fig.3"
+  },
+  {
+    "second": 711,
+    "text": "ken) 模型用的跟派0也完全一样 IV-A:AppendixE"
+  },
+  {
+    "second": 713,
+    "text": "ken) 都是用的这个伽马3B啊 IV-A·AppendixE·Fig"
+  },
+  {
+    "second": 715,
+    "text": "ken 包括那个引视觉encoder也是用的可li IV-A"
+  },
+  {
+    "second": 717,
+    "text": "ken) 然后action action expert IV-A:Appendix"
+  },
+  {
+    "second": 719,
+    "text": "ken) 就是flowmatching那个头 token IV-A:Appendix"
+  },
+  {
+    "second": 721,
+    "text": "ken) token IV-A:AppendixE:Fig.3"
+  },
+  {
+    "second": 723,
+    "text": "ken) 然后变的是它进出模型的东西 IV-A:Appendi"
+  },
+  {
+    "second": 725,
+    "text": "ken) 输入侧变了一个 IV-A:Appendix E.Fig.3"
+  },
+  {
+    "second": 727,
+    "text": "ken) 也就是表征当前机器人 IV-A:Appendix E.Fig"
+  },
+  {
+    "second": 729,
+    "text": "ken) 所在的状态的那个量 IV-A:AppendixE.Fig.3"
+  },
+  {
+    "second": 731,
+    "text": "ken) 在派0的时候是线性投影 IV-A:AppendixE· Fi"
+  },
+  {
+    "second": 733,
+    "text": "ken) 走的是actionexpert这个地方 IV-A:Append"
+  },
+  {
+    "second": 735,
+    "text": "ken) 就是它以前是放在这个里的 IV-A:Appendix"
+  },
+  {
+    "second": 737,
+    "text": "ken) 但是现在派0.5就把它全部 IV-A:AppendixE"
+  },
+  {
+    "second": 739,
+    "text": "ken) 离散化成了一个文本TOKEN IV-A:Appendix"
+  },
+  {
+    "second": 741,
+    "text": "ken) 然后把那个图像呀 IV-A:AppendixE·Fig.3"
+  },
+  {
+    "second": 743,
+    "text": "ken) 指令等等一起放在这个VLLM里面 IV-A:App"
+  },
+  {
+    "second": 747,
+    "text": "ken) 然后呢它的输出也变了 IV-A·Appendix E·Fig"
+  },
+  {
+    "second": 749,
+    "text": "ken) VLLM现在会输出文本 IV-A:AppendixE·Fig.3"
+  },
+  {
+    "second": 751,
+    "text": "ken) 因为它要做这个呢 IV-A·AppendixE·Fig.3"
+  },
+  {
+    "second": 753,
+    "text": "ken) 高层任务的原子化 IV-A:AppendixE:Fig.3"
+  },
+  {
+    "second": 755,
+    "text": "ken) 可以是子任务 IV-A·AppendixE:Fig.3"
+  },
+  {
+    "second": 757,
+    "text": "ken) 检测框等等 IV-A:AppendixE·Fig.3"
+  },
+  {
+    "second": 759,
+    "text": "ken) 第二就是VLLM还会输出像 IV-A:AppendixE"
+  },
+  {
+    "second": 761,
+    "text": "ken) fast那种离散的动作TOKEN IV-A:Appendix"
+  },
+  {
+    "second": 763,
+    "text": "ken) 时候其实是走的fast IV-A:AppendixE·Fig.3"
+  },
+  {
+    "second": 765,
+    "text": "ken) 派OFAST那条路 IV-A:AppendixE:Fig.3"
+  },
+  {
+    "second": 767,
+    "text": "的TOKEN也就是TOKENbyTOKEN输 Appenuix"
+  },
+  {
+    "second": 769,
+    "text": "所以而actionexpert的动作和派令一木 ker token IV"
+  },
+  {
+    "second": 771,
+    "text": "所以而actionexpert的动作和派令一 ker token IV"
+  },
+  {
+    "second": 773,
+    "text": "ken) 接50个带噪声的动作TOKEN IV-A:Appendix"
+  },
+  {
+    "second": 775,
+    "text": "ken) 但是这一步它是在后 IV-A:AppendixE·Fig.3"
+  },
+  {
+    "second": 777,
+    "text": "ken) token IV-A:Appendix E·Fig.3"
+  },
+  {
+    "second": 779,
+    "text": "ken) 变成了一个LLM范式的 IV-A·AppendixE·Fig"
+  },
+  {
+    "second": 781,
+    "text": "ken) 全部都TOKEN化的一个东西 IV-A:Appendix"
+  },
+  {
+    "second": 783,
+    "text": "ken) 然后我们可以逐项的对比一下 IV-A:Appendi"
+  },
+  {
+    "second": 785,
+    "text": "这个架构上呢派0.5和派0的区别 IV-A:Apper"
+  },
+  {
+    "second": 787,
+    "text": "这个架构上呢派0.5和派0的区别 IV-A·Apper"
+  },
+  {
+    "second": 789,
+    "text": "对吧首先骨干上完全相同 IV-A:AppendixE"
+  },
+  {
+    "second": 791,
+    "text": "呢第二就是actionexpert也完全相同 IV-A"
+  },
+  {
+    "second": 793,
+    "text": "只是呢action expert在派0.5 IV-A:Appendix"
+  },
+  {
+    "second": 797,
+    "text": "之后的本体状态在派0的 IV-A:AppendixE"
+  },
+  {
+    "second": 799,
+    "text": "时候它是放在expert那一路 IV-A:AppendixB E"
+  },
+  {
+    "second": 801,
+    "text": "时候它是放在expert那一路 IV-A:Appendix E"
+  },
+  {
+    "second": 803,
+    "text": "然后在派0.5的时候它是放在前面 IV-A:Appe"
+  },
+  {
+    "second": 805,
+    "text": "放在TOKEN的那个里面一起编码 IV-A:Appe"
+  },
+  {
+    "second": 807,
+    "text": "IV-A:AppendixE.Fig.17"
+  },
+  {
+    "second": 809,
+    "text": "也就是flowmatching的那个输出 IV-A:Appe"
+  },
+  {
+    "second": 811,
+    "text": "而派0.5呢 IV-A:AppendixE:Fig.17"
+  },
+  {
+    "second": 813,
+    "text": "它有不同种类的输出有文本 IV-A:AppendixE"
+  },
+  {
+    "second": 815,
+    "text": "呢包括了VQA呀框等等 IV-A·AppendixE·Fig."
+  },
+  {
+    "second": 817,
+    "text": "然后还有这个fastTOKEN的输出 IV-A:Appe"
+  },
+  {
+    "second": 819,
+    "text": "也可以表征机器人的动作 IV-A:AppendixE"
+  },
+  {
+    "second": 821,
+    "text": "第三类就是连续动作actionexpert IV-A"
+  },
+  {
+    "second": 823,
+    "text": "这个和之前是不变的 IV-A:AppendixE·Fig.17"
+  },
+  {
+    "second": 825,
+    "text": "然后还有一个如果你看代码的时候 IV-A:Ap"
+  },
+  {
+    "second": 827,
+    "text": "可以发现的细节就是它对于时间 IV-A:Append1"
+  },
+  {
+    "second": 831,
+    "text": "时间步的嵌入也不同 IV-A:AppendixE·Fig.17"
+  },
+  {
+    "second": 833,
+    "text": "IV-A:AppendixE·Fig.17"
+  },
+  {
+    "second": 835,
+    "text": "呵派0是直接拼进那个 IV-A:AppendixE.Fig.1"
+  },
+  {
+    "second": 837,
+    "text": "而派0.5它是有一个单独MLP把 IV-A:Append"
+  },
+  {
+    "second": 841,
+    "text": "这个时间t放在了Adaptivenorm里面 IV-A"
+  },
+  {
+    "second": 843,
+    "text": "然后直接去表征的 IV-A·AppendixE.Fig.17"
+  },
+  {
+    "second": 845,
+    "text": "它会注入到expert的每一层 IV-A:AppendixE"
+  },
+  {
+    "second": 847,
+    "text": "这个可能更像现在的flow IV-A:AppendixE"
+  },
+  {
+    "second": 849,
+    "text": "matching这些视频模型的做法 IV-A:AppendIx"
+  },
+  {
+    "second": 851,
+    "text": "我觉得也是借鉴了这种做法 IV-A·AppendixE"
+  },
+  {
+    "second": 853,
+    "text": "然后呵接下来说一下注意力 IV-A:AppendixE"
+  },
+  {
+    "second": 855,
+    "text": "他的注意力其实我们画 IV-A·AppendixE·Fig"
+  },
+  {
+    "second": 857,
+    "text": "了一张这个注意力图呢 IV-A·AppendixE·Fig"
+  },
+  {
+    "second": 859,
+    "text": "图像派0.5分成三块儿 IV-A·AppendixE·Fig.1"
+  },
+  {
+    "second": 861,
+    "text": "还有状态等等这些前缀 IV-A·Appendix E·Fig"
+  },
+  {
+    "second": 863,
+    "text": "TOKEN之间是双向的 IV-A·AppendixE·Fig.17"
+  },
+  {
+    "second": 865,
+    "text": "他们全可以互相看到 IV-A:AppendixE:Fig.17"
+  },
+  {
+    "second": 867,
+    "text": "然后呢fast这个TOKEN IV-A:Appendix E·Fic"
+  },
+  {
+    "second": 869,
+    "text": "它只可以看到权重 IV-A:Appendix E:Fig.17"
+  },
+  {
+    "second": 871,
+    "text": "而而它自己内部是因果的 IV-A:AppendixE"
+  },
+  {
+    "second": 873,
+    "text": "只能只能是nextTOKEN prediction IV-A"
+  },
+  {
+    "second": 875,
+    "text": "它只能看到前面的这个部分 IV-A:AppendixE"
+  },
+  {
+    "second": 877,
+    "text": "然后呢action expert的动作 IV-A:Appendix"
+  },
+  {
+    "second": 879,
+    "text": "它只能看到前缀 IV-A:AppendixE:Fig.17"
+  },
+  {
+    "second": 881,
+    "text": "也能互相看 IV-A:AppendixE:Fig.17"
+  },
+  {
+    "second": 883,
+    "text": "但是注意的这个actionaction IV-A:Appendi"
+  },
+  {
+    "second": 885,
+    "text": "expert不能看到fastaction IV-A:AppendixE"
+  },
+  {
+    "second": 887,
+    "text": "它就会它就会偷懒 IV-A:AppendixE:Fig.17"
+  },
+  {
+    "second": 889,
+    "text": "它就会偷学到 IV-A:AppendixE:Fig.17"
+  },
+  {
+    "second": 891,
+    "text": "fastTOKEN因为本质上啊 IV-A:Appendix"
+  },
+  {
+    "second": 893,
+    "text": "这个fast action TOKEN和action exper"
+  },
+  {
+    "second": 895,
+    "text": "两种表征的都是同一段动作序列 IV-A:Appenl"
+  },
+  {
+    "second": 897,
+    "text": "IV-A:AppendixE:Fig.17"
+  },
+  {
+    "second": 899,
+    "text": "我在后训练训这个actionexpert的时 IV"
+  },
+  {
+    "second": 901,
+    "text": "必须严格保证它不能 IV-A·AppendixE.Fig.17"
+  },
+  {
+    "second": 903,
+    "text": "看到这个fastactionT TOKEN IV-A:Appendix"
+  },
+  {
+    "second": 905,
+    "text": "不然它就会偷懒 IV-A·AppendixE.Fig.17"
+  },
+  {
+    "second": 907,
+    "text": "呢可以看到沿用了这个派0的做法 IV-A:AppeT"
+  },
+  {
+    "second": 911,
+    "text": "呵包括state呀等等 IV-A:AppendixE·Fig.17"
+  },
+  {
+    "second": 913,
+    "text": "这些其实训练的时候他 IV-A:Appendix E·Fig"
+  },
+  {
+    "second": 915,
+    "text": "都看不到这个结果层的 IV-A·Appendix E·Fig"
+  },
+  {
+    "second": 917,
+    "text": "就是看不到fastaction TOKEN和 IV-A:App"
+  },
+  {
+    "second": 919,
+    "text": "action expert的这些ToKEN IV-A:Appendi"
+  },
+  {
+    "second": 921,
+    "text": "也就是要保证那个伽马 IV-A·AppendixE·Fig"
+  },
+  {
+    "second": 923,
+    "text": "也就是要保证那个伽马 IV-A·AppendixE.Fig"
+  },
+  {
+    "second": 925,
+    "text": "因为呢伽马模型预训练 IV-A·AppendixE.Fig"
+  },
+  {
+    "second": 927,
+    "text": "它其实就是不知道这个 IV-A·AppendixE·Fig"
+  },
+  {
+    "second": 929,
+    "text": "它就是没见过这些 IV-A:AppendixE:Fig.17"
+  },
+  {
+    "second": 931,
+    "text": "如果你强行让它能看到的话 IV-A:Appendix E"
+  },
+  {
+    "second": 933,
+    "text": "其实反而会破坏这个训练的进度 IV-A:Appen"
+  },
+  {
+    "second": 935,
+    "text": "IV-A.Sec.IV-E.Fig.3"
+  },
+  {
+    "second": 937,
+    "text": "就是分两步 IV-A.Sec.IV-E.Fig.3"
+  },
+  {
+    "second": 939,
+    "text": "第一步就是高层先过一遍 IV-A:SeC.IV-E·Fi"
+  },
+  {
+    "second": 941,
+    "text": "就是模型用这个四路相机 IV-A:SeC.IV-E·Fi"
+  },
+  {
+    "second": 943,
+    "text": "加上总任务 IV-A:Sec.IV-E·Fig.3"
+  },
+  {
+    "second": 945,
+    "text": "像语言模型生成文字一样 IV-A:SeC.IV-E·Fic"
+  },
+  {
+    "second": 947,
+    "text": "自回归的采样出一步子任务 IV-A:SeC.IV-E"
+  },
+  {
+    "second": 949,
+    "text": "IV-A·Sec.IV-E·Fig.3"
+  },
+  {
+    "second": 951,
+    "text": "任务可能就是pickupthepillow IV-A:SeC"
+  },
+  {
+    "second": 953,
+    "text": "对吧把这个枕头拿起来 IV-A·Sec.IV-E·Fig.3"
+  },
+  {
+    "second": 955,
+    "text": "那第二步才进入到底层的执行 IV-A:SeC.IV-"
+  },
+  {
+    "second": 957,
+    "text": "这个时候模型会拿三路相机的画面 IV-A:Se"
+  },
+  {
+    "second": 961,
+    "text": "然后用actionexpert做这个10步的去"
+  },
+  {
+    "second": 965,
+    "text": "出一个50步的动作块 IV-A.SeC.IV-E·Fig.3"
+  },
+  {
+    "second": 967,
+    "text": "之后让这个机器人执行 IV-A.Sec.IV-E·Fig.3"
+  },
+  {
+    "second": 969,
+    "text": "我们再一步重来 IV-A:Sec.IV-E·Fig.3"
+  },
+  {
+    "second": 971,
+    "text": "注意动作只依赖于子任务 IV-A:SeC.IV-E·Fi"
+  },
+  {
+    "second": 973,
+    "text": "它不看总任务 IV-A.Sec.IV-E.Fig.3"
+  },
+  {
+    "second": 975,
+    "text": "底层并不需要理解这个清理 IV-A.SeC.IV-E"
+  },
+  {
+    "second": 977,
+    "text": "卧室这个任务到底是干嘛 IV-A.SeC.IV-E.Fi"
+  },
+  {
+    "second": 979,
+    "text": "它只要只需要理解拿起 IV-A.Sec.IV-E.Fig.3"
+  },
+  {
+    "second": 981,
+    "text": "枕头具体的动作就可以 IV-A·Sec.IV-E·Fig.3"
+  },
+  {
+    "second": 983,
+    "text": "所以和上期刚刚我们 IV-A·Sec.IV-E.Fig.3"
+  },
+  {
+    "second": 985,
+    "text": "差别其实就在模型的数量 IV-A:SeC.IV-E·Fi"
+  },
+  {
+    "second": 987,
+    "text": "就是hiRobot它把高层和 IV-A:SeC.IV-E·Fi"
+  },
+  {
+    "second": 989,
+    "text": "底层拆成两个模型来做呢 IV-A:SeC.IV-E·Fi"
+  },
+  {
+    "second": 993,
+    "text": "而派0.5其实是同一个模型 IV-A:SeC.IV-E"
+  },
+  {
+    "second": 995,
+    "text": "这样的话他们共享一套权重 IV-A:SeC.IV-E"
+  },
+  {
+    "second": 997,
+    "text": "其实模有助于模型对呢对于 IV-A:SeC.IV-E"
+  },
+  {
+    "second": 1001,
+    "text": "一个复杂任务的统一性的理解 IV-A:SeC.IV-E.Fig"
+  },
+  {
+    "second": 1003,
+    "text": "然后我们可以看一下 /-E：Fig.13：柱状图无数值"
+  },
+  {
+    "second": 1005,
+    "text": "他做法就是底层全部用派0.5 /-E:Fig.13 柱"
+  },
+  {
+    "second": 1009,
+    "text": "-E：Fig.13·柱状图无数值，"
+  },
+  {
+    "second": 1011,
+    "text": "然后模型自己出的 /-E：Fig.13·柱状图无数值，为估"
+  },
+  {
+    "second": 1013,
+    "text": "就是这个派0.5自己出的子任务 V-E.Fig.13"
+  },
+  {
+    "second": 1015,
+    "text": "它可以达到78%左右 /-E·Fig.13 3：柱状图无数值，"
+  },
+  {
+    "second": 1017,
+    "text": "而人类专家给出的这个子任务 /-E·Fig.13"
+  },
+  {
+    "second": 1019,
+    "text": "它只有63% -E：Fig.13·柱状图无数值，为估读"
+  },
+  {
+    "second": 1021,
+    "text": "然后用当时的GPT4做 /-E:Fig.13 3：柱状图无数值"
+  },
+  {
+    "second": 1023,
+    "text": "这个零样本做高层 V-EFig.13·柱状图无数值，为估"
+  },
+  {
+    "second": 1025,
+    "text": "它只有57%等等 /-E：Fig.13·柱状图无数值，为估读"
+  },
+  {
+    "second": 1027,
+    "text": "所以这也证明了这种呢他这种合并 /-E Fig"
+  },
+  {
+    "second": 1029,
+    "text": "就是高层和低层合并一个 -E·Fig.13·柱状图"
+  },
+  {
+    "second": 1033,
+    "text": "共用一个模型的一个好处 -E·Fig.13·柱状图"
+  },
+  {
+    "second": 1035,
+    "text": "讲一讲它的训练方式 IV-B·SeC.IV-C.SeC.IV-D"
+  },
+  {
+    "second": 1037,
+    "text": "分两段呢"
+  },
+  {
+    "second": 1039,
+    "text": "预训练阶段有28万步 IV-B·SeC.IV-C.SeC.IV-D"
+  },
+  {
+    "second": 1041,
+    "text": "这一阶段的所有输出都是TOKEN IV-B:SeC"
+  },
+  {
+    "second": 1043,
+    "text": "你不管是文本还是动作全部用TOKEN IV-B"
+  },
+  {
+    "second": 1045,
+    "text": "动作也用这种派fast的方式 IV-B:SeC.IV-C"
+  },
+  {
+    "second": 1047,
+    "text": "离散的变成TOKEN来预测 IV-B:SeC.IV-C"
+  },
+  {
+    "second": 1049,
+    "text": "损失函数它其实两项相加的 IV-B:Sec.IV-C"
+  },
+  {
+    "second": 1053,
+    "text": "第一项就是文本TOKEN的交叉熵 IV-B:SeC Sec.I"
+  },
+  {
+    "second": 1055,
+    "text": "啊第二项就是flowmatching的损失 IV-B"
+  },
+  {
+    "second": 1057,
+    "text": "然后它前面可以带"
+  },
+  {
+    "second": 1059,
+    "text": "然后在预训练的时候阿尔法等于0 IV-B:SeC"
+  },
+  {
+    "second": 1061,
+    "text": "也就是说flow那一项根本不参与训练 IV-B"
+  },
+  {
+    "second": 1065,
+    "text": "在训一个普通的VLLM IV-B·SeC.IV-C.SeC.IV-"
+  },
+  {
+    "second": 1067,
+    "text": "只是它的词表里面多 IV-B·SeC.IV-C.SeC.IV-D"
+  },
+  {
+    "second": 1069,
+    "text": "到后训练8万步的时候 IV-B:SeC.IV-C·SeC.IV"
+  },
+  {
+    "second": 1071,
+    "text": "这个时候会把actionexpert IV-B:SeC.IV-C"
+  },
+  {
+    "second": 1073,
+    "text": "这个随机初始化接上来 IV-B:SeC.IV-C·SeC.I"
+  },
+  {
+    "second": 1075,
+    "text": "这个时候阿尔法就会调成10 IV-B.SeC.IV-C"
+  },
+  {
+    "second": 1077,
+    "text": "然后交叉熵和flowmatching两项一起"
+  },
+  {
+    "second": 1081,
+    "text": "所以模型预测文本的能力保住了 IV-B.SeC."
+  },
+  {
+    "second": 1087,
+    "text": "它会换成mm和me里面最成功的 IV-B:SeC."
+  },
+  {
+    "second": 1091,
+    "text": "并且长度不超过闯值的这些 IV-B:SeC.IV-C"
+  },
+  {
+    "second": 1093,
+    "text": "呵细粒度标注的这个数据 IV-B:SeC.IV-C.SeC"
+  },
+  {
+    "second": 1095,
+    "text": "新增一类语言的遥操数据 IV-B:SeC.IV-C.Se"
+  },
+  {
+    "second": 1097,
+    "text": "并且去掉了实验室的那个CE数据 IV-B:SeC"
+  },
+  {
+    "second": 1101,
+    "text": "实验室样本里面做的 IV-B:SeC.IV-C.SeC.IV-D"
+  },
+  {
+    "second": 1103,
+    "text": "所以在后训练的时候 IV-B.SeC.IV-C·SeC.IV-D"
+  },
+  {
+    "second": 1105,
+    "text": "的数据去做后训练"
+  },
+  {
+    "second": 1107,
+    "text": "我我们可以看一下它的 V-D·AppendixC·Fig."
+  },
+  {
+    "second": 1109,
+    "text": "这个细粒度在真实家庭 /-D·AppendixC·Fig"
+  },
+  {
+    "second": 1111,
+    "text": "里面的派0.5和派0对比一下 /-D :Appendix"
+  },
+  {
+    "second": 1113,
+    "text": "我们可以看到它这个呢 V-D·AppendixC·Fig."
+  },
+  {
+    "second": 1115,
+    "text": "V-D·AppendixC·Fig.12·Fig.16·柱状图无数值，为估读"
+  },
+  {
+    "second": 1119,
+    "text": "比如说这dishesi inSlink这个任务吧 V-D"
+  },
+  {
+    "second": 1121,
+    "text": "完整体的派0.5可以达到93%左右 /-D Appe"
+  },
+  {
+    "second": 1125,
+    "text": "你派0只有18%和42%左右 /-D :Appendix"
+  },
+  {
+    "second": 1129,
+    "text": "那基本就是完不成 /-D·AppendixC·Fig.12"
+  },
+  {
+    "second": 1131,
+    "text": "但是也就是派0.5可以在实际 /-D Appendix"
+  },
+  {
+    "second": 1133,
+    "text": "-D Appendix"
+  },
+  {
+    "second": 1135,
+    "text": "在后训练的时候新增的一类数据 IV-D.Sec.V"
+  },
+  {
+    "second": 1137,
+    "text": "在后训练的时候新增的一类数据 IV-D·Sec.V"
+  },
+  {
+    "second": 1139,
+    "text": "它是一种新的这个监督方式 IV-D:SeC.V-E"
+  },
+  {
+    "second": 1141,
+    "text": "它的做法就是在已经训好 IV-D.Sec.V-E·Fig"
+  },
+  {
+    "second": 1143,
+    "text": "的底层策略的控制机器人 IV-D.Sec.V-E·Fig"
+  },
+  {
+    "second": 1145,
+    "text": "然后人不碰遥操的手柄 IV-D.Sec.V-E·Fig.4"
+  },
+  {
+    "second": 1147,
+    "text": "只是盯着这个场景 IV-D.Sec.V-E·Fig.4.Fig"
+  },
+  {
+    "second": 1149,
+    "text": "实时的下达子任务 IV-D.Sec.V-E·Fig.4.Fig"
+  },
+  {
+    "second": 1151,
+    "text": "比如说把杯子放进水槽这个任务 IV-D.SeC.V"
+  },
+  {
+    "second": 1153,
+    "text": "那机器人做完这一条再给下一条 IV-D.SeC."
+  },
+  {
+    "second": 1155,
+    "text": "那机器人做完这一条再给下一条 IV-D:Sec."
+  },
+  {
+    "second": 1157,
+    "text": "记录下来的数据就是当时的观测 IV-D:SeC.V"
+  },
+  {
+    "second": 1159,
+    "text": "还有总任务到子任务的配对 IV-D:Sec.V-E"
+  },
+  {
+    "second": 1161,
+    "text": "然后这批数据占mm高层样本里11% IV-D"
+  },
+  {
+    "second": 1163,
+    "text": "但是呢如果去掉它 IV-D·Sec.V-E.Fig.4:Fig"
+  },
+  {
+    "second": 1165,
+    "text": "平均进度就会从这个78%掉到60% IV-D:SeC"
+  },
+  {
+    "second": 1169,
+    "text": "说明这一类的语言摇操 IV-D·Sec.V-E·Fig.4"
+  },
+  {
+    "second": 1171,
+    "text": "数据其实是非常重要 IV-D:Sec.V-E:Fig.4"
+  },
+  {
+    "second": 1173,
+    "text": "asket3分 make 自己出 然后接下来我们看一下它的主实验 Appen"
+  },
+  {
+    "second": 1175,
+    "text": "asket3分. make 自己出 呢派0.5这个主实验呢 Appendix B·Fig.6"
+  },
+  {
+    "second": 1177,
+    "text": "asket3分： make 第一种是搭出来的mock 己出 Appendix B·Fig"
+  },
+  {
+    "second": 1179,
+    "text": "asket3分. make 厨房和卧室等等 自己出 Appendix B·Fig.6"
+  },
+  {
+    "second": 1181,
+    "text": "asket3分.make 己出 用来做对照实验 Appendix B·Fig.6"
+  },
+  {
+    "second": 1183,
+    "text": "asket3分 make 自己出 呢因为就是自己搭的这个场景嘛 Appendix"
+  },
+  {
+    "second": 1185,
+    "text": "asket3分.make 它方便 自己出 AppendixB·Fig.6"
+  },
+  {
+    "second": 1187,
+    "text": "asket3分. make 自己出 另外一个一种就是真实家庭 AppendixB"
+  },
+  {
+    "second": 1189,
+    "text": "asket3分 make 自己出 用来做这个最终的评测 Appendix B·Fig.6"
+  },
+  {
+    "second": 1191,
+    "text": "asket3分.make 自己出 Appendix B·Fig.6"
+  },
+  {
+    "second": 1193,
+    "text": "asket3分.make 每个任务有一张打分表 自己出 Appendix B·Fig.6"
+  },
+  {
+    "second": 1195,
+    "text": "asket3分.make 自己出 AppendixB·Fig.6"
+  },
+  {
+    "second": 1197,
+    "text": "asket3分 make 自己出 inthe sink满分是8分 Appendix B·Fig.6"
+  },
+  {
+    "second": 1199,
+    "text": "asket3分:make 然后桌上4件餐具 己出 AppendixB·Fig.6"
+  },
+  {
+    "second": 1201,
+    "text": "asket3分 make 自己出 放进水槽得1分等等 Appendix B·Fig.6"
+  },
+  {
+    "second": 1203,
+    "text": "asket3分： make 自己出 就是它会有原子任务的打分等等呢 Appen"
+  },
+  {
+    "second": 1207,
+    "text": "asket3分:make 然后三个真实家庭 自己出 Appendix B·Fig.6"
+  },
+  {
+    "second": 1209,
+    "text": "asket3分：make 任务和一个卧室任务 自己出 Appendix B·Fig.6"
+  },
+  {
+    "second": 1211,
+    "text": "asket3分：make 自己出 Appendix B·Fig.6"
+  },
+  {
+    "second": 1213,
+    "text": "就像这个就是它的蓝字 V-A：Fig.7：柱状图无数值"
+  },
+  {
+    "second": 1215,
+    "text": "就是模型自己预测的子任务 -A·Fig.7·柱状"
+  },
+  {
+    "second": 1217,
+    "text": "比如第一行就是拉开抽屉 /-A·Fig.7柱状图无"
+  },
+  {
+    "second": 1219,
+    "text": "然后放进抽屉 /-A：Fig.7：柱状图无数值，为估读"
+  },
+  {
+    "second": 1221,
+    "text": "V-A·Fig.7·柱状图无数值，为估读"
+  },
+  {
+    "second": 1223,
+    "text": "基本都在65%到94%左右 /-A·Fig.7·柱状图无"
+  },
+  {
+    "second": 1227,
+    "text": "呢值得一提的是和他的自己搭 /-A.Fig.7"
+  },
+  {
+    "second": 1229,
+    "text": "的那个MOCK环境里水平差不多 V-A.Fig.7"
+  },
+  {
+    "second": 1231,
+    "text": "所以作者认为这个MOCK /-A·Fig.7·柱状图无"
+  },
+  {
+    "second": 1233,
+    "text": "环境是很有代表性 /-A：Fig.7：柱状图无数值，为估"
+  },
+  {
+    "second": 1235,
+    "text": "-A·Fig.7·柱"
+  },
+  {
+    "second": 1237,
+    "text": "第 一个可以呢直接把这个 /-AFig.7·柱状图无 估读"
+  },
+  {
+    "second": 1239,
+    "text": "第一个可以呢直接把这个 /-A·Fig.7·柱状图无 估读"
+  },
+  {
+    "second": 1241,
+    "text": "机器人放在复杂的环境 /-A：Fig.7：柱状图无数值"
+  },
+  {
+    "second": 1243,
+    "text": "然后去完成真实我们人类需要 /-A.Fig.7"
+  },
+  {
+    "second": 1245,
+    "text": "的这种复杂动作的一个模型 V-A·Fig.7·柱状"
+  },
+  {
+    "second": 1247,
+    "text": "所以它是非常重要的一个模型 /-A.Fig.7"
+  },
+  {
+    "second": 1249,
+    "text": "下期 好我们接下来总结一下这个派0.5呢 VI： 调"
+  },
+  {
+    "second": 1251,
+    "text": "下期 好我们接下来总结一下这个派0.5呢 VI·调"
+  },
+  {
+    "second": 1253,
+    "text": "下期π0.6的事 我们还是从这个数据 VI：调研笔记Sec.4"
+  },
+  {
+    "second": 1255,
+    "text": "下期T0.6的事 架构和训练上来总结吧 VI：调研笔记Sec.4"
+  },
+  {
+    "second": 1257,
+    "text": "下期r0.6的事 它比派0呢多增加了5类 VI：调研笔记Sec.4"
+  },
+  {
+    "second": 1259,
+    "text": "下期π0.6的事 更加细粒度的标注 VI：调研笔记Sec.4"
+  },
+  {
+    "second": 1261,
+    "text": "下期π0.6的事 还包括了网页数据等等 VI：调研笔记Sec.4"
+  },
+  {
+    "second": 1263,
+    "text": "下期 让它可以呢认识更多的陌生物体 TTO VI：调研笔记"
+  },
+  {
+    "second": 1265,
+    "text": "下期 提进一步提升这个模型的泛化性 TTO VI：调研笔记"
+  },
+  {
+    "second": 1269,
+    "text": "其实它的模型本身都没有变 下期T0.6 的 VI：调研笔记Sec.4"
+  },
+  {
+    "second": 1271,
+    "text": "下期T0.6的事 还是用的伽马 VI：调研笔记SeC.4"
+  },
+  {
+    "second": 1273,
+    "text": "下期π0.6的事 actionexpert等等模型 VI：调研笔记Sec.4"
+  },
+  {
+    "second": 1275,
+    "text": "下期T0.6 的 但是呢它的呢输入方式变了 VI：调研笔记SeC.4"
+  },
+  {
+    "second": 1277,
+    "text": "下期r0.6的事 输出方式也变了 VI：调研笔记SeC.4"
+  },
+  {
+    "second": 1279,
+    "text": "下期T0.6 VI：调研笔记 Se"
+  },
+  {
+    "second": 1281,
+    "text": "下期π0.6的事 第二个就是它增加了 VI：调研笔记Sec.4"
+  },
+  {
+    "second": 1283,
+    "text": "下期π0.6的事 离散离散状态的输输出 VI：调研笔记SeC.4"
+  },
+  {
+    "second": 1285,
+    "text": "下期π0.6的事 那从训练范式来看 /I：调研笔记Sec.4"
+  },
+  {
+    "second": 1287,
+    "text": "下期 TO 同样也是预训练和后训练两步走 VI：调研笔记"
+  },
+  {
+    "second": 1289,
+    "text": "下期π0.6的事 但是在预训练的时候 /I：调研笔记Sec.4"
+  },
+  {
+    "second": 1291,
+    "text": "它其实是不加这个actionexpert的 下期 VI·调研"
+  },
+  {
+    "second": 1293,
+    "text": "只过这个TOKENbyTOKEN的这种训 VI"
+  },
+  {
+    "second": 1295,
+    "text": "下期π0.6的事 这样的好处就是预 /I·调研笔记Sec.4"
+  },
+  {
+    "second": 1297,
+    "text": "下期π0.6的事 训练的时候速度更快 /I：调研笔记Sec.4"
+  },
+  {
+    "second": 1299,
+    "text": "下期π0.6的事 /I：调研笔记Sec.4"
+  },
+  {
+    "second": 1301,
+    "text": "下期T0.6的事 我用一批高质量的数据 VI：调研笔记Sec.4"
+  },
+  {
+    "second": 1303,
+    "text": "再去反推这个actionexpert 下期r0.6 的 VI：调研笔记Sec."
+  },
+  {
+    "second": 1305,
+    "text": "下期 TO 这样就是可以保证我输出的时候 VI：调研笔记"
+  },
+  {
+    "second": 1307,
+    "text": "下期π0.6的事 它的呢输出的时候更快 /I调研笔记Sec.4"
+  },
+  {
+    "second": 1309,
+    "text": "下期r0.6的事 它的呢输出的时候更快 /I调研笔记Sec.4"
+  },
+  {
+    "second": 1311,
+    "text": "下期T0.6的事 而且更精确 /I调研笔记Sec.4"
+  },
+  {
+    "second": 1313,
+    "text": "以上就是派0.5的介绍"
+  },
+  {
+    "second": 1315,
+    "text": "可以关注我"
+  },
+  {
+    "second": 1317,
+    "text": "我们下一期应该会讲一下强化"
+  },
+  {
+    "second": 1319,
+    "text": "学习是如何用在VLA任务里的"
+  },
+  {
+    "second": 1321,
+    "text": "也就是以派0.6为例来给大家介绍"
+  },
+  {
+    "second": 1323,
+    "text": "好呢"
+  },
+  {
+    "second": 1325,
+    "text": "大家下期再见拜拜"
+  }
+]

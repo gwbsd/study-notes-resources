@@ -1,0 +1,20 @@
+{
+  "title": "一口气看懂VLA",
+  "author": "可lip",
+  "url": "https://www.douyin.com/video/7689847370904882472",
+  "share_url": "https://v.douyin.com/S3O72BT0O7o/",
+  "duration_seconds": 5400,
+  "page_publish_time": "2026-09-26 22:15",
+  "review_date": "2026-11-25",
+  "evidence": "视频页面章节、全片114处抽样画面、重点课件OCR及画面字幕；相关本地分集笔记交叉核对。未进行全片音轨逐字转写。",
+  "chapters": [
+    {"time":"00:55", "title":"VLA定义"},
+    {"time":"04:34", "title":"RT2"},
+    {"time":"06:39", "title":"OpenVLA"},
+    {"time":"09:55", "title":"π0"},
+    {"time":"20:21", "title":"π0.5"},
+    {"time":"42:00", "title":"π0.6"},
+    {"time":"65:21", "title":"π0.7"},
+    {"time":"87:39", "title":"总结"}
+  ]
+}

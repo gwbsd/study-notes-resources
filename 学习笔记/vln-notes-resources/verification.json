@@ -1,0 +1,17 @@
+{
+  "file": "VLN视觉语言导航学习笔记.html",
+  "sections": 15,
+  "images": 12,
+  "questions": 12,
+  "bytes": 4687992,
+  "external_assets": 0,
+  "static_checks": "passed: navigation, image decoding, disclosure structure, UTF-8",
+  "sources": [
+    "Author Bilibili video BV1enHV6QEaQ",
+    "Author 56-page deck",
+    "Author technical fact-check notes"
+  ],
+  "visual_asset_checks": "All 12 embedded figures visually inspected in contact sheets.",
+  "browser_visual_qa": "Not performed: browser URL policy denied local file access. No workaround attempted.",
+  "video_observations": 93
+}

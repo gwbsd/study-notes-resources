@@ -1,0 +1,27 @@
+[
+  {
+    "second": 1377,
+    "file": "frame-1377s.jpg",
+    "text": "20/28\n·04实验·任务与指标\nFIG.6.SEC.VI-A.THROUGHPUT.SUCCESS RATE\n五个任务、两个指标\n吞吐量把速度和成功率算进同一个数\nFig.6·上：初始·下：成功·底：成功判据\n吞吐量throughput\n每小时成功完成多少次=速度×成功\n率\n一小时做10杯成9杯→9；做4\nSuccess\n杯成4杯→4。只看成功率会选错\n成功率\nFold Shirts & Shorts\nLaundry Diverse\nLaundry Ablation\nAssemble Box\nMake Espresso\nCriteria\nRoughly Rectangular\n人看录像、多维度打分、聚合成一个成\nRoughly Rectangular\nRoughly Rectangular\nNo Damage toBox\nNo Item Dropped\nPlaced on Stack\nPlaced onStack\nPlaced on Stack\nComplete Box Build\nPortafilter Locked\n/败\nCollar Faceup\nLabel Pasted on Side\nEspresso Dispensed\nBox Stacked Stably\nNo Spill Transport\nT恤/短裤\n多样衣物\n定向去毛病\n双份浓缩\n装箱：工厂\n取出→摊平→折叠\n11类；只报最难的扣\n单件橙T恤，领口必\n磨豆→压粉→锁手\n平板→折箱→贴标\n→码放；200s\n扣子衬衫；500s\n须朝上；200s\n柄→萃取→出品；\n→放进货箱；600s\n不掉不洒；200s\n然后另外一系列还有工厂任务\nI*0.6·Sec.VI-A.Sec.VI"
+  },
+  {
+    "second": 1387,
+    "file": "frame-1387s.jpg",
+    "text": "22/28\n·04实验：主结果①\nFIG.7：THROUGHPUT：误差棒=标准误·估读\n主结果：吞吐量\n每小时成功次数；最右一根是RECAP\nT恤/短裤\n多样衣物·最难项\n浓缩咖啡\n装箱\nLaundry （T-Shirts and Shorts)\nLaundry （Diverse -Hardest Item)\nMake Espresso\nBox Assembly\n10\n25\n20\n15\nndub\nThroughput\n10\nIte.5\nle.6\nng.6\nng.6\nng.6\nIte.5\ne.6\nng.6\nme.6\nng.6\nle.6\nng.6\nng.6\nng.6\nTIg.6\nPretrain\nPretrain\nPretrain\nme.6\nng.6\nPretrain\nPretrain\nng.6\nofflineRL offlineRL\nOurs\nPretrain\nofflineRL offlineRL\nOurs\nofflineRL offlineRL\nofflineRL offlineRL\nOurs\nPretrain\n+SFT\nPretrain\n+SFT\nPretrain\n+SFT\nPretrain\n+SFT\n2×以上\n≈33→≈60\n≈10 →≈13\n≈3→→≈17\n多样衣物=4→=8.5·咖啡\nT恤·成功率已接近上限，吞吐量\n装箱·大部分失败是超时\nT恤.π0.5→π0\n=15→=29次/小时.④\n仍显著涨\n的提升(①→②)\n5\n成功完成多少次任务\nT*0.6·Fig.7Sec.VI-C·柱状图估读"
+  },
+  {
+    "second": 1401,
+    "file": "frame-1401s.jpg",
+    "text": "22/28\n·04实验：主结果①\nFIG.7：THROUGHPUT·误差棒=标准误·估读\n主结果：吞吐量\n每小时成功次数；最右一根是RECAP\nT恤/短裤\n多样衣物·最难项\n浓缩咖啡\n装箱\nLaundry （T-Shirts and Shorts)\nLaundry （Diverse -Hardest Item)\nMake Espresso\nBox Assembly\n10\n25\n20\n15\nndubn\nThroughput\n10\n1θ\nIte.5\nle.6\nno.6\nng.6\nng.6\nIte.5\nTle.6\nng.6\nme.6\nng.6\nle.6\nng.6\nng.6\nTg.6\nTla.6\nne.6\nng.6\nng.6\nPretrain\nPretrain\nofflineRL offlineRL\nOurs\nPretrain\nPretrain\nofflineRL offlineRL\nOurs\nPretrain\nofflineRL OfflineRL\nPretrain\nofflineRL offlineRL\nOurs\nPretrain\n+SFT\nPretrain\n+SFT\nPretrain\n+SFT\nPretrain\n+SFT\n2×以上\n≈33 →≈60\n≈10 →≈13\n≈3→≈17\n多样衣物=4→=8.5·咖啡\nT恤·成功率已接近上限，吞吐量\n装箱·大部分失败是超时\nT恤.π0.5→π0\n=15→=29次/小时·④\n仍显著涨\n的提升(①→②)\n5\n并且每次迭代一次呢准确率都会反\nπ*0.6.Fig.7\nSec"
+  },
+  {
+    "second": 1407,
+    "file": "frame-1407s.jpg",
+    "text": "22/28\n·04实验：主结果①\nFIG.7：THROUGHPUT：误差棒=标准误·估读\n主结果：吞吐量\n每小时成功次数；最右一根是RECAP\nT恤/短裤\n多样衣物·最难项\n浓缩咖啡\n装箱\nLaundry （T-Shirts and Shorts)\nLaundry （Diverse -Hardest Item)\nMake Espresso\nBox Assembly\n10\n25\n20\n15\nndub\nThroughput\n10\n18\nIte.5\nle.6\nng.6\nng.6\nng.6\nIte.5\nTle.6\nng.6\nme.6\nng.6\nle.6\nng.6\nng.6\nTg.6\nla.6\nPretrain\nPretrain\nPretrain\nne.6\nng.6\nPretrain\nPretrain\nng.6\nofflineRL offlineRL\nOurs\nPretrain\nofflineRL offlineRL\nOurs\nofflineRL offlineRL\nofflineRL offlineRL\nOurs\nPretrain\n+SFT\nPretrain\n+SFT\nPretrain\n+SFT\nPretrain\n+SFT\n2×以上\n≈33→≈60\n≈10 → ≈13\n≈3→→≈17\n多样衣物=4→=8.5·咖啡\nT恤·成功率已接近上限，吞吐量\n装箱·大部分失败是超时\nT恤.π0.5→π0\n=15→=29次/小时.④\n仍显著涨\n的提升(①→②)\n5\n然后成功率也是一样的\nπ*0.6·Fig.7·Sec.VI-C·柱状图估"
+  },
+  {
+    "second": 1413,
+    "file": "frame-1413s.jpg",
+    "text": "23/28\n04实验：主结果②\nFIG.8·SUCCESSRATE·人工标注·估读\n主结果：成功率\n除多样衣物外全部90%+\nT恤/短裤\n多样衣物·最难项\n浓缩咖啡\n装箱·四个子阶段\nLaundry (T-Shirts and Shorts)\nLaundry （Diverse -Hardest Item)\nMake Espresso\nBox Assembly\n108%\n108%\n180%\n%001\n88\n58\n60%\n%89\n%0\n20%\n20%\n20%\n20%\nno.5\nla\nna.6\nmg.6\nng.6\nIe.5\nPretrain Pretrain\ne.6\n6.6\nmg.6\nng.6\nPretrain\nng.6\nna.6\nmg.6\nng.6\nPretrain\nIle.6\nng.6\nng.6\nng.o\nsno\noff1ineRL offlineRL\nPretrain\n+SFT\nPretrain\n+SFT\nOurs\nofflineRL OfflineRL\nOurs\nofflineRL\nofflineRL\nPretrain\n+SFT\nOurs\nPretrain\nLS+\n+%06\n失败率÷2\n四个子阶段都最高\n装箱·取板／折箱／贴标／入箱\nT恤·咖啡·装箱各子阶段；能拿去用的门槛\nRFCAP\n多样衣物=43%→=75%·咖啡=38%→=92%\n最均衡\n④→5\n可以在很长时间在具体的场景\nπ*0.6.Fig.8.Sec.VI-C"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "title": "实战！最新四大VLA模型介绍",
+  "author": "可lip",
+  "url": "https://www.douyin.com/video/7696792974218333455",
+  "share_url": "https://v.douyin.com/nxCKtSoPMLk/",
+  "duration_seconds": 1958,
+  "page_publish_time": "2026-10-15 15:27",
+  "review_date": "2026-11-26",
+  "method": "核对原视频页面、章节及全片分段课件截图，重点重取架构、部署、训练配方和实验结果页，并以OCR辅助识读。未进行音轨逐字转写；截图时间按播放器定位，约有1至3秒误差。页面自动章节中的VNM、RCT等误写，依据原课件统一为VLA、RTC。",
+  "chapters": [
+    {"time": "00:00", "title": "开场与实测预告"},
+    {"time": "00:38", "title": "四模型时间线"},
+    {"time": "02:15", "title": "VLA共同框架与π0.5"},
+    {"time": "03:51", "title": "训练与微调经验"},
+    {"time": "08:26", "title": "RTC与动作块衔接"},
+    {"time": "11:07", "title": "六条微调建议"},
+    {"time": "12:37", "title": "GR00T N1.7"},
+    {"time": "17:07", "title": "WALL-OSS 0.5"},
+    {"time": "21:16", "title": "LingBot-VLA 2.0"},
+    {"time": "27:41", "title": "四模型对照"},
+    {"time": "29:11", "title": "抓柠檬微调与真机实验"},
+    {"time": "32:11", "title": "结语"}
+  ]
+}

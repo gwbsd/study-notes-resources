@@ -1,0 +1,132 @@
+{
+  "document": "MuJoCo具身智能仿真学习笔记.html",
+  "sections": 14,
+  "self_test_questions": 12,
+  "images": [
+    {
+      "alt": "模型、LIBERO、robosuite 与 MuJoCo 的分工",
+      "dimensions": [
+        978,
+        578
+      ],
+      "bytes": 111161
+    },
+    {
+      "alt": "MJCF 到 mjModel、mjData 和 mj_step 的关系",
+      "dimensions": [
+        978,
+        578
+      ],
+      "bytes": 84773
+    },
+    {
+      "alt": "自由小球的位置和速度表示",
+      "dimensions": [
+        978,
+        578
+      ],
+      "bytes": 81826
+    },
+    {
+      "alt": "每个物理步的碰撞、受力和积分循环",
+      "dimensions": [
+        978,
+        578
+      ],
+      "bytes": 96492
+    },
+    {
+      "alt": "小球落地的三组数值",
+      "dimensions": [
+        978,
+        578
+      ],
+      "bytes": 112764
+    },
+    {
+      "alt": "小步长与大步长的落球对照",
+      "dimensions": [
+        978,
+        578
+      ],
+      "bytes": 82811
+    },
+    {
+      "alt": "LIBERO 的任务、示范和开局",
+      "dimensions": [
+        978,
+        578
+      ],
+      "bytes": 91035
+    },
+    {
+      "alt": "一个动作步对应二十五个物理子步",
+      "dimensions": [
+        978,
+        578
+      ],
+      "bytes": 85239
+    },
+    {
+      "alt": "环境中的第三人称相机与腕部相机",
+      "dimensions": [
+        978,
+        578
+      ],
+      "bytes": 107899
+    },
+    {
+      "alt": "碗在盘子上的成功判定",
+      "dimensions": [
+        978,
+        578
+      ],
+      "bytes": 80752
+    },
+    {
+      "alt": "仿真客户端与模型服务器",
+      "dimensions": [
+        978,
+        578
+      ],
+      "bytes": 103686
+    },
+    {
+      "alt": "模型实际输入的两张小图和空图位",
+      "dimensions": [
+        978,
+        578
+      ],
+      "bytes": 93901
+    },
+    {
+      "alt": "抓空后重新抓取并最终成功的全过程",
+      "dimensions": [
+        978,
+        578
+      ],
+      "bytes": 141228
+    },
+    {
+      "alt": "视频中的新 benchmark 总览",
+      "dimensions": [
+        978,
+        578
+      ],
+      "bytes": 166913
+    },
+    {
+      "alt": "视频引用的不同评测条件下的成绩",
+      "dimensions": [
+        978,
+        578
+      ],
+      "bytes": 109212
+    }
+  ],
+  "broken_anchors": [],
+  "remote_dependencies": [],
+  "bytes": 2106559,
+  "browser_visual_check": "Not performed: the in-app browser policy prohibits local file URLs. No alternate browser workaround attempted.",
+  "checks": "All embedded images decoded and verified; alt text, unique anchors, section and question counts, key numerical strings, and UTF-8 text validated."
+}

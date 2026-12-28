@@ -1,0 +1,44 @@
+{
+  "file": "JEPA世界模型学习笔记.html",
+  "sections": 11,
+  "valid_internal_links": 11,
+  "embedded_images": [
+    {
+      "alt": "视频中生成式预测与 JEPA 表征预测的对照图",
+      "bytes": 146965
+    },
+    {
+      "alt": "I-JEPA 的上下文编码器、预测器与 EMA 目标编码器",
+      "bytes": 129741
+    },
+    {
+      "alt": "V-JEPA 的遮挡策略对照实验",
+      "bytes": 116575
+    },
+    {
+      "alt": "DINO-WM 的冻结编码器与动作条件预测器",
+      "bytes": 123202
+    },
+    {
+      "alt": "V-JEPA 2 的预训练与动作条件训练结构",
+      "bytes": 141701
+    },
+    {
+      "alt": "V-JEPA 2-AC 用四帧机器人数据训练预测器",
+      "bytes": 174389
+    },
+    {
+      "alt": "V-JEPA 2-AC 的目标图条件模型预测控制",
+      "bytes": 123888
+    },
+    {
+      "alt": "视频中 V-JEPA 2-AC 与 Cosmos 的规划速度和任务成绩对比",
+      "bytes": 113726
+    }
+  ],
+  "review_questions": 12,
+  "offline_dependencies": "All visual content embedded; only source links require network.",
+  "responsive_css": "Mobile breakpoint and local table scrolling present.",
+  "browser_visual_qa": "Not performed: in-app browser policy blocks file URLs.",
+  "status": "Static checks passed"
+}
