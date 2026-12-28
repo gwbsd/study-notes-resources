@@ -1,0 +1,6 @@
+print(robo.state())
+bowl = robo.segment('the black patterned bowl on the stove')
+plate = robo.segment('the white plate with red rings')
+print('bowl', bowl)
+print('plate', plate)
+print('table', robo.back_project(630, 610))

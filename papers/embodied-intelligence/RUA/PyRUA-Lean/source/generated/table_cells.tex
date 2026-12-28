@@ -1,0 +1,20 @@
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & All & LIBERO-PRO & RoboTwin 2.0 & RC365 atomic & RC365 composite \\
+\midrule
+Acting primitives per code cell & 2.1 & 2.0 & 1.9 & 2.1 & 2.4 \\
+Acting tools per LLM call of tool calling & 0.65 & 0.60 & 0.69 & 0.56 & 0.67 \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Share of code cells that}} \\
+\quad run two or more acting primitives & 45\% & 61\% & 24\% & 50\% & 56\% \\
+\quad take a single step and look & 35\% & 14\% & 54\% & 33\% & 28\% \\
+\quad make an action depend on an earlier result & 19\% & 45\% & 12\% & 20\% & 14\% \\
+\quad loop over motions & 14\% & 6\% & 12\% & 22\% & 17\% \\
+\quad retry a VLA policy & 8\% & 0\% & 0\% & 18\% & 17\% \\
+\quad compute with NumPy & 30\% & 25\% & 31\% & 29\% & 30\% \\
+\quad reuse a variable from an earlier cell & 19\% & 33\% & 18\% & 10\% & 14\% \\
+\quad call a helper function from an earlier cell & 7\% & 7\% & 6\% & 2\% & 9\% \\
+\quad ask for a camera image & 84\% & 82\% & 78\% & 90\% & 90\% \\
+\quad look only if the task is not done & 20\% & 19\% & 8\% & 58\% & 24\% \\
+\bottomrule
+\end{tabular}

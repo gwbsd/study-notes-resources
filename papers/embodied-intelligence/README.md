@@ -1,6 +1,8 @@
 # 具身智能
 
-共 14 篇论文。
+共 20 篇论文，其中 [RUA](RUA/) 6 篇。
+
+## 其他论文
 
 - [OmniManip: Towards General Robotic Manipulation via Object-Centric  Interaction Primitives as Spatial Constraints](01-omnimanip-towards-general-robotic-manipulation-via-object-centric-interaction-primitives-a.md)
 - [OpenVLA:  An Open-Source Vision-Language-Action Model](02-openvla-an-open-source-vision-language-action-model.md)

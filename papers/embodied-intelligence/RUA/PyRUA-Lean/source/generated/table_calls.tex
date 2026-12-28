@@ -1,0 +1,26 @@
+\begin{tabular}{@{}r>{\raggedright\arraybackslash}p{4.25cm}r>{\raggedright\arraybackslash}p{5.1cm}r@{}}
+\toprule
+Call & Tool calling (RPent): tools called & Tokens & Code (PyRUA-Lean): what the cell ran & Tokens \\
+\midrule
+1 & \texttt{read\_text\_file} $\times$3 & 20k & 4 primitive calls: \texttt{back\_project}, \texttt{segment}, \texttt{view\_env\_state} & 22k \\
+2 & \texttt{view\_env\_state}; 3 images back & 50k & 5 primitive calls: \texttt{move\_to}, \texttt{pi0\_pick}, \texttt{view\_env\_state}; shows agentview and wrist & 44k \\
+3 & \texttt{back\_project} $\times$12 & 83k & 5 primitive calls: \texttt{move\_to}, \texttt{segment}, \texttt{set\_gripper}, \texttt{view\_env\_state} & 70k \\
+4 & \texttt{move\_to}; 3 images back & 118k & 3 primitive calls: \texttt{segment}; shows agentview and wrist & 96k \\
+5 & \texttt{back\_project} $\times$3 & 157k & 5 primitive calls: \texttt{move\_to}, \texttt{segment}, \texttt{view\_env\_state}; shows agentview & 126k \\
+6 & \texttt{move\_to}; 3 images back & 196k & 6 primitive calls: \texttt{move\_to}, \texttt{release}, \texttt{segment}, \texttt{view\_env\_state}\,$\checkmark$ & 156k \\
+7 & \texttt{move\_to}; 3 images back & 239k & \texttt{finish} & 188k \\
+8 & \texttt{back\_project} $\times$6 & 284k & final message & 220k \\
+9 & \texttt{pi0\_pick}; 3 images back & 331k &  &  \\
+10 & \texttt{set\_gripper}; 3 images back & 382k &  &  \\
+11 & \texttt{move\_to}; 3 images back & 435k &  &  \\
+12 & \texttt{move\_to}; 3 images back & 492k &  &  \\
+13 & \texttt{move\_to}; 3 images back & 553k &  &  \\
+14 & \texttt{back\_project} $\times$3 & 616k &  &  \\
+15 & \texttt{back\_project} $\times$4 & 681k &  &  \\
+16 & \texttt{move\_to}; 3 images back & 746k &  &  \\
+17 & \texttt{release}; 3 images back\,$\checkmark$ & 816k &  &  \\
+18 & \texttt{write\_text\_file} $\times$2 & 888k &  &  \\
+19 & \texttt{finish} & 963k &  &  \\
+20 & final message & 1.04M &  &  \\
+\bottomrule
+\end{tabular}

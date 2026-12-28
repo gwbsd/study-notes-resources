@@ -1,0 +1,6 @@
+print(robo.set_gripper(+1, steps=8))
+held_state = robo.state()
+print('lift', robo.move_to([held_state.eef_pos[0], held_state.eef_pos[1], 1.18], gripper=+1, step_clip=0.012))
+held_bowl = robo.segment('the black patterned bowl held by the gripper')
+print('held bowl', held_bowl)
+print(robo.state())

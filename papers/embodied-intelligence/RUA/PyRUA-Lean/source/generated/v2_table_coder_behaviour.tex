@@ -1,0 +1,10 @@
+\begin{tabular}{@{}lrrrr|rrrrr@{}}
+\toprule
+ & \multicolumn{4}{c|}{Per episode} & \multicolumn{5}{c}{How the episode ended (\%)} \\
+Planner & \makecell{LLM\\calls} & \makecell{Code cells per\\LLM call} & \makecell{Code\\cells} & \makecell{Images\\requested} & Solved & \makecell{Gave\\up} & \makecell{Cell\\budget} & \makecell{Wall\\clock} & \makecell{Context\\overflow} \\
+\midrule
+Qwen3.5-4B & 9.4 & 9.0 & 89.4 & 19.3 & 18.8 & 6.9 & 52.7 & 2.4 & 19.2 \\
+Qwen3.5-27B & 35.5 & 1.0 & 34.9 & 22.5 & 29.2 & 4.6 & 35.0 & 0.3 & 31.0 \\
+\textbf{PyRUA-Lean Coder v0.1-4B} & 21.1 & 1.0 & 21.0 & 0.8 & 44.1 & 25.2 & 10.5 & 16.8 & 3.4 \\
+\bottomrule
+\end{tabular}

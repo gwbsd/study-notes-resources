@@ -1,0 +1,57 @@
+\begin{tabular}{@{}lrr|rrl@{}}
+\toprule
+Task & Ours & \makecell[r]{Ours,\\with depth} & Astra & Best & Best board entry \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Generalization} (12 tasks)} \\
+\texttt{stack\_bowls} & {\bfseries 78.0} & 75.3 & 62.0 & 74.7 & Simate-beta \\
+\texttt{push\_T} & {\bfseries 76.0} & 78.0 & 60.0 & 60.0 & GPT-6 Astra (direct) \\
+\texttt{pack\_objects\_into\_box} & {\bfseries 32.0} & 17.3 & 0.0 & 17.3 & Simate-beta \\
+\texttt{fold\_clothes} & 70.0 & 48.7 & 72.0 & 78.0 & Simate-beta \\
+\texttt{hang\_mugs} & 2.0 & 14.0 & 0.0 & 32.0 & VPP2 \\
+\texttt{sweep\_blocks} & {\bfseries 18.0} & 24.7 & 4.0 & 14.0 & Rex-M1 Preview \\
+\texttt{pour\_liquid\_into\_cup} & 8.0 & 16.0 & 4.0 & 67.3 & Rex-M1 Preview \\
+\texttt{make\_toast} & 6.0 & 18.7 & 0.0 & 39.3 & VPP2 \\
+\texttt{arrange\_largest\_number} & {\bfseries 86.0} & 76.7 & 60.0 & 60.0 & GPT-6 Astra (direct) \\
+\texttt{sort\_nesting\_dolls\_by\_size} & {\bfseries 74.0} & 76.0 & 18.0 & 18.7 & VPP2 \\
+\texttt{store\_laptop\_and\_headphones} & 0.0 & 0.0 & 0.0 & 34.0 & Simate-beta \\
+\texttt{stack\_blocks} & {\bfseries 100.0} & 100.0 & 86.0 & 86.0 & GPT-6 Astra (direct) \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Precision} (8 tasks)} \\
+\texttt{fasten\_screws} & {\bfseries 66.0} & 69.3 & 16.0 & 48.0 & Awomo-0.5 \\
+\texttt{plug\_in\_charger} & 12.0 & 14.0 & 0.0 & 30.7 & PhysicalRSI \\
+\texttt{insert\_tubes} & 44.0 & 70.7 & 0.0 & 74.7 & VPP2 \\
+\texttt{pour\_balls\_into\_vase} & {\bfseries 76.0} & 69.3 & 4.0 & 60.7 & VPP2 \\
+\texttt{play\_Xylophone} & {\bfseries 64.0} & 67.3 & 8.0 & 30.7 & Awomo-0.5 \\
+\texttt{deposit\_coin} & 34.0 & 34.0 & 2.0 & 56.0 & PhysicalRSI \\
+\texttt{insert\_key} & 0.0 & 0.0 & 0.0 & 39.3 & PhysicalRSI \\
+\texttt{build\_tower} & 2.0 & 4.0 & 2.0 & 83.3 & Simate-beta \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Long-Horizon} (8 tasks)} \\
+\texttt{put\_bottles\_into\_dustbin} & 76.0 & 94.7 & 10.0 & 100.0 & Simate-beta \\
+\texttt{fill\_pen\_holder} & 14.0 & 16.7 & 0.0 & 42.0 & InternW0-$\Delta$ \\
+\texttt{classify\_objects} & {\bfseries 98.0} & 99.3 & 56.0 & 56.0 & GPT-6 Astra (direct) \\
+\texttt{play\_tic\_tac\_toe} & 94.0 & 94.7 & 0.0 & 94.0 & PhysicalRSI \\
+\texttt{fill\_egg\_holder} & {\bfseries 2.0} & 2.0 & 0.0 & 1.0 & Liber-0 Lite \\
+\texttt{organize\_table} & {\bfseries 34.0} & 39.3 & 0.0 & 26.0 & Simate-beta \\
+\texttt{make\_kong} & 0.0 & 0.0 & 0.0 & 90.0 & GalaxeaVLA (G0.5) \\
+\texttt{play\_stacking\_toy} & {\bfseries 66.0} & 67.3 & 0.0 & 23.3 & VPP2 \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Memory} (6 tasks)} \\
+\texttt{cover\_blocks} & 100.0 & 100.0 & 46.0 & 100.0 & 8 entries \\
+\texttt{match\_and\_pick\_from\_conveyor} & 82.0 & 86.7 & 62.0 & 92.0 & InternW0-$\Delta$ \\
+\texttt{swap\_blocks} & 0.0 & 0.0 & 0.0 & 38.7 & Simate-beta \\
+\texttt{swap\_T} & {\bfseries 98.0} & 100.0 & 18.0 & 92.7 & PhysicalRSI \\
+\texttt{press\_by\_number} & 0.0 & 0.0 & 70.0 & 96.0 & VPP2 \\
+\texttt{imitate\_sorting\_sequence} & {\bfseries 98.0} & 97.3 & 36.0 & 36.0 & GPT-6 Astra (direct) \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Open} (8 tasks)} \\
+\texttt{align\_blocks} & 78.0 & 71.3 & 50.0 & 86.0 & PhysicalRSI \\
+\texttt{general\_pickup} & {\bfseries 98.0} & 93.3 & 84.0 & 84.0 & GPT-6 Astra (direct) \\
+\texttt{stack\_blocks\_by\_language} & {\bfseries 100.0} & 100.0 & 40.0 & 40.0 & GPT-6 Astra (direct) \\
+\texttt{solve\_equation} & {\bfseries 90.0} & 86.7 & 40.0 & 60.0 & PhysicalRSI \\
+\texttt{classify\_objects\_by\_language} & {\bfseries 92.0} & 90.7 & 30.0 & 30.0 & GPT-6 Astra (direct) \\
+\texttt{pick\_from\_conveyor\_by\_image} & {\bfseries 34.0} & 28.7 & 4.0 & 4.0 & GPT-6 Astra (direct) \\
+\texttt{store\_tools\_in\_toolbox} & 0.0 & 0.0 & 0.0 & 0.0 & -- \\
+\texttt{pour\_by\_language} & {\bfseries 20.0} & 27.3 & 0.0 & 0.0 & -- \\
+\bottomrule
+\end{tabular}

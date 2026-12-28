@@ -1,0 +1,30 @@
+\begin{tabular}{@{}llc|cc|ccc@{}}
+\toprule
+ & & & \multicolumn{2}{c|}{LLM calls} & \multicolumn{3}{c}{Tokens} \\
+Benchmark & Task & Seed & \hdtool & \hdcode & \hdtool & \hdcode & $\times$ \\
+\midrule
+LIBERO-PRO & \parbox[t]{4.4cm}{\raggedright object swap 0: Pick the alphabet soup and place it in the basket} & 1 & 21 & 8 & 1.09M & 219k & \gain{5.0$\times$} \\
+ & \parbox[t]{4.4cm}{\raggedright spatial swap 5: Pick the akita black bowl on the ramekin and place it on the plate} & 1 & 18 & 7 & 918k & 188k & \gain{4.9$\times$} \\
+ & \parbox[t]{4.4cm}{\raggedright goal swap 4: Put the bowl on the top of the drawer} & 3 & 19 & 7 & 991k & 199k & \gain{5.0$\times$} \\
+ & \parbox[t]{4.4cm}{\raggedright spatial swap 9: Pick the akita black bowl on the wooden cabinet and place it on the plate} & 3 & 24 & 9 & 1.43M & 288k & \gain{5.0$\times$} \\
+ & \parbox[t]{4.4cm}{\raggedright object swap 3: Pick the bbq sauce and place it in the basket} & 1 & 17 & 6 & 814k & 161k & \gain{5.0$\times$} \\
+\midrule
+RoboTwin 2.0 & \parbox[t]{4.4cm}{\raggedright place container plate} & 100000 & 7 & 4 & 151k & 89k & \gain{1.7$\times$} \\
+ & \parbox[t]{4.4cm}{\raggedright open laptop} & 100008 & 7 & 4 & 149k & 88k & \gain{1.7$\times$} \\
+ & \parbox[t]{4.4cm}{\raggedright place empty cup} & 100001 & 7 & 4 & 150k & 89k & \gain{1.7$\times$} \\
+ & \parbox[t]{4.4cm}{\raggedright rotate qrcode} & 100001 & 7 & 4 & 151k & 89k & \gain{1.7$\times$} \\
+ & \parbox[t]{4.4cm}{\raggedright move pillbottle pad} & 100002 & 7 & 4 & 152k & 91k & \gain{1.7$\times$} \\
+\midrule
+RoboCasa365 atomic & \parbox[t]{4.4cm}{\raggedright CloseToasterOvenDoor} & 1 & 5 & 3 & 91k & 74k & \gain{1.2$\times$} \\
+ & \parbox[t]{4.4cm}{\raggedright PickPlaceToasterToCounter} & 4 & 5 & 3 & 92k & 75k & \gain{1.2$\times$} \\
+ & \parbox[t]{4.4cm}{\raggedright CoffeeSetupMug} & 5 & 5 & 3 & 92k & 75k & \gain{1.2$\times$} \\
+ & \parbox[t]{4.4cm}{\raggedright TurnOnSinkFaucet} & 4 & 5 & 3 & 91k & 74k & \gain{1.2$\times$} \\
+ & \parbox[t]{4.4cm}{\raggedright TurnOnElectricKettle} & 4 & 5 & 3 & 91k & 75k & \gain{1.2$\times$} \\
+\midrule
+RoboCasa365 composite & \parbox[t]{4.4cm}{\raggedright ScrubCuttingBoard} & 3 & 8 & 4 & 159k & 101k & \gain{1.6$\times$} \\
+ & \parbox[t]{4.4cm}{\raggedright WashLettuce} & 1 & 8 & 4 & 162k & 100k & \gain{1.6$\times$} \\
+ & \parbox[t]{4.4cm}{\raggedright StackBowlsCabinet} & 1 & 6 & 3 & 117k & 78k & \gain{1.5$\times$} \\
+ & \parbox[t]{4.4cm}{\raggedright CuttingToolSelection} & 2 & 18 & 9 & 438k & 253k & \gain{1.7$\times$} \\
+ & \parbox[t]{4.4cm}{\raggedright LoadDishwasher} & 5 & 15 & 7 & 361k & 193k & \gain{1.9$\times$} \\
+\bottomrule
+\end{tabular}

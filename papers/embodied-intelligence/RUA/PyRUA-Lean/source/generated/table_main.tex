@@ -1,0 +1,15 @@
+\begin{tabular}{@{}l|ccc|ccc|ccc|ccc@{}}
+\toprule
+ & \multicolumn{3}{c|}{All task instances} & \multicolumn{9}{c}{Per solved episode, on the task instances both agents solved} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-13}
+ & \multicolumn{3}{c|}{Success rate (\%)} & \multicolumn{3}{c|}{LLM calls} & \multicolumn{3}{c|}{Tokens} & \multicolumn{3}{c}{Cost (\$)} \\
+Benchmark & \hdtool & \hdcode & $\Delta$ & \hdtool & \hdcode & $\times$ & \hdtool & \hdcode & $\times$ & \hdtool & \hdcode & $\times$ \\
+\midrule
+LIBERO-PRO & 83.0 & 94.0 & \gain{+11.0} & 21.4 & 8.4 & \gain{2.5$\times$} & 1.23M & 273k & \gain{4.5$\times$} & 2.49 & 0.79 & \gain{3.1$\times$} \\
+RoboTwin 2.0 & 60.0 & 69.2 & \gain{+9.2} & 12.2 & 8.9 & \gain{1.4$\times$} & 415k & 245k & \gain{1.7$\times$} & 1.00 & 0.66 & \gain{1.5$\times$} \\
+RC365 atomic & 78.9 & 86.7 & \gain{+7.8} & 10.4 & 5.6 & \gain{1.8$\times$} & 261k & 171k & \gain{1.5$\times$} & 0.62 & 0.54 & \gain{1.2$\times$} \\
+RC365 composite & 34.4 & 39.4 & \gain{+5.0} & 28.4 & 14.9 & \gain{1.9$\times$} & 1.22M & 603k & \gain{2.0$\times$} & 2.01 & 1.25 & \gain{1.6$\times$} \\
+\midrule
+All & 63.1 & 71.7 & \gain{\textbf{+8.6}} & 17.0 & 8.7 & \gain{\textbf{2.0$\times$}} & 788k & 276k & \gain{\textbf{2.9$\times$}} & 1.63 & 0.74 & \gain{\textbf{2.2$\times$}} \\
+\bottomrule
+\end{tabular}

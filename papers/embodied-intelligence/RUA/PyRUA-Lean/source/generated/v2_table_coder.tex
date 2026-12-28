@@ -1,0 +1,12 @@
+\begin{tabular}{@{}l|c|cccc|c|c@{}}
+\toprule
+ & Trained on & \multicolumn{5}{c|}{Not seen in training} & \\
+Planner & \makecell{LIBERO-PRO\\45 instances} & \makecell{LIBERO-PRO\\other tasks (155)} & \makecell{RoboTwin 2.0\\(250)} & \makecell{RC365\\atomic (90)} & \makecell{RC365\\composite (160)} & \makecell{All unseen\\(655)} & \makecell{All\\(700)} \\
+\midrule
+Qwen3.5-4B & 37.8 & 13.5 & 14.0 & 52.2 & 12.5 & 18.8 & 20.0 \\
+Qwen3.5-27B & 64.4 & \textbf{38.1} & 20.8 & 65.6 & 13.1 & 29.2 & 31.4 \\
+\rowcolor{gaintint} \textbf{PyRUA-Lean Coder v0.1-4B} & \textbf{71.1} & 37.4 & \textbf{52.4} & \textbf{76.7} & \textbf{19.4} & \textbf{44.1} & \textbf{45.9} \\
+\midrule
+\textcolor{black!55}{GPT-6 Astra (Section~\ref{sec:framework})} & \textcolor{black!55}{100.0} & \textcolor{black!55}{92.3} & \textcolor{black!55}{69.2} & \textcolor{black!55}{86.7} & \textcolor{black!55}{39.4} & \textcolor{black!55}{69.8} & \textcolor{black!55}{71.7} \\
+\bottomrule
+\end{tabular}
