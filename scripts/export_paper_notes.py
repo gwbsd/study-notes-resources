@@ -11,7 +11,6 @@ from __future__ import annotations
 import argparse
 import hashlib
 import re
-import shutil
 import zipfile
 from dataclasses import dataclass
 from datetime import datetime, timedelta
@@ -222,10 +221,36 @@ def write_category_index(output_dir: Path, category: str, files: list[tuple[str,
     (output_dir / "README.md").write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
 
 
+def index_embodied(folder: Path) -> int:
+    vla = folder / "VLA"
+    vla.mkdir(exist_ok=True)
+    core, related = [], []
+    for path in sorted(vla.glob("*.md")):
+        if path.name == "README.md":
+            continue
+        title = path.read_text(encoding="utf-8").splitlines()[0].lstrip("# ")
+        group = core if "vision-language-action" in title.lower() else related
+        group.append(f"- [{title}]({path.name})")
+    lines = ["# VLA（视觉语言动作模型）", "", "## VLA 模型、安全与纠错", "",
+             *core, "", "## 相关研究：机器人操作、故障检测与恢复", "", *related]
+    (vla / "README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    lines = ["# 具身智能", ""]
+    total = 0
+    for name, label in [("RUA", "Robot-Use Agent"), ("VLA", "视觉语言动作模型及相关研究"), ("WM", "世界模型")]:
+        directory = folder / name
+        directory.mkdir(exist_ok=True)
+        if not (directory / "README.md").exists():
+            (directory / "README.md").write_text(f"# {name}（{label}）\n", encoding="utf-8")
+        count = sum(p.name != "README.md" for p in directory.glob("*.md"))
+        count += sum(1 for _ in directory.glob("*/README.md"))
+        total += count
+        lines.append(f"- [{name}]({name}/) · {label}（{count} 篇）")
+    (folder / "README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return total
+
+
 def export_notes(workbook: Path, output: Path) -> None:
-    if output.exists():
-        shutil.rmtree(output)
-    output.mkdir(parents=True)
+    output.mkdir(parents=True, exist_ok=True)
 
     with zipfile.ZipFile(workbook) as zip_file:
         shared_strings = parse_shared_strings(zip_file)
@@ -249,15 +274,24 @@ def export_notes(workbook: Path, output: Path) -> None:
                     continue
                 slug = safe_slug(title, f"paper-{row_index:03d}")
                 filename = f"{row_index:02d}-{slug}.md"
+                if sheet.name == "具身智能":
+                    filename = f"VLA/{slug}.md"
+                    (category_output / "VLA").mkdir(exist_ok=True)
+                    if any(existing == filename for _, existing in files):
+                        raise ValueError(f"重复文件名 {filename}")
                 (category_output / filename).write_text(
                     render_markdown(sheet.name, note), encoding="utf-8"
                 )
                 files.append((title.replace("\n", " "), filename))
 
-            write_category_index(category_output, sheet.name, files)
-            root_index.append((sheet.name, category_dir_name, len(files)))
+            if sheet.name == "具身智能":
+                count = index_embodied(category_output)
+            else:
+                write_category_index(category_output, sheet.name, files)
+                count = len(files)
+            root_index.append((sheet.name, category_dir_name, count))
 
-    index_lines = ["# 论文笔记", "", "从 `论文笔记.xlsx` 自动导出的 Markdown 笔记。", ""]
+    index_lines = ["# 论文笔记", "", "收录表格导出的笔记和专题精读笔记。", ""]
     for category, directory, count in root_index:
         index_lines.append(f"- [{category}]({directory}/)（{count} 篇）")
     (output / "README.md").write_text("\n".join(index_lines).rstrip() + "\n", encoding="utf-8")
