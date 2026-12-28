@@ -2,6 +2,7 @@
 
 ## VLA 模型、安全与纠错
 
+- [TACO: Steering Vision-Language-Action Models as Anti-Exploration](TACO/)
 - [CycleVLA: Proactive Self-Correcting Vision-Language-Action Models via Subtask Backtracking and Minimum Bayes Risk Decoding](cyclevla-proactive-self-correcting-vision-language-action-models-via-subtask-backtracking.md)
 - [FailSafe: Reasoning and Recovery from Failures in Vision-Language-Action Models](failsafe-reasoning-and-recovery-from-failures-in-vision-language-action-models.md)
 - [OpenVLA: An Open-Source Vision-Language-Action Model](openvla-an-open-source-vision-language-action-model.md)
